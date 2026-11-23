@@ -6,7 +6,7 @@
 <title>Bay Technologies | Transform with AI Today</title>
 <meta name="description" content="Bay Technologies empowers wellness and education with AI, Big Data and IoT. Headquartered in Hong Kong.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Sora:wght@600;700;800&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Sora:wght@600;700;800&family=IBM+Plex+Mono:wght@400;600&display=swap" rel="stylesheet">
 <style>
   /* Asset base — all images are Bay Technologies' own, from the current site */
   :root{
@@ -27,7 +27,7 @@
   h1,h2,h3{font-family:var(--font-display);font-weight:700;letter-spacing:-.025em;line-height:1.15}
   h2{font-size:clamp(30px,3.2vw,44px)}
   p{color:var(--body);font-weight:300;font-size:17px}
-  .kicker{font-family:var(--font-display);font-size:12.5px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:var(--blue-deep);margin-bottom:14px;display:block}
+  .kicker{font-family:var(--font-display);font-size:12.5px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:var(--blue-deep);margin-bottom:16px;display:block}
   .on-blue .kicker{color:rgba(255,255,255,.75)}
   .btn{display:inline-flex;align-items:center;gap:10px;padding:14px 26px;border-radius:999px;background:var(--blue);color:#fff;font-weight:500;font-size:15px;transition:.2s;box-shadow:0 8px 20px -8px rgba(91,132,245,.7)}
   .btn:hover{background:var(--blue-deep);transform:translateY(-1px)}
@@ -67,7 +67,7 @@
   @media(max-width:860px){.award{display:none}.hero{min-height:560px}}
 
   /* ===== Welcome / intro ===== */
-  .welcome{padding:110px 0 100px}
+  .welcome{padding:130px 0 120px}
   .welcome-title{font-size:clamp(34px,4.4vw,58px);font-weight:700;letter-spacing:-.02em;line-height:1.1;max-width:980px;margin-bottom:56px}
   .welcome-title span{color:var(--blue)}
   .welcome-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:72px;align-items:center}
@@ -79,7 +79,8 @@
   .partner-row img:hover{filter:none;opacity:1}
   .photo{border-radius:var(--r);overflow:hidden;box-shadow:0 40px 80px -40px rgba(14,26,58,.45);background:var(--soft)}
   .photo img{width:100%;height:100%;object-fit:cover}
-  .welcome .photo{aspect-ratio:4/4.6}
+  .welcome .photo{aspect-ratio:4/4.6;overflow:visible}
+  .welcome .photo img{border-radius:var(--r)}
   @media(max-width:900px){.welcome-grid{grid-template-columns:1fr;gap:48px}}
 
   /* ===== Snapshot band ===== */
@@ -97,16 +98,28 @@
   .split{display:grid;grid-template-columns:1.1fr .9fr;gap:80px;align-items:center}
   .split.rev{grid-template-columns:.9fr 1.1fr}
   @media(max-width:900px){.split,.split.rev{grid-template-columns:1fr;gap:48px}.split.rev .media{order:-1}}
-  .sec{padding:110px 0}
-  .sec h2,.foodtrack h2{margin-bottom:28px}
+  .sec{padding:130px 0}
+  .sec h2,.foodtrack h2{margin-bottom:32px}
   .sec p + p,.foodtrack p + p{margin-top:18px}
   html,body{overflow-x:hidden}
 
-  .foodtrack{padding:40px 0 120px}
+  .foodtrack{padding:40px 0 130px;position:relative;overflow:hidden}
+  .curve-soft{position:absolute;bottom:-1px;left:0;width:100%;height:90px;z-index:3}
   .ft-tags{display:flex;flex-wrap:wrap;gap:10px;margin:28px 0 34px}
   .ft-tags span{font-size:13px;padding:7px 14px;border-radius:999px;background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.22);color:#fff;font-weight:400}
-  .brochure{background:#fff;border-radius:var(--r);padding:14px;box-shadow:0 40px 80px -30px rgba(10,20,60,.55);transform:rotate(1.5deg)}
-  .brochure img{border-radius:12px}
+  .media{position:relative}
+  .ft-features{display:grid;grid-template-columns:1fr 1fr;gap:14px;align-content:center}
+  .ft-features div{background:#fff;border-radius:16px;padding:16px;box-shadow:0 24px 48px -28px rgba(6,14,40,.45)}
+  .ft-thumb{aspect-ratio:4/3;border-radius:12px;overflow:hidden;margin-bottom:12px;padding:10px}
+  .ft-thumb img{width:100%;height:100%;object-fit:contain;display:block;transition:transform .4s ease}
+  .ft-features div:hover .ft-thumb img{transform:scale(1.06)}
+  .ft-thumb.blue{background:linear-gradient(160deg,#EEF2FF,#E0E7FF)}
+  .ft-thumb.mint{background:linear-gradient(160deg,#ECFDF5,#D1FAE5)}
+  .ft-thumb.amber{background:linear-gradient(160deg,#FFF7ED,#FFEDD5)}
+  .ft-thumb.violet{background:linear-gradient(160deg,#F5F3FF,#EDE9FE)}
+  .ft-features h4{color:var(--ink);font-size:15px;font-weight:600;margin-bottom:5px}
+  .ft-features p{color:var(--muted);font-size:13px;margin:0;font-weight:400;line-height:1.5}
+  @media(max-width:560px){.ft-features{gap:10px}}
   .stores{display:flex;gap:12px;margin-top:26px;justify-content:flex-start;flex-wrap:wrap}
   .store{display:flex;align-items:center;gap:10px;background:#000;color:#fff;padding:9px 18px 9px 14px;border-radius:12px;font-size:11px;line-height:1.15;transition:.2s;border:1px solid rgba(255,255,255,.25)}
   .store:hover{transform:translateY(-2px)}
@@ -114,18 +127,28 @@
   .store svg{width:24px;height:24px}
 
   /* ===== White sections ===== */
-  .stat{display:inline-flex;align-items:baseline;gap:10px;margin:8px 0 30px;padding:14px 22px;border-radius:14px;background:var(--soft);border:1px solid var(--line)}
-  .stat b{font-family:var(--font-display);font-size:38px;font-weight:800;color:var(--blue-deep);letter-spacing:-.03em}
-  .stat span{font-size:14px;color:var(--muted)}
-  .edu .photo{aspect-ratio:4/3}
+  .edu .photo{aspect-ratio:4/3;position:relative;overflow:visible}
+  .edu .photo img{border-radius:var(--r)}
   .custom .photo{aspect-ratio:4/3}
+  .edu-features{display:grid;gap:18px;margin:26px 0 32px}
+  .edu-features div{display:flex;gap:16px;align-items:center}
+  .edu-features .thumb{flex:none;width:96px;height:76px;border-radius:12px;overflow:hidden;display:flex;align-items:center;justify-content:center;padding:8px}
+  .edu-features .thumb img{width:100%;height:100%;object-fit:contain}
+  .edu-features .thumb.blue{background:linear-gradient(160deg,#EEF2FF,#E0E7FF)}
+  .edu-features .thumb.violet{background:linear-gradient(160deg,#F5F3FF,#EDE9FE)}
+  .edu-features h4{font-size:15.5px;margin-bottom:4px;color:var(--ink);font-weight:600}
+  .edu-features p{font-size:14.5px;margin:0}
+  .float-stat{position:absolute;left:-28px;bottom:-28px;background:#fff;border-radius:18px;padding:18px 22px;box-shadow:0 30px 60px -28px rgba(10,20,60,.5);display:flex;align-items:center;gap:14px}
+  .float-stat b{font-family:var(--font-display);font-size:32px;font-weight:800;color:var(--blue-deep);letter-spacing:-.03em;line-height:1}
+  .float-stat span{font-size:12.5px;color:var(--muted);max-width:110px;display:block;line-height:1.35}
+  @media(max-width:640px){.float-stat{left:14px;bottom:-22px;padding:14px 18px}.float-stat b{font-size:26px}}
 
   .asia .photo{aspect-ratio:4/3;box-shadow:0 40px 80px -30px rgba(10,20,60,.55)}
   .asia-points{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:30px}
   .asia-points div{padding:16px 18px;border-radius:14px;background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.2);font-size:14px;font-weight:500}
 
   /* ===== Newsletter ===== */
-  .news{padding:90px 0;text-align:center}
+  .news{padding:120px 0;text-align:center}
   .news-card{max-width:860px;margin:0 auto}
   .news p{margin-top:12px}
   form{display:grid;grid-template-columns:1fr 1fr 1.4fr auto;gap:12px;margin-top:34px}
@@ -139,7 +162,7 @@
   @media(max-width:800px){form{grid-template-columns:1fr}form button{padding:15px}}
 
   /* ===== Footer ===== */
-  footer{background:var(--navy);color:#A5B0C8;padding:80px 0 34px;font-size:14px}
+  footer{background:var(--navy);color:#A5B0C8;padding:100px 0 34px;font-size:14px}
   .fgrid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1.3fr .8fr;gap:36px}
   footer h4{color:#fff;font-size:14px;font-weight:600;margin-bottom:18px}
   footer ul{list-style:none;display:grid;gap:11px}
@@ -161,6 +184,10 @@
     .logo img{height:36px}
     .sec,.welcome{padding:76px 0}
     .snapshot{padding:110px 0 130px}
+    .foodtrack{padding:28px 0 70px}
+    .curve-soft{height:50px}
+    .news{padding:70px 0}
+    footer{padding:60px 0 28px}
     .asia-points{grid-template-columns:1fr}
     .fgrid{grid-template-columns:1fr}
   }
@@ -384,6 +411,52 @@
   .page-hero .lead{animation-delay:.3s}
 
   .hero-video{width:100%;height:100%;object-fit:cover}
+
+  /* ===== FoodTrack flow visualization (ftf-prefixed, no clashes) ===== */
+  .ftf-wrap{overflow:hidden;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+  .ftf{position:relative;width:100%;aspect-ratio:1280/420;overflow:hidden;font-family:Poppins,system-ui,sans-serif;
+    background-color:#F6F8FD;background-image:linear-gradient(#E5E9F2 1px,transparent 1px),linear-gradient(90deg,#E5E9F2 1px,transparent 1px);background-size:28px 28px}
+  .ftf-stage{position:absolute;left:0;top:0;width:1280px;height:420px;transform-origin:0 0;transform:scale(var(--ftf-s,1))}
+  .ftf-stage *{box-sizing:border-box}
+  .ftf-svg{position:absolute;left:0;top:0}
+  .ftf-ecg{stroke-dasharray:260;animation:ftf-draw 2.4s ease-in-out infinite}
+  .ftf-flow{animation:ftf-dash 1.6s linear infinite}
+  .ftf-pulse{position:absolute;left:0;top:0;width:9px;height:9px;margin:-4.5px 0 0 -4.5px;border-radius:50%;animation:ftf-travel 2.4s linear infinite}
+  .ftf-pulse.t{background:#5B84F5;offset-path:path('M 460 78 C 590 78, 600 150, 700 150')}
+  .ftf-pulse.p{background:#8B5CF6;offset-path:path('M 316 195 C 520 195, 580 205, 700 205')}
+  .ftf-lane{position:absolute;font-family:'IBM Plex Mono',ui-monospace,monospace;font-size:12px;color:#6B7280;white-space:nowrap}
+  .ftf-card{position:absolute;background:#FFFFFF;border:1px solid #E5E9F2;box-shadow:0 8px 18px rgba(10,20,60,.10);overflow:hidden}
+  .ftf-ring{left:150px;top:30px;width:104px;height:96px;border-radius:16px;display:flex;align-items:center;justify-content:center}
+  .ftf-ring img{width:78px;height:82px;object-fit:contain;animation:ftf-ringspin 6s ease-in-out infinite}
+  .ftf-scan{left:150px;top:142px;width:160px;height:112px;border-radius:14px}
+  .ftf-scan img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+  .ftf-a{animation:ftf-swapA 8s ease-in-out infinite}
+  .ftf-b{animation:ftf-swapB 8s ease-in-out infinite}
+  .ftf-scanline{position:absolute;left:6px;right:6px;height:2px;background:#8B5CF6;box-shadow:0 0 8px 2px rgba(139,92,246,.6);animation:ftf-scanTall 2s ease-in-out infinite}
+  .ftf-tag{position:absolute;left:8px;top:8px;background:#3E68E0;color:#FFFFFF;font-size:11px;font-weight:600;padding:3px 8px;border-radius:99px}
+  .ftf-food{position:absolute;left:150px;top:266px;width:72px;height:72px;border-radius:50%;box-shadow:0 6px 14px rgba(10,20,60,.25);animation:ftf-roll 7s linear infinite}
+  .ftf-phone{position:absolute;left:700px;top:30px;width:210px;height:330px;overflow:hidden;border-radius:4px 4px 0 0}
+  .ftf-phone>img{width:215px;height:330px;display:block}
+  .ftf-phonescan{position:absolute;left:30px;top:94px;width:146px;height:63px;border-radius:6px;overflow:hidden}
+  .ftf-phonescan i{position:absolute;left:0;right:0;height:2px;background:#FFFFFF;box-shadow:0 0 10px 2px rgba(255,255,255,.9);animation:ftf-scan 1.6s ease-in-out infinite}
+  .ftf-phonescan b{position:absolute;inset:0;border:2px solid #FFFFFF;border-radius:6px;animation:ftf-flash 1.6s ease-in-out infinite}
+  .ftf-macro{position:absolute;left:960px;width:216px;display:flex;align-items:center;gap:10px;background:#FFFFFF;border:1px solid #E5E9F2;border-radius:12px;padding:9px 14px;font-size:14px;color:#111827;box-shadow:0 6px 16px rgba(10,20,60,.08);animation:ftf-macro 7s ease infinite}
+  .ftf-macro b{margin-left:auto;font-weight:600;color:#111827}
+  .ftf-dot{width:8px;height:8px;border-radius:50%;flex:none}
+  @keyframes ftf-roll{0%{transform:translateX(0) rotate(0);opacity:0}6%{opacity:1}88%{opacity:1}100%{transform:translateX(500px) rotate(300deg);opacity:0}}
+  @keyframes ftf-scan{0%,100%{top:2px}50%{top:58px}}
+  @keyframes ftf-flash{0%,100%{opacity:.25}50%{opacity:1}}
+  @keyframes ftf-travel{0%{offset-distance:0%;opacity:0}10%{opacity:1}90%{opacity:1}100%{offset-distance:100%;opacity:0}}
+  @keyframes ftf-draw{0%{stroke-dashoffset:260}60%,100%{stroke-dashoffset:0}}
+  @keyframes ftf-dash{to{stroke-dashoffset:-40}}
+  @keyframes ftf-ringspin{0%,100%{transform:rotate(-8deg) translateY(0)}50%{transform:rotate(8deg) translateY(-4px)}}
+  @keyframes ftf-swapA{0%,42%{opacity:1}50%,92%{opacity:0}100%{opacity:1}}
+  @keyframes ftf-swapB{0%,42%{opacity:0}50%,92%{opacity:1}100%{opacity:0}}
+  @keyframes ftf-scanTall{0%,100%{top:6px}50%{top:102px}}
+  @keyframes ftf-macro{0%,8%{opacity:0;transform:translateX(-24px)}18%,82%{opacity:1;transform:none}92%,100%{opacity:0;transform:translateX(12px)}}
+  .ftf-stage *{animation-play-state:paused}
+  .ftf:hover .ftf-stage *{animation-play-state:running}
+  @media (prefers-reduced-motion:reduce){.ftf *{animation:none!important}}
 </style>
 </head>
 <body>
@@ -438,8 +511,8 @@
     <h2 class="welcome-title rv">Intelligent Refinement. <span>Life Transformation.</span></h2>
     <div class="welcome-grid">
       <div class="rv">
-        <p>Bay Technologies stands at the forefront of future technologies, dedicated to enhancing human potential and well-being through artificial intelligence. We believe that true innovation emerges from the fusion of technology and deep human needs. Our solutions deliver more than just data—they enable transformation.</p>
-        <p style="margin-top:18px">Our journey is firmly supported by Hong Kong Science and Technology Parks (HKSTP) and PolyVentures at The Hong Kong Polytechnic University, validating our credibility and positioning us within a global innovation hub.</p>
+        <p>Bay Technologies sits at the forefront of AI, enhancing human potential and well-being. Our solutions deliver more than data — they enable transformation.</p>
+        <p style="margin-top:18px">Backed by Hong Kong Science and Technology Parks and PolyVentures at The Hong Kong Polytechnic University.</p>
         <div class="partners">
           <small>Supported by</small>
           <div class="partner-row">
@@ -449,7 +522,7 @@
           </div>
         </div>
       </div>
-      <div class="photo rv">
+      <div class="photo media rv">
         <img src="https://images.squarespace-cdn.com/content/v1/660d44d648e27710d1f2132a/34a1f91c-cdb1-415c-8650-b8bbc80dbac8/food+track+intro.png?format=1000w" alt="Person holding a smartphone with the FoodTrack app over a plate of vegetables and quinoa">
       </div>
     </div>
@@ -472,18 +545,85 @@
     <div class="rv">
       <span class="kicker">Flagship product · Wellness</span>
       <h2>FoodTrack: AI-powered <span class="underline">healthy diet</span> platform</h2>
-      <p>FoodTrack revolutionizes healthy eating by making nutrition management effortless and engaging. Fusing advanced AI with traditional Eastern medicine and modern Western nutrition science, FoodTrack delivers a comprehensive and personalized dietary health experience.</p>
-      <p>Users simply photograph their tongue, face, and answer interactive prompts to instantly generate a health profile and receive tailored dietary recommendations. It recognizes food from photos, providing precise nutritional breakdowns—calories, protein, fats, carbs, cholesterol, purines, and sugars—eliminating tedious manual input. The app further personalizes recommendations by analyzing multidimensional data such as activity levels, sleep quality, and nutrient ratios. FoodTrack introduces a unique virtual pet, reflecting the user’s health and offering playful, gamified reminders, while vivid 3D animations transform data into engaging visuals.</p>
-      <p>With a clean, intuitive UI, FoodTrack is accessible to all, seamlessly guiding users with interactive onboarding and instant AI feedback. It integrates with wearables and fitness apps, embracing the future of holistic, user-centered health management.</p>
+      <p>Fusing AI with Eastern medicine and Western nutrition science, FoodTrack turns everyday habits into a personalized dietary health experience.</p>
       <div class="stores">
         <a class="store" href="https://apps.apple.com/us/app/foodtrack-calorie-tracker/id6738472579?platform=iphone" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M16.4 12.6c0-2.6 2.1-3.8 2.2-3.9-1.2-1.8-3.1-2-3.7-2-1.6-.2-3.1.9-3.9.9-.8 0-2-.9-3.4-.9-1.7 0-3.3 1-4.2 2.6-1.8 3.1-.5 7.7 1.3 10.2.9 1.2 1.9 2.6 3.2 2.6 1.3-.1 1.8-.8 3.3-.8 1.6 0 2 .8 3.4.8 1.4 0 2.3-1.3 3.1-2.5 1-1.4 1.4-2.8 1.4-2.9-.1 0-2.7-1-2.7-4.1zM13.9 5c.7-.9 1.2-2 1-3.2-1 0-2.3.7-3 1.6-.7.8-1.2 2-1.1 3.1 1.2.1 2.3-.6 3.1-1.5z"/></svg><span>Download on the<b>App Store</b></span></a>
         <a class="store" href="https://play.google.com/store/apps/details?id=com.gbat.ai.foodtrack" target="_blank" rel="noopener"><svg viewBox="0 0 24 24"><path fill="#34A853" d="M3.6 1.8l10.6 10.2L3.6 22.2c-.4-.2-.6-.6-.6-1.1V2.9c0-.5.2-.9.6-1.1z"/><path fill="#FBBC04" d="M19.5 9.7l2.8 1.6c.9.5.9 1.8 0 2.3l-2.8 1.6-3-2.8z"/><path fill="#EA4335" d="M15.6 13.4l2.6 2.5-11.9 6.8z"/><path fill="#4285F4" d="M6.3 1.3l11.9 6.8-2.6 2.5z"/></svg><span>GET IT ON<b>Google Play</b></span></a>
+        <a class="store" href="https://xinera.ai" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M3 12h18"/><path d="M12 3c2.6 2.6 4 6 4 9s-1.4 6.4-4 9c-2.6-2.6-4-6-4-9s1.4-6.4 4-9z"/></svg><span><b>Xinera</b></span></a>
       </div>
     </div>
-    <div class="media rv">
-      <div class="brochure"><img src="https://images.squarespace-cdn.com/content/v1/660d44d648e27710d1f2132a/fc3c1332-54a0-47bc-931d-52d0cc4980c5/Screenshot+2025-10-03+at+5.11.59%E2%80%AFPM.png?format=1000w" alt="Hong Kong PolyU brochure featuring Bay Technologies' AI-powered Healthy Diet Platform"></div>
+    <div class="ft-features">
+      <div>
+        <div class="ft-thumb blue"><img src="assets/foodtrack/tongue-scan.png" alt="FoodTrack's bear mascot taking a tongue-scan selfie with a phone" loading="lazy"></div>
+        <h4>Tongue &amp; face scan</h4>
+        <p>One photo instantly builds your personal health profile.</p>
+      </div>
+      <div>
+        <div class="ft-thumb mint"><img src="assets/foodtrack/food-recognition.png" alt="FoodTrack's bear mascot photographing a bowl of food to log it" loading="lazy"></div>
+        <h4>Instant food recognition</h4>
+        <p>Snap a meal for calories, protein, carbs &amp; more — no manual entry.</p>
+      </div>
+      <div>
+        <div class="ft-thumb amber"><img src="assets/foodtrack/virtual-pet.png" alt="FoodTrack's gamified virtual bear companion, smiling" loading="lazy"></div>
+        <h4>Gamified virtual pet</h4>
+        <p>A playful companion that mirrors your health and nudges good habits.</p>
+      </div>
+      <div>
+        <div class="ft-thumb violet"><img src="assets/foodtrack/wearable-ring.png" alt="FoodTrack's bear mascot holding a smart ring wearable" loading="lazy"></div>
+        <h4>Wearable integration</h4>
+        <p>Syncs with a smart ring for sleep, activity &amp; nutrition in one view.</p>
+      </div>
     </div>
   </div>
+  <svg class="curve-soft" viewBox="0 0 1440 90" preserveAspectRatio="none"><path d="M0 90 L0 20 Q720 130 1440 20 L1440 90Z" fill="#F6F8FD"/></svg>
+</section>
+
+<!-- FOODTRACK FLOW VISUALIZATION -->
+<section class="sec" style="padding:0 0 50px">
+    <div class="ftf-wrap rv">
+      <div class="ftf" role="img" aria-label="A smart ring, tongue and face scans and meal photos flow into the FoodTrack app, which returns nutrition and a daily reading.">
+        <div class="ftf-stage" aria-hidden="true">
+          <svg class="ftf-svg" width="1280" height="420" viewBox="0 0 1280 420">
+            <path class="ftf-ecg" d="M 262 78 L 300 78 L 312 60 L 324 98 L 336 44 L 348 90 L 358 78 L 400 78 L 412 64 L 424 92 L 436 78 L 460 78" fill="none" stroke="#5B84F5" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+            <path class="ftf-flow" d="M 460 78 C 590 78, 600 150, 700 150" fill="none" stroke="#9AA7C7" stroke-width="1.5" stroke-dasharray="4 6"/>
+            <path class="ftf-flow" d="M 316 195 C 520 195, 580 205, 700 205" fill="none" stroke="#9AA7C7" stroke-width="1.5" stroke-dasharray="4 6"/>
+            <path d="M 150 340 L 705 340" fill="none" stroke="#9AA7C7" stroke-width="1.5"/>
+          </svg>
+          <div class="ftf-pulse t"></div>
+          <div class="ftf-pulse t" style="animation-delay:1.2s"></div>
+          <div class="ftf-pulse p" style="animation-delay:.5s"></div>
+          <div class="ftf-pulse p" style="animation-delay:1.7s"></div>
+          <div class="ftf-card ftf-ring"><img src="assets/foodtrack/flow/ring.png" alt=""></div>
+          <span class="ftf-lane" style="left:270px;top:104px">Smart ring · sleep, heart rate, movement</span>
+          <div class="ftf-card ftf-scan">
+            <img class="ftf-a" src="assets/foodtrack/flow/tongue.jpg" alt="">
+            <img class="ftf-b" src="assets/foodtrack/flow/face.jpg" alt="">
+            <span class="ftf-scanline"></span>
+            <span class="ftf-tag ftf-a">Tongue</span>
+            <span class="ftf-tag ftf-b">Face</span>
+          </div>
+          <span class="ftf-lane" style="left:330px;top:214px">Tongue + face scan</span>
+          <img class="ftf-food" src="assets/foodtrack/flow/f1.png" alt="">
+          <img class="ftf-food" src="assets/foodtrack/flow/f2.png" alt="" style="animation-delay:-1.75s">
+          <img class="ftf-food" src="assets/foodtrack/flow/f3.png" alt="" style="animation-delay:-3.5s">
+          <img class="ftf-food" src="assets/foodtrack/flow/f4.png" alt="" style="animation-delay:-5.25s">
+          <span class="ftf-lane" style="left:150px;top:352px">Snap any meal</span>
+          <div class="ftf-phone">
+            <img src="assets/foodtrack/flow/phone.jpg" alt="">
+            <div class="ftf-phonescan"><i></i><b></b></div>
+          </div>
+          <span class="ftf-lane" style="left:742px;top:378px">AI brings it together</span>
+          <span class="ftf-lane" style="left:960px;top:14px">Your daily reading</span>
+          <div class="ftf-macro" style="top:40px;animation-delay:.2s"><span class="ftf-dot" style="background:#F59E0B"></span>Calories<b>750</b></div>
+          <div class="ftf-macro" style="top:88px;animation-delay:.45s"><span class="ftf-dot" style="background:#F59E0B"></span>Carbs<b>55 g</b></div>
+          <div class="ftf-macro" style="top:136px;animation-delay:.7s"><span class="ftf-dot" style="background:#5B84F5"></span>Protein<b>51 g</b></div>
+          <div class="ftf-macro" style="top:184px;animation-delay:.95s"><span class="ftf-dot" style="background:#8B5CF6"></span>Fat<b>36 g</b></div>
+          <div class="ftf-macro" style="top:244px;animation-delay:1.3s"><span class="ftf-dot" style="background:#8B5CF6"></span>Tongue<b>Damp-heat</b></div>
+          <div class="ftf-macro" style="top:292px;animation-delay:1.55s"><span class="ftf-dot" style="background:#8B5CF6"></span>Face<b>Warm, flushed</b></div>
+          <div class="ftf-macro" style="top:340px;animation-delay:1.8s"><span class="ftf-dot" style="background:#5B84F5"></span>Ring<b>Sleep · recovery</b></div>
+        </div>
+      </div>
+    </div>
 </section>
 
 <!-- INTELLIGENT SCHOOL -->
@@ -492,13 +632,22 @@
     <div class="rv">
       <span class="kicker">Flagship product · Education</span>
       <h2><span class="underline-blue">Intelligent</span> school management</h2>
-      <div class="stat"><b>280+</b><span>schools have adopted the system</span></div>
-      <p>Our SaaS-based AI liberates teachers from the burden of tedious daily tasks, freeing up their time and energy to focus on more students and resolving the conflict between personalized student learning needs and limited teacher availability.</p>
-      <p>For students, it diagnoses individual knowledge frameworks and learning requirements, making personalized and customized learning possible, thus improving the relevance, effectiveness, and scientific approach of both teaching and learning. The system has been adopted by 280+ schools.</p>
+      <p>Our SaaS-based AI frees teachers from routine tasks and tailors learning to each student.</p>
+      <div class="edu-features">
+        <div>
+          <div class="thumb blue"><img src="assets/intelligent-education/homework-dashboard.png" alt="Homework management system shown across desktop, tablet and phone" loading="lazy"></div>
+          <div><h4>Time back for teachers</h4><p>AI handles the busywork, freeing teachers to focus on students.</p></div>
+        </div>
+        <div>
+          <div class="thumb violet"><img src="assets/intelligent-education/smart-pen.png" alt="4G smart pen and box set used to capture student work" loading="lazy"></div>
+          <div><h4>Personalized learning paths</h4><p>Diagnoses each student's gaps to tailor what they learn next.</p></div>
+        </div>
+      </div>
       <div style="margin-top:34px"><a href="contact.html" class="btn">Contact us for demo <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div>
     </div>
     <div class="photo media rv">
       <img src="https://images.squarespace-cdn.com/content/v1/660d44d648e27710d1f2132a/cd251c59-5321-43e2-bc98-2a94efc46162/Intelligent+school?format=1000w" alt="Education icons connected around a gear with a graduation cap">
+      <div class="float-stat"><b>280+</b><span>schools already using it</span></div>
     </div>
   </div>
 </section>
@@ -512,7 +661,7 @@
     <div class="rv">
       <span class="kicker">Headquartered in Hong Kong</span>
       <h2>Asian Strength with Global Vision</h2>
-      <p>Headquartered in Hong Kong, Bay Technologies blends cultural wisdom with cutting-edge technology. The integration of Chinese medicine insights into FoodTrack demonstrates our ability to deliver holistic solutions that resonate across both Eastern and Western markets—an advantage that drives our global expansion.</p>
+      <p>Bay Technologies blends Eastern cultural wisdom with cutting-edge AI — seen in FoodTrack's Chinese medicine insights — to deliver solutions that resonate across Eastern and Western markets alike.</p>
     </div>
   </div>
 </section>
@@ -578,13 +727,13 @@
 <script>
   const h=document.getElementById('hdr');
   addEventListener('scroll',()=>h.classList.toggle('scrolled',scrollY>10),{passive:true});
-  document.querySelectorAll('.cards,.cs-glance,.feature-grid,.results,.blog-grid,.gallery,.logo-strip,.contact-grid,.asia-points,.stores,.partner-row,.timeline,.blog-list').forEach(grid=>{
+  document.querySelectorAll('.cards,.cs-glance,.feature-grid,.results,.blog-grid,.gallery,.logo-strip,.contact-grid,.asia-points,.stores,.partner-row,.timeline,.blog-list,.ft-features,.edu-features').forEach(grid=>{
     [...grid.children].forEach((child,i)=>{child.classList.add('rv');child.style.transitionDelay=Math.min(i*0.06,0.6)+'s'});
   });
   const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.12});
   document.querySelectorAll('.rv').forEach(el=>io.observe(el));
   setTimeout(()=>document.querySelectorAll('.rv').forEach(el=>el.classList.add('in')),2500);
-  document.querySelectorAll('.stat b,.results .hl .big').forEach(el=>{
+  document.querySelectorAll('.float-stat b,.results .hl .big').forEach(el=>{
     const m=el.textContent.match(/^([\d,]+)(.*)$/);
     if(!m)return;
     const target=parseInt(m[1].replace(/,/g,''),10),suffix=m[2];
@@ -602,6 +751,12 @@
     cio.observe(el);
   });
   document.querySelectorAll('form[data-nl]').forEach(f=>f.addEventListener('submit',e=>{e.preventDefault();f.style.display='none';f.nextElementSibling.style.display='block'}));
+
+  document.querySelectorAll('.ftf').forEach(function (el) {
+    var fit = function () { el.style.setProperty('--ftf-s', el.clientWidth / 1280); };
+    fit();
+    if ('ResizeObserver' in window) new ResizeObserver(fit).observe(el); else window.addEventListener('resize', fit);
+  });
 </script>
 </body>
 </html>
