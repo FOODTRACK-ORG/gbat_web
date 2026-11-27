@@ -9,7 +9,7 @@
 <link rel="icon" type="image/png" sizes="16x16" href="assets/favicon-16.png">
 <link rel="apple-touch-icon" sizes="180x180" href="assets/favicon-180.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700&family=Sora:wght@600;700;800&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700&family=Sora:wght@600;700;800&family=IBM+Plex+Mono:wght@400;600&display=swap" rel="stylesheet">
 <style>
   /* Asset base — all images are Bay Technologies' own, from the current site */
   :root{
@@ -30,10 +30,10 @@
   h1,h2,h3{font-family:var(--font-display);font-weight:700;letter-spacing:-.025em;line-height:1.15}
   h2{font-size:clamp(30px,3.2vw,44px)}
   p{color:var(--body);font-weight:300;font-size:17px}
-  .kicker{font-family:var(--font-display);font-size:12.5px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:var(--blue-deep);margin-bottom:14px;display:block}
+  .kicker{font-family:var(--font-display);font-size:12.5px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:var(--blue-deep);margin-bottom:16px;display:block}
   .on-blue .kicker{color:rgba(255,255,255,.75)}
-  .btn{display:inline-flex;align-items:center;gap:10px;padding:14px 26px;border-radius:999px;background:var(--blue);color:#fff;font-weight:500;font-size:15px;transition:.2s;box-shadow:0 8px 20px -8px rgba(91,132,245,.7)}
-  .btn:hover{background:var(--blue-deep);transform:translateY(-1px)}
+  .btn{display:inline-flex;align-items:center;gap:10px;padding:14px 26px;border-radius:999px;background:var(--navy);color:#fff;font-weight:500;font-size:15px;transition:.2s;box-shadow:0 10px 24px -10px rgba(14,26,58,.55)}
+  .btn:hover{background:var(--blue-deep);transform:translateY(-1px);box-shadow:0 14px 28px -10px rgba(62,104,224,.6)}
   .btn svg{width:16px;height:16px}
   .btn-white{background:#fff;color:var(--blue-deep);box-shadow:0 8px 20px -10px rgba(0,0,0,.35)}
   .btn-white:hover{background:#eef2ff}
@@ -51,7 +51,8 @@
   header.scrolled nav a,header.scrolled nav .top{font-size:14px}
   .logo img{height:46px;width:auto}
   nav{display:flex;gap:34px;font-size:15px}
-  nav a{display:flex;align-items:center;gap:6px;color:#1f2937;position:relative;padding:6px 0}
+  nav a{display:flex;align-items:center;gap:6px;color:#1f2937;position:relative;padding:6px 0;transition:color .2s}
+  nav a:hover{color:var(--blue-deep)}
   nav a svg{width:12px;height:12px;opacity:.55}
   nav a::after{content:"";position:absolute;left:0;right:0;bottom:0;height:2px;background:var(--blue);transform:scaleX(0);transition:.2s;transform-origin:left}
   nav a:hover::after,nav a.active::after{transform:scaleX(1)}
@@ -68,14 +69,15 @@
   .hero-ctas{display:flex;gap:14px;margin-top:36px;flex-wrap:wrap}
   .btn-outline{background:transparent;border:1px solid rgba(255,255,255,.5);box-shadow:none}
   .btn-outline:hover{background:rgba(255,255,255,.1)}
-  .award{background:#fff;border-radius:18px;padding:22px 26px;box-shadow:0 30px 60px -20px rgba(0,0,0,.5);text-align:center;flex:none}
-  .award img{width:170px}
-  .award small{display:block;color:var(--muted);font-size:12px;margin-top:6px}
+  .award{background:rgba(255,255,255,.88);backdrop-filter:blur(16px) saturate(180%);-webkit-backdrop-filter:blur(16px) saturate(180%);border:1px solid rgba(255,255,255,.5);border-radius:16px;padding:14px 18px;box-shadow:0 20px 44px -26px rgba(0,0,0,.4);text-align:center;flex:none;transition:transform .3s var(--ease),box-shadow .3s var(--ease)}
+  .award:hover{transform:translateY(-4px);box-shadow:0 26px 54px -24px rgba(0,0,0,.45)}
+  .award img{width:108px}
+  .award small{display:block;color:var(--muted);font-size:10.5px;margin-top:6px;padding-top:6px;border-top:1px solid rgba(17,24,39,.1)}
   .hero-curve{position:absolute;bottom:-1px;left:0;width:100%;height:80px;z-index:3}
   @media(max-width:860px){.award{display:none}.hero{min-height:560px}}
 
   /* ===== Welcome / intro ===== */
-  .welcome{padding:110px 0 100px}
+  .welcome{padding:130px 0 120px}
   .welcome-title{font-size:clamp(34px,4.4vw,58px);font-weight:700;letter-spacing:-.02em;line-height:1.1;max-width:980px;margin-bottom:56px}
   .welcome-title span{color:var(--blue)}
   .welcome-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:72px;align-items:center}
@@ -87,7 +89,8 @@
   .partner-row img:hover{filter:none;opacity:1}
   .photo{border-radius:var(--r);overflow:hidden;box-shadow:0 40px 80px -40px rgba(14,26,58,.45);background:var(--soft)}
   .photo img{width:100%;height:100%;object-fit:cover}
-  .welcome .photo{aspect-ratio:4/4.6}
+  .welcome .photo{aspect-ratio:4/4.6;overflow:visible}
+  .welcome .photo img{border-radius:var(--r)}
   @media(max-width:900px){.welcome-grid{grid-template-columns:1fr;gap:48px}}
 
   /* ===== Snapshot band ===== */
@@ -105,16 +108,28 @@
   .split{display:grid;grid-template-columns:1.1fr .9fr;gap:80px;align-items:center}
   .split.rev{grid-template-columns:.9fr 1.1fr}
   @media(max-width:900px){.split,.split.rev{grid-template-columns:1fr;gap:48px}.split.rev .media{order:-1}}
-  .sec{padding:110px 0}
-  .sec h2,.foodtrack h2{margin-bottom:28px}
+  .sec{padding:130px 0}
+  .sec h2,.foodtrack h2{margin-bottom:32px}
   .sec p + p,.foodtrack p + p{margin-top:18px}
   html,body{overflow-x:hidden}
 
-  .foodtrack{padding:40px 0 120px}
+  .foodtrack{padding:40px 0 130px;position:relative;overflow:hidden}
+  .curve-soft{position:absolute;bottom:-1px;left:0;width:100%;height:90px;z-index:3}
   .ft-tags{display:flex;flex-wrap:wrap;gap:10px;margin:28px 0 34px}
   .ft-tags span{font-size:13px;padding:7px 14px;border-radius:999px;background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.22);color:#fff;font-weight:400}
-  .brochure{background:#fff;border-radius:var(--r);padding:14px;box-shadow:0 40px 80px -30px rgba(10,20,60,.55);transform:rotate(1.5deg)}
-  .brochure img{border-radius:12px}
+  .media{position:relative}
+  .ft-features{display:grid;grid-template-columns:1fr 1fr;gap:14px;align-content:center}
+  .ft-features div{background:#fff;border-radius:16px;padding:16px;box-shadow:0 24px 48px -28px rgba(6,14,40,.45)}
+  .ft-thumb{aspect-ratio:4/3;border-radius:12px;overflow:hidden;margin-bottom:12px;padding:10px}
+  .ft-thumb img{width:100%;height:100%;object-fit:contain;display:block;transition:transform .4s ease}
+  .ft-features div:hover .ft-thumb img{transform:scale(1.06)}
+  .ft-thumb.blue{background:linear-gradient(160deg,#EEF2FF,#E0E7FF)}
+  .ft-thumb.mint{background:linear-gradient(160deg,#ECFDF5,#D1FAE5)}
+  .ft-thumb.amber{background:linear-gradient(160deg,#FFF7ED,#FFEDD5)}
+  .ft-thumb.violet{background:linear-gradient(160deg,#F5F3FF,#EDE9FE)}
+  .ft-features h4{color:var(--ink);font-size:15px;font-weight:600;margin-bottom:5px}
+  .ft-features p{color:var(--muted);font-size:13px;margin:0;font-weight:400;line-height:1.5}
+  @media(max-width:560px){.ft-features{gap:10px}}
   .stores{display:flex;gap:12px;margin-top:26px;justify-content:flex-start;flex-wrap:wrap}
   .store{display:flex;align-items:center;gap:10px;background:#000;color:#fff;padding:9px 18px 9px 14px;border-radius:12px;font-size:11px;line-height:1.15;transition:.2s;border:1px solid rgba(255,255,255,.25)}
   .store:hover{transform:translateY(-2px)}
@@ -122,18 +137,81 @@
   .store svg{width:24px;height:24px}
 
   /* ===== White sections ===== */
-  .stat{display:inline-flex;align-items:baseline;gap:10px;margin:8px 0 30px;padding:14px 22px;border-radius:14px;background:var(--soft);border:1px solid var(--line)}
-  .stat b{font-family:var(--font-display);font-size:38px;font-weight:800;color:var(--blue-deep);letter-spacing:-.03em}
-  .stat span{font-size:14px;color:var(--muted)}
-  .edu .photo{aspect-ratio:4/3}
+  .edu .photo{aspect-ratio:4/3;position:relative;overflow:visible}
+  .edu .photo img{border-radius:var(--r)}
   .custom .photo{aspect-ratio:4/3}
+  /* ===== Technology capabilities (terminal), tt- prefixed ===== */
+  .tt{
+    --tt-blue:var(--blue,#5B84F5);--tt-deep:var(--blue-deep,#3E68E0);--tt-navy:var(--navy,#0E1A3A);
+    --tt-violet:#8B5CF6;--tt-sky:#A9C1FF;--tt-ease:var(--ease,cubic-bezier(.22,.9,.32,1));
+    --tt-display:var(--font-display,'Sora','Plus Jakarta Sans',sans-serif);
+    --tt-mono:'IBM Plex Mono',ui-monospace,SFMono-Regular,Menlo,monospace;
+    position:relative;
+  }
+  .tt-stage{position:relative;border-radius:22px;padding:26px 0 0 26px;overflow:hidden;
+    background:
+      radial-gradient(60% 80% at 0% 0%,#C9D7FF 0%,transparent 60%),
+      radial-gradient(55% 70% at 100% 10%,#DDD0FF 0%,transparent 60%),
+      radial-gradient(70% 80% at 10% 100%,#9DB6FB 0%,transparent 65%),
+      linear-gradient(135deg,#E7EDFF,#D9E3FF 50%,#E9E2FF)}
+  .tt-stage::before{content:"";position:absolute;inset:0;opacity:.35;mix-blend-mode:overlay;
+    background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='140' height='140'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E")}
+  .tt-win{position:relative;background:linear-gradient(180deg,#0F1A36,#0B1430);color:#E6ECFA;
+    border-radius:18px 0 0 0;border:1px solid rgba(169,193,255,.14);border-right:0;border-bottom:0;
+    box-shadow:0 40px 90px -30px rgba(14,26,58,.65),0 0 0 1px rgba(255,255,255,.03) inset}
+  .tt-bar{display:flex;align-items:center;gap:12px;padding:10px 16px;border-bottom:1px solid rgba(169,193,255,.1)}
+  .tt-dots{display:flex;gap:8px}
+  .tt-dots i{width:9px;height:9px;border-radius:50%;background:#2A3557;box-shadow:inset 0 0 0 .5px rgba(0,0,0,.25)}
+  .tt-dots i:nth-child(1){background:#FF5F57}
+  .tt-dots i:nth-child(2){background:#FEBC2E}
+  .tt-dots i:nth-child(3){background:#28C840}
+  .tt-title{font-family:var(--tt-mono);font-size:11.5px;color:#C5D1EE}
+  .tt-body{padding:14px 20px 16px 20px;font-family:var(--tt-mono);font-size:11.5px;line-height:1.45}
+  .tt-line{display:flex;gap:12px;align-items:flex-start;white-space:normal}
+  .tt-line .g{flex:0 0 15px;display:inline-flex;justify-content:center;padding-top:4px}
+  .tt-line .g svg{width:12.5px;height:12.5px}
+  .tt-search{color:#5F6E94}
+  .tt-search .g{color:#5F6E94}
+  .tt-cmd{color:#7C8DB8;margin-bottom:9px}
+  .tt-cmd b{color:var(--tt-sky);font-weight:600}
+  .tt-caret{display:inline-block;width:8px;height:17px;margin-left:2px;vertical-align:-3px;background:var(--tt-sky);animation:ttBlink 1s steps(1) infinite}
+  .tt-item{margin-top:5px}
+  .tt-item .tick{color:#4ADE80}
+  .tt-item .name{color:#fff;font-weight:600}
+  .tt-sub{color:#C5D1EE;padding-left:24px;display:flex;gap:8px}
+  .tt-sub .l{color:#5F6E94;flex:0 0 auto}
+  .tt-apps{color:#7C8DB8}
+  .tt-apps em{font-style:normal;color:var(--tt-sky)}
+  .tt-done{margin-top:10px;color:#fff;font-weight:600}
+  .tt-done .g{color:#4ADE80}
+  .tt-done .t{color:#7C8DB8;font-weight:400}
+  .tt-q{margin-top:12px;font-family:'Plus Jakarta Sans',system-ui,sans-serif;font-size:12.5px;color:var(--tt-sky)}
+  .tt-a{margin-top:4px;font-family:'Plus Jakarta Sans',system-ui,sans-serif;font-size:clamp(13px,1.1vw,14.5px);line-height:1.4;color:#F4F7FF;font-weight:500}
+  .tt-a strong{font-weight:700;background:linear-gradient(90deg,#9FB7FF,#C4B5FD);-webkit-background-clip:text;background-clip:text;color:transparent}
+  .tt [data-step]{opacity:0;transform:translateY(6px);transition:opacity .45s var(--tt-ease),transform .45s var(--tt-ease)}
+  .tt [data-step].on{opacity:1;transform:none}
+  @keyframes ttBlink{50%{opacity:0}}
+  @media (prefers-reduced-motion:reduce){.tt [data-step]{opacity:1;transform:none;transition:none}.tt-caret{animation:none}}
+  @media (max-width:900px){.tt-stage{padding:24px 0 0 20px}.tt-body{padding:18px 18px 28px 18px;font-size:12.5px}}
+  .edu-features{display:grid;gap:18px;margin:26px 0 32px}
+  .edu-features div{display:flex;gap:16px;align-items:center}
+  .edu-features .thumb{flex:none;width:96px;height:76px;border-radius:12px;overflow:hidden;display:flex;align-items:center;justify-content:center;padding:8px}
+  .edu-features .thumb img{width:100%;height:100%;object-fit:contain}
+  .edu-features .thumb.blue{background:linear-gradient(160deg,#EEF2FF,#E0E7FF)}
+  .edu-features .thumb.violet{background:linear-gradient(160deg,#F5F3FF,#EDE9FE)}
+  .edu-features h4{font-size:15.5px;margin-bottom:4px;color:var(--ink);font-weight:600}
+  .edu-features p{font-size:14.5px;margin:0}
+  .float-stat{position:absolute;left:-28px;bottom:-28px;background:#fff;border-radius:18px;padding:18px 22px;box-shadow:0 30px 60px -28px rgba(10,20,60,.5);display:flex;align-items:center;gap:14px}
+  .float-stat b{font-family:var(--font-display);font-size:32px;font-weight:800;color:var(--blue-deep);letter-spacing:-.03em;line-height:1}
+  .float-stat span{font-size:12.5px;color:var(--muted);max-width:110px;display:block;line-height:1.35}
+  @media(max-width:640px){.float-stat{left:14px;bottom:-22px;padding:14px 18px}.float-stat b{font-size:26px}}
 
   .asia .photo{aspect-ratio:4/3;box-shadow:0 40px 80px -30px rgba(10,20,60,.55)}
   .asia-points{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:30px}
   .asia-points div{padding:16px 18px;border-radius:14px;background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.2);font-size:14px;font-weight:500}
 
   /* ===== Newsletter ===== */
-  .news{padding:90px 0;text-align:center}
+  .news{padding:120px 0;text-align:center}
   .news-card{max-width:860px;margin:0 auto}
   .news p{margin-top:12px}
   form{display:grid;grid-template-columns:1fr 1fr 1.4fr auto;gap:12px;margin-top:34px}
@@ -147,7 +225,7 @@
   @media(max-width:800px){form{grid-template-columns:1fr}form button{padding:15px}}
 
   /* ===== Footer ===== */
-  footer{background:var(--navy);color:#A5B0C8;padding:80px 0 34px;font-size:14px}
+  footer{background:var(--navy);color:#A5B0C8;padding:100px 0 34px;font-size:14px}
   .fgrid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1.3fr .8fr;gap:36px}
   footer h4{color:#fff;font-size:14px;font-weight:600;margin-bottom:18px}
   footer ul{list-style:none;display:grid;gap:11px}
@@ -170,6 +248,10 @@
     .logo img{height:36px}
     .sec,.welcome{padding:76px 0}
     .snapshot{padding:110px 0 130px}
+    .foodtrack{padding:28px 0 70px}
+    .curve-soft{height:50px}
+    .news{padding:70px 0}
+    footer{padding:60px 0 28px}
     .asia-points{grid-template-columns:1fr}
     .fgrid{grid-template-columns:1fr}
   }
@@ -305,7 +387,8 @@
   @media(max-width:1180px){nav{gap:22px;font-size:14px}}
 
   nav .dd{position:relative}
-  nav .top{display:flex;align-items:center;gap:6px;color:#1f2937;position:relative;padding:6px 0;cursor:pointer}
+  nav .top{display:flex;align-items:center;gap:6px;color:#1f2937;position:relative;padding:6px 0;cursor:pointer;transition:color .2s}
+  nav .dd:hover .top{color:var(--blue-deep)}
   nav .top svg{width:12px;height:12px;opacity:.55;transition:.2s}
   nav .top::after{content:"";position:absolute;left:0;right:0;bottom:0;height:2px;background:var(--blue);transform:scaleX(0);transition:.2s;transform-origin:left}
   nav .dd:hover .top::after,nav .top.active::after{transform:scaleX(1)}
@@ -393,6 +476,93 @@
   .page-hero .lead{animation-delay:.3s}
 
   .hero-video{width:100%;height:100%;object-fit:cover}
+
+  /* ===== FoodTrack flow visualization (ftf-prefixed, no clashes) ===== */
+  .ftf-wrap{overflow:hidden;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+  .ftf{position:relative;width:100%;aspect-ratio:1280/420;overflow:hidden;font-family:'Plus Jakarta Sans',system-ui,sans-serif;
+    background-color:#F6F8FD;background-image:linear-gradient(#E5E9F2 1px,transparent 1px),linear-gradient(90deg,#E5E9F2 1px,transparent 1px);background-size:28px 28px}
+  .ftf-stage{position:absolute;left:0;top:0;width:1280px;height:420px;transform-origin:0 0;transform:scale(var(--ftf-s,1))}
+  .ftf-stage *{box-sizing:border-box}
+  .ftf-svg{position:absolute;left:0;top:0}
+  .ftf-ecg{stroke-dasharray:260;animation:ftf-draw 2.4s ease-in-out infinite}
+  .ftf-flow{animation:ftf-dash 1.6s linear infinite}
+  .ftf-pulse{position:absolute;left:0;top:0;width:9px;height:9px;margin:-4.5px 0 0 -4.5px;border-radius:50%;animation:ftf-travel 2.4s linear infinite}
+  .ftf-pulse.t{background:#5B84F5;offset-path:path('M 460 78 C 590 78, 600 150, 700 150')}
+  .ftf-pulse.p{background:#8B5CF6;offset-path:path('M 316 195 C 520 195, 580 205, 700 205')}
+  .ftf-lane{position:absolute;font-family:'IBM Plex Mono',ui-monospace,monospace;font-size:12px;color:#6B7280;white-space:nowrap}
+  .ftf-card{position:absolute;background:#FFFFFF;border:1px solid #E5E9F2;box-shadow:0 8px 18px rgba(10,20,60,.10);overflow:hidden}
+  .ftf-ring{left:150px;top:30px;width:104px;height:96px;border-radius:16px;display:flex;align-items:center;justify-content:center}
+  .ftf-ring img{width:78px;height:82px;object-fit:contain;animation:ftf-ringspin 6s ease-in-out infinite}
+  .ftf-scan{left:150px;top:142px;width:160px;height:112px;border-radius:14px}
+  .ftf-scan img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+  .ftf-a{animation:ftf-swapA 8s ease-in-out infinite}
+  .ftf-b{animation:ftf-swapB 8s ease-in-out infinite}
+  .ftf-scanline{position:absolute;left:6px;right:6px;height:2px;background:#8B5CF6;box-shadow:0 0 8px 2px rgba(139,92,246,.6);animation:ftf-scanTall 2s ease-in-out infinite}
+  .ftf-tag{position:absolute;left:8px;top:8px;background:#3E68E0;color:#FFFFFF;font-size:11px;font-weight:600;padding:3px 8px;border-radius:99px}
+  .ftf-food{position:absolute;left:150px;top:266px;width:72px;height:72px;border-radius:50%;box-shadow:0 6px 14px rgba(10,20,60,.25);animation:ftf-roll 7s linear infinite}
+  .ftf-phone{position:absolute;left:700px;top:30px;width:210px;height:330px;overflow:hidden;border-radius:4px 4px 0 0}
+  .ftf-phone>img{width:215px;height:330px;display:block}
+  .ftf-phonescan{position:absolute;left:30px;top:94px;width:146px;height:63px;border-radius:6px;overflow:hidden}
+  .ftf-phonescan i{position:absolute;left:0;right:0;height:2px;background:#FFFFFF;box-shadow:0 0 10px 2px rgba(255,255,255,.9);animation:ftf-scan 1.6s ease-in-out infinite}
+  .ftf-phonescan b{position:absolute;inset:0;border:2px solid #FFFFFF;border-radius:6px;animation:ftf-flash 1.6s ease-in-out infinite}
+  .ftf-macro{position:absolute;left:960px;width:216px;display:flex;align-items:center;gap:10px;background:#FFFFFF;border:1px solid #E5E9F2;border-radius:12px;padding:9px 14px;font-size:14px;color:#111827;box-shadow:0 6px 16px rgba(10,20,60,.08);animation:ftf-macro 7s ease infinite}
+  .ftf-macro b{margin-left:auto;font-weight:600;color:#111827}
+  .ftf-dot{width:8px;height:8px;border-radius:50%;flex:none}
+  @keyframes ftf-roll{0%{transform:translateX(0) rotate(0);opacity:0}6%{opacity:1}88%{opacity:1}100%{transform:translateX(500px) rotate(300deg);opacity:0}}
+  @keyframes ftf-scan{0%,100%{top:2px}50%{top:58px}}
+  @keyframes ftf-flash{0%,100%{opacity:.25}50%{opacity:1}}
+  @keyframes ftf-travel{0%{offset-distance:0%;opacity:0}10%{opacity:1}90%{opacity:1}100%{offset-distance:100%;opacity:0}}
+  @keyframes ftf-draw{0%{stroke-dashoffset:260}60%,100%{stroke-dashoffset:0}}
+  @keyframes ftf-dash{to{stroke-dashoffset:-40}}
+  @keyframes ftf-ringspin{0%,100%{transform:rotate(-8deg) translateY(0)}50%{transform:rotate(8deg) translateY(-4px)}}
+  @keyframes ftf-swapA{0%,42%{opacity:1}50%,92%{opacity:0}100%{opacity:1}}
+  @keyframes ftf-swapB{0%,42%{opacity:0}50%,92%{opacity:1}100%{opacity:0}}
+  @keyframes ftf-scanTall{0%,100%{top:6px}50%{top:102px}}
+  @keyframes ftf-macro{0%,8%{opacity:0;transform:translateX(-24px)}18%,82%{opacity:1;transform:none}92%,100%{opacity:0;transform:translateX(12px)}}
+  .ftf-stage *{animation-play-state:paused}
+  .ftf:hover .ftf-stage *{animation-play-state:running}
+  @media (prefers-reduced-motion:reduce){.ftf *{animation:none!important}}
+
+  /* ===== Intelligent school dashboard animation (bt-/d- prefixed, no clashes) ===== */
+  :root{--bt-navy:#13294b;--bt-blue:#3a6bd6;--bt-teal:#009999;--bt-amber:#ed7d31;--bt-red:#ef4444;--bt-soft:#e9effb;--bt-line:#e3e9f2;--bt-muted:#8a9ab3;--bt-text:#41526b;--bt-loop:9s}
+  .bt-dash{margin:0;width:100%;max-width:680px}
+  .bt-dash svg{width:100%;height:auto;display:block;overflow:visible;font-family:inherit}
+  .bt-dash *{animation-duration:var(--bt-loop);animation-iteration-count:infinite;animation-fill-mode:both;animation-timing-function:ease-in-out}
+  .bt-dash .fb{transform-box:fill-box;transform-origin:center}
+  .bt-dash .fl{transform-box:fill-box;transform-origin:left center}
+  .d-bar{animation-name:d-bar;transform:scaleX(var(--w))}
+  @keyframes d-bar{0%,8%{transform:scaleX(0)}34%,88%{transform:scaleX(var(--w))}96%,100%{transform:scaleX(0)}}
+  .d2{animation-delay:.25s}.d3{animation-delay:.5s}
+  .d-scan{animation-name:d-scan}
+  @keyframes d-scan{0%,6%{transform:translateY(0);opacity:0}10%{opacity:1}40%{transform:translateY(190px);opacity:1}45%,100%{transform:translateY(190px);opacity:0}}
+  .d-badge1{animation-name:d-badge1}.d-badge2{animation-name:d-badge2}.d-badge3{animation-name:d-badge3}
+  @keyframes d-badge1{0%,16%{opacity:0;transform:scale(.7)}21%,88%{opacity:1;transform:scale(1)}95%,100%{opacity:0}}
+  @keyframes d-badge2{0%,26%{opacity:0;transform:scale(.7)}31%,88%{opacity:1;transform:scale(1)}95%,100%{opacity:0}}
+  @keyframes d-badge3{0%,36%{opacity:0;transform:scale(.7)}41%,88%{opacity:1;transform:scale(1)}95%,100%{opacity:0}}
+  .d-line{animation-name:d-line}
+  @keyframes d-line{0%,14%{stroke-dashoffset:100}50%,88%{stroke-dashoffset:0;opacity:1}95%,100%{stroke-dashoffset:0;opacity:0}}
+  .d-area{animation-name:d-area}
+  @keyframes d-area{0%,38%{opacity:0}54%,88%{opacity:1}95%,100%{opacity:0}}
+  .d-enddot{animation-name:d-enddot}
+  @keyframes d-enddot{0%,48%{opacity:0;transform:scale(0)}53%,88%{opacity:1;transform:scale(1)}95%,100%{opacity:0}}
+  .d-radar{animation-name:d-radar;transform-origin:0 0}
+  @keyframes d-radar{0%,14%{transform:scale(0);opacity:0}20%{opacity:1}48%,88%{transform:scale(1);opacity:1}95%,100%{transform:scale(1);opacity:0}}
+  .d-rdot{animation-name:d-enddot}
+  .d-toastB{animation-name:d-toastB}
+  @keyframes d-toastB{0%,74%{opacity:0;transform:translateY(-18px)}79%,90%{opacity:1;transform:none}96%,100%{opacity:0;transform:translateY(-18px)}}
+  .d-insight{animation-name:d-insight}
+  @keyframes d-insight{0%,50%{opacity:0;transform:translateY(16px)}56%,88%{opacity:1;transform:none}95%,100%{opacity:0;transform:translateY(16px)}}
+  .d-flag{animation-name:d-flag}
+  @keyframes d-flag{0%,50%{opacity:0}56%,88%{opacity:1}95%,100%{opacity:0}}
+  .d-toast{animation-name:d-toast}
+  @keyframes d-toast{0%,60%{opacity:0;transform:translateY(-18px)}65%,72%{opacity:1;transform:none}76%,100%{opacity:0;transform:translateY(-10px)}}
+  .d-chip{animation-name:d-chip;animation-duration:2s}
+  @keyframes d-chip{0%,100%{transform:scale(1)}50%{transform:scale(1.05)}}
+  .d-ring{animation-name:d-ring;animation-duration:2s;animation-timing-function:ease-out}
+  @keyframes d-ring{0%{transform:scale(1);opacity:.5}100%{transform:scale(1.35,1.7);opacity:0}}
+  .d-live{animation-name:d-live;animation-duration:1.2s}
+  @keyframes d-live{0%,100%{opacity:1}50%{opacity:.25}}
+  @media (prefers-reduced-motion:reduce){.bt-dash *{animation:none!important}.d-scan,.d-ring{opacity:0}}
 </style>
 </head>
 <body>
@@ -434,7 +604,7 @@
     </div>
     <div class="award">
       <img src="https://images.squarespace-cdn.com/content/v1/660d44d648e27710d1f2132a/09c24f5b-a131-44f4-909f-5ac8f0e963a7/BC2025_RD_t+%281%29.png?format=500w" alt="Lauréat Red Dot 2025">
-      <small>Lauréat Red Dot 2025</small>
+      <small>Décerné pour FoodTrack</small>
     </div>
   </div>
   <svg class="hero-curve" viewBox="0 0 1440 80" preserveAspectRatio="none"><path d="M0 30 Q720 110 1440 20 L1440 80 L0 80Z" fill="#fff"/></svg>
@@ -447,8 +617,7 @@
     <h2 class="welcome-title rv">Perfectionnement Intelligent. <span>Transformation de Vie.</span></h2>
     <div class="welcome-grid">
       <div class="rv">
-        <p>Bay Technologies est à l'avant-garde des technologies de demain, déterminée à renforcer le potentiel humain et le bien-être grâce à l'intelligence artificielle. Nous croyons que la véritable innovation naît de la fusion entre la technologie et les besoins humains profonds. Nos solutions offrent bien plus que des données : elles permettent une véritable transformation.</p>
-        <p style="margin-top:18px">Notre parcours est fermement soutenu par les Hong Kong Science and Technology Parks (HKSTP) et PolyVentures de l'Université Polytechnique de Hong Kong, ce qui valide notre crédibilité et nous positionne au sein d'un pôle d'innovation mondial.</p>
+        <p>Bay Technologies est à l'avant-garde de l'IA, renforçant le potentiel humain et le bien-être. Nos solutions offrent bien plus que des données — elles permettent une véritable transformation.</p>
         <div class="partners">
           <small>Soutenu par</small>
           <div class="partner-row">
@@ -457,9 +626,18 @@
             <img src="https://images.squarespace-cdn.com/content/v1/660d44d648e27710d1f2132a/a5f1bed1-9568-42cb-8059-436ecd540980/aws-activate.webp?format=500w" alt="AWS Activate" style="height:40px">
           </div>
         </div>
+        <div class="partners" style="margin-top:28px;padding-top:0;border-top:none">
+          <small>Partenaires</small>
+          <div class="partner-row">
+            <img src="assets/partners/classpass.png" alt="ClassPass" style="height:28px">
+            <img src="assets/partners/hung-fook-tong.png" alt="Hung Fook Tong" style="height:44px">
+            <img src="assets/partners/yiluda.png" alt="Yiluda" style="height:34px">
+            <img src="assets/partners/protea.jpg" alt="Protea" style="height:30px;border-radius:6px">
+          </div>
+        </div>
       </div>
-      <div class="photo rv">
-        <img src="https://images.squarespace-cdn.com/content/v1/660d44d648e27710d1f2132a/34a1f91c-cdb1-415c-8650-b8bbc80dbac8/food+track+intro.png?format=1000w" alt="Person holding a smartphone with the FoodTrack app over a plate of vegetables and quinoa">
+      <div class="photo media rv">
+        <img src="https://images.squarespace-cdn.com/content/v1/660d44d648e27710d1f2132a/7832ce78-68a2-4742-832b-7a70d44c9d25/Awards+from+Hong+Kong+PolyU+-+a+top+research+institute?format=1000w" alt="Récompenses de l'Université Polytechnique de Hong Kong (PolyU)">
       </div>
     </div>
   </div>
@@ -480,19 +658,86 @@
   <div class="wrap split">
     <div class="rv">
       <span class="kicker">Produit phare · Bien-être</span>
-      <h2>FoodTrack : la plateforme d’<span class="underline">alimentation saine</span> alimentée par l’IA</h2>
-      <p>FoodTrack révolutionne l'alimentation saine en rendant la gestion nutritionnelle simple et engageante. En fusionnant l'IA avancée avec la médecine traditionnelle orientale et la science nutritionnelle occidentale moderne, FoodTrack offre une expérience de santé alimentaire complète et personnalisée.</p>
-      <p>Les utilisateurs photographient simplement leur langue et leur visage, puis répondent à des questions interactives pour générer instantanément un profil de santé et recevoir des recommandations diététiques personnalisées. L'application reconnaît les aliments à partir de photos, fournissant des analyses nutritionnelles précises — calories, protéines, lipides, glucides, cholestérol, purines et sucres — éliminant toute saisie manuelle fastidieuse. L'application personnalise davantage les recommandations en analysant des données multidimensionnelles telles que le niveau d'activité, la qualité du sommeil et les ratios de nutriments. FoodTrack introduit un animal virtuel unique, reflétant la santé de l'utilisateur et offrant des rappels ludiques et gamifiés, tandis que des animations 3D vivantes transforment les données en visuels engageants.</p>
-      <p>Grâce à une interface claire et intuitive, FoodTrack est accessible à tous, guidant les utilisateurs de manière fluide grâce à un accompagnement interactif et à un retour instantané de l'IA. L'application s'intègre aux objets connectés et aux applications de fitness, incarnant l'avenir d'une gestion de la santé holistique et centrée sur l'utilisateur.</p>
+      <h2>FoodTrack : la plateforme <span class="underline">d'alimentation saine</span> alimentée par l'IA</h2>
+      <p>En fusionnant l'IA avec la médecine orientale et la science nutritionnelle occidentale, FoodTrack transforme les habitudes quotidiennes en une expérience de santé alimentaire personnalisée.</p>
       <div class="stores">
-        <a class="store" href="https://apps.apple.com/us/app/foodtrack-calorie-tracker/id6738472579?platform=iphone" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M16.4 12.6c0-2.6 2.1-3.8 2.2-3.9-1.2-1.8-3.1-2-3.7-2-1.6-.2-3.1.9-3.9.9-.8 0-2-.9-3.4-.9-1.7 0-3.3 1-4.2 2.6-1.8 3.1-.5 7.7 1.3 10.2.9 1.2 1.9 2.6 3.2 2.6 1.3-.1 1.8-.8 3.3-.8 1.6 0 2 .8 3.4.8 1.4 0 2.3-1.3 3.1-2.5 1-1.4 1.4-2.8 1.4-2.9-.1 0-2.7-1-2.7-4.1zM13.9 5c.7-.9 1.2-2 1-3.2-1 0-2.3.7-3 1.6-.7.8-1.2 2-1.1 3.1 1.2.1 2.3-.6 3.1-1.5z"/></svg><span>Download on the<b>App Store</b></span></a>
-        <a class="store" href="https://play.google.com/store/apps/details?id=com.gbat.ai.foodtrack" target="_blank" rel="noopener"><svg viewBox="0 0 24 24"><path fill="#34A853" d="M3.6 1.8l10.6 10.2L3.6 22.2c-.4-.2-.6-.6-.6-1.1V2.9c0-.5.2-.9.6-1.1z"/><path fill="#FBBC04" d="M19.5 9.7l2.8 1.6c.9.5.9 1.8 0 2.3l-2.8 1.6-3-2.8z"/><path fill="#EA4335" d="M15.6 13.4l2.6 2.5-11.9 6.8z"/><path fill="#4285F4" d="M6.3 1.3l11.9 6.8-2.6 2.5z"/></svg><span>GET IT ON<b>Google Play</b></span></a>
+        <a class="store" href="https://apps.apple.com/us/app/foodtrack-calorie-tracker/id6738472579?platform=iphone" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M16.4 12.6c0-2.6 2.1-3.8 2.2-3.9-1.2-1.8-3.1-2-3.7-2-1.6-.2-3.1.9-3.9.9-.8 0-2-.9-3.4-.9-1.7 0-3.3 1-4.2 2.6-1.8 3.1-.5 7.7 1.3 10.2.9 1.2 1.9 2.6 3.2 2.6 1.3-.1 1.8-.8 3.3-.8 1.6 0 2 .8 3.4.8 1.4 0 2.3-1.3 3.1-2.5 1-1.4 1.4-2.8 1.4-2.9-.1 0-2.7-1-2.7-4.1zM13.9 5c.7-.9 1.2-2 1-3.2-1 0-2.3.7-3 1.6-.7.8-1.2 2-1.1 3.1 1.2.1 2.3-.6 3.1-1.5z"/></svg><span>Télécharger sur l'<b>App Store</b></span></a>
+        <a class="store" href="https://play.google.com/store/apps/details?id=com.gbat.ai.foodtrack" target="_blank" rel="noopener"><svg viewBox="0 0 24 24"><path fill="#34A853" d="M3.6 1.8l10.6 10.2L3.6 22.2c-.4-.2-.6-.6-.6-1.1V2.9c0-.5.2-.9.6-1.1z"/><path fill="#FBBC04" d="M19.5 9.7l2.8 1.6c.9.5.9 1.8 0 2.3l-2.8 1.6-3-2.8z"/><path fill="#EA4335" d="M15.6 13.4l2.6 2.5-11.9 6.8z"/><path fill="#4285F4" d="M6.3 1.3l11.9 6.8-2.6 2.5z"/></svg><span>DISPONIBLE SUR<b>Google Play</b></span></a>
+        <a class="store" href="https://xinera.ai" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M3 12h18"/><path d="M12 3c2.6 2.6 4 6 4 9s-1.4 6.4-4 9c-2.6-2.6-4-6-4-9s1.4-6.4 4-9z"/></svg><span><b>Xinera</b></span></a>
       </div>
     </div>
-    <div class="media rv">
-      <div class="brochure"><img src="https://images.squarespace-cdn.com/content/v1/660d44d648e27710d1f2132a/fc3c1332-54a0-47bc-931d-52d0cc4980c5/Screenshot+2025-10-03+at+5.11.59%E2%80%AFPM.png?format=1000w" alt="Hong Kong PolyU brochure featuring Bay Technologies' AI-powered Healthy Diet Platform"></div>
+    <div class="ft-features">
+      <div>
+        <div class="ft-thumb blue"><img src="assets/foodtrack/tongue-scan.png" alt="La mascotte ourson de FoodTrack prenant un selfie de scan de la langue avec un téléphone" loading="lazy"></div>
+        <h4>Scan de la langue et du visage</h4>
+        <p>Une photo suffit pour créer instantanément votre profil de santé personnel.</p>
+      </div>
+      <div>
+        <div class="ft-thumb mint"><img src="assets/foodtrack/food-recognition.png" alt="La mascotte ourson de FoodTrack photographiant un bol de nourriture pour l'enregistrer" loading="lazy"></div>
+        <h4>Reconnaissance alimentaire instantanée</h4>
+        <p>Photographiez un repas pour obtenir calories, protéines, glucides et plus — sans saisie manuelle.</p>
+      </div>
+      <div>
+        <div class="ft-thumb amber"><img src="assets/foodtrack/virtual-pet.png" alt="Le compagnon ourson virtuel ludique de FoodTrack, souriant" loading="lazy"></div>
+        <h4>Animal virtuel ludique</h4>
+        <p>Un compagnon ludique qui reflète votre santé et encourage de bonnes habitudes.</p>
+      </div>
+      <div>
+        <div class="ft-thumb violet"><img src="assets/foodtrack/wearable-ring.png" alt="La mascotte ourson de FoodTrack tenant une bague connectée" loading="lazy"></div>
+        <h4>Intégration avec objets connectés</h4>
+        <p>Se synchronise avec une bague connectée pour suivre sommeil, activité et nutrition en un coup d'œil.</p>
+      </div>
     </div>
   </div>
+  <svg class="curve-soft" viewBox="0 0 1440 90" preserveAspectRatio="none"><path d="M0 90 L0 20 Q720 130 1440 20 L1440 90Z" fill="#F6F8FD"/></svg>
+</section>
+
+<!-- FOODTRACK FLOW VISUALIZATION -->
+<section class="sec" style="padding:0 0 50px">
+    <div class="ftf-wrap rv">
+      <div class="ftf" role="img" aria-label="Une bague connectée, des scans de la langue et du visage, et des photos de repas alimentent l'application FoodTrack, qui renvoie une analyse nutritionnelle et un bilan quotidien.">
+        <div class="ftf-stage" aria-hidden="true">
+          <svg class="ftf-svg" width="1280" height="420" viewBox="0 0 1280 420">
+            <path class="ftf-ecg" d="M 262 78 L 300 78 L 312 60 L 324 98 L 336 44 L 348 90 L 358 78 L 400 78 L 412 64 L 424 92 L 436 78 L 460 78" fill="none" stroke="#5B84F5" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+            <path class="ftf-flow" d="M 460 78 C 590 78, 600 150, 700 150" fill="none" stroke="#9AA7C7" stroke-width="1.5" stroke-dasharray="4 6"/>
+            <path class="ftf-flow" d="M 316 195 C 520 195, 580 205, 700 205" fill="none" stroke="#9AA7C7" stroke-width="1.5" stroke-dasharray="4 6"/>
+            <path d="M 150 340 L 705 340" fill="none" stroke="#9AA7C7" stroke-width="1.5"/>
+          </svg>
+          <div class="ftf-pulse t"></div>
+          <div class="ftf-pulse t" style="animation-delay:1.2s"></div>
+          <div class="ftf-pulse p" style="animation-delay:.5s"></div>
+          <div class="ftf-pulse p" style="animation-delay:1.7s"></div>
+          <div class="ftf-card ftf-ring"><img src="assets/foodtrack/flow/ring.png" alt=""></div>
+          <span class="ftf-lane" style="left:270px;top:104px">Bague connectée · sommeil, rythme cardiaque, mouvement</span>
+          <div class="ftf-card ftf-scan">
+            <img class="ftf-a" src="assets/foodtrack/flow/tongue.jpg" alt="">
+            <img class="ftf-b" src="assets/foodtrack/flow/face.jpg" alt="">
+            <span class="ftf-scanline"></span>
+            <span class="ftf-tag ftf-a">Langue</span>
+            <span class="ftf-tag ftf-b">Visage</span>
+          </div>
+          <span class="ftf-lane" style="left:330px;top:214px">Scan langue + visage</span>
+          <img class="ftf-food" src="assets/foodtrack/flow/f1.png" alt="">
+          <img class="ftf-food" src="assets/foodtrack/flow/f2.png" alt="" style="animation-delay:-1.75s">
+          <img class="ftf-food" src="assets/foodtrack/flow/f3.png" alt="" style="animation-delay:-3.5s">
+          <img class="ftf-food" src="assets/foodtrack/flow/f4.png" alt="" style="animation-delay:-5.25s">
+          <span class="ftf-lane" style="left:150px;top:352px">Photographiez un repas</span>
+          <div class="ftf-phone">
+            <img src="assets/foodtrack/flow/phone.jpg" alt="">
+            <div class="ftf-phonescan"><i></i><b></b></div>
+          </div>
+          <span class="ftf-lane" style="left:742px;top:378px">L'IA fait la synthèse</span>
+          <span class="ftf-lane" style="left:960px;top:14px">Votre bilan quotidien</span>
+          <div class="ftf-macro" style="top:40px;animation-delay:.2s"><span class="ftf-dot" style="background:#F59E0B"></span>Calories<b>750</b></div>
+          <div class="ftf-macro" style="top:88px;animation-delay:.45s"><span class="ftf-dot" style="background:#F59E0B"></span>Glucides<b>55 g</b></div>
+          <div class="ftf-macro" style="top:136px;animation-delay:.7s"><span class="ftf-dot" style="background:#5B84F5"></span>Protéines<b>51 g</b></div>
+          <div class="ftf-macro" style="top:184px;animation-delay:.95s"><span class="ftf-dot" style="background:#8B5CF6"></span>Lipides<b>36 g</b></div>
+          <div class="ftf-macro" style="top:244px;animation-delay:1.3s"><span class="ftf-dot" style="background:#8B5CF6"></span>Langue<b>Chaleur-humidité</b></div>
+          <div class="ftf-macro" style="top:292px;animation-delay:1.55s"><span class="ftf-dot" style="background:#8B5CF6"></span>Visage<b>Chaude, rougie</b></div>
+          <div class="ftf-macro" style="top:340px;animation-delay:1.8s"><span class="ftf-dot" style="background:#5B84F5"></span>Bague<b>Sommeil · récupération</b></div>
+        </div>
+      </div>
+    </div>
 </section>
 
 <!-- INTELLIGENT SCHOOL -->
@@ -501,42 +746,257 @@
     <div class="rv">
       <span class="kicker">Produit phare · Éducation</span>
       <h2>Gestion scolaire <span class="underline-blue">intelligente</span></h2>
-      <div class="stat"><b>280+</b><span>écoles ont adopté le système</span></div>
-      <p>Notre IA basée sur le SaaS libère les enseignants du fardeau des tâches quotidiennes fastidieuses, leur permettant de consacrer leur temps et leur énergie à davantage d'élèves et de résoudre le conflit entre les besoins d'apprentissage personnalisés des élèves et la disponibilité limitée des enseignants.</p>
-      <p>Pour les élèves, elle diagnostique les cadres de connaissances individuels et les besoins d'apprentissage, rendant possible un apprentissage personnalisé et sur mesure, améliorant ainsi la pertinence, l'efficacité et l'approche scientifique de l'enseignement et de l'apprentissage. Le système a été adopté par plus de 280 écoles.</p>
+      <p>Notre IA basée sur le SaaS libère les enseignants des tâches routinières et personnalise l'apprentissage pour chaque élève.</p>
+      <div class="edu-features">
+        <div>
+          <div class="thumb blue"><img src="assets/intelligent-education/homework-dashboard.png" alt="Système de gestion des devoirs affiché sur ordinateur, tablette et téléphone" loading="lazy"></div>
+          <div><h4>Du temps rendu aux enseignants</h4><p>L'IA prend en charge les tâches répétitives, laissant les enseignants se concentrer sur leurs élèves.</p></div>
+        </div>
+        <div>
+          <div class="thumb violet"><img src="assets/intelligent-education/smart-pen.png" alt="Stylo intelligent 4G et coffret utilisés pour capturer le travail des élèves" loading="lazy"></div>
+          <div><h4>Parcours d'apprentissage personnalisés</h4><p>Diagnostique les lacunes de chaque élève pour adapter la suite de son apprentissage.</p></div>
+        </div>
+      </div>
       <div style="margin-top:34px"><a href="contact.html" class="btn">Contactez-nous pour une démo <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div>
     </div>
-    <div class="photo media rv">
-      <img src="https://images.squarespace-cdn.com/content/v1/660d44d648e27710d1f2132a/cd251c59-5321-43e2-bc98-2a94efc46162/Intelligent+school?format=1000w" alt="Education icons connected around a gear with a graduation cap">
+    <div class="media rv">
+      <figure class="bt-dash" aria-label="Tableau de bord scolaire animé : l'IA suit la maîtrise des points de connaissance, signale un point faible, génère des exercices à partir du carnet d'erreurs, trouve un enseignant remplaçant et suit la lecture des avis par les parents">
+        <svg viewBox="0 -14 640 464" role="img">
+          <defs>
+            <filter id="dsh" x="-10%" y="-10%" width="120%" height="130%"><feDropShadow dx="0" dy="14" stdDeviation="16" flood-color="#0f2a4a" flood-opacity=".14"/></filter>
+            <filter id="dsh2" x="-20%" y="-30%" width="140%" height="190%"><feDropShadow dx="0" dy="8" stdDeviation="9" flood-color="#0f2a4a" flood-opacity=".22"/></filter>
+            <linearGradient id="dscan" x1="0" y1="0" x2="0" y2="1">
+              <stop offset="0" stop-color="var(--bt-blue)" stop-opacity="0"/>
+              <stop offset=".85" stop-color="var(--bt-blue)" stop-opacity=".10"/>
+              <stop offset="1" stop-color="var(--bt-blue)" stop-opacity=".45"/>
+            </linearGradient>
+            <linearGradient id="darea" x1="0" y1="0" x2="0" y2="1">
+              <stop offset="0" stop-color="var(--bt-teal)" stop-opacity=".28"/>
+              <stop offset="1" stop-color="var(--bt-teal)" stop-opacity="0"/>
+            </linearGradient>
+            <clipPath id="dlist"><rect x="156" y="214" width="274" height="200"/></clipPath>
+            <clipPath id="cp1"><circle cx="182" cy="246" r="17"/></clipPath>
+            <clipPath id="cp2"><circle cx="182" cy="310" r="17"/></clipPath>
+            <clipPath id="cp3"><circle cx="182" cy="374" r="17"/></clipPath>
+            <clipPath id="cpT"><circle cx="38" cy="398" r="15"/></clipPath>
+          </defs>
+
+          <rect x="10" y="10" width="620" height="420" rx="16" fill="#fff" stroke="var(--bt-line)" filter="url(#dsh)"/>
+          <path d="M10 26a16 16 0 0 1 16-16h588a16 16 0 0 1 16 16v18H10z" fill="#f6f8fb"/>
+          <path d="M10 44h620" stroke="var(--bt-line)"/>
+          <circle cx="30" cy="27" r="5" fill="#ff6b6b"/><circle cx="46" cy="27" r="5" fill="#ffc94d"/><circle cx="62" cy="27" r="5" fill="#4cd38a"/>
+          <rect x="220" y="18" width="200" height="18" rx="9" fill="#fff" stroke="var(--bt-line)"/>
+          <text x="320" y="31" text-anchor="middle" font-size="10" fill="var(--bt-muted)">tableau de bord · Classe 7B</text>
+
+          <path d="M10 44h130v386H26a16 16 0 0 1-16-16z" fill="#f8faff"/>
+          <path d="M140 44v386" stroke="var(--bt-line)"/>
+          <rect x="24" y="60" width="24" height="24" rx="7" fill="var(--bt-blue)"/>
+          <path d="M36 65l1.7 5 5 1.7-5 1.7-1.7 5-1.7-5-5-1.7 5-1.7z" fill="#fff"/>
+          <text x="56" y="77" font-size="13" font-weight="700" fill="var(--bt-navy)">家掌通 <tspan font-size="10" fill="var(--bt-muted)" font-weight="600">K12</tspan></text>
+          <g font-size="10.5" font-weight="500" fill="var(--bt-text)">
+            <rect x="28" y="112" width="10" height="10" rx="3" fill="none" stroke="var(--bt-muted)" stroke-width="1.5"/><text x="45" y="121">Campus</text>
+            <rect x="28" y="142" width="10" height="10" rx="3" fill="none" stroke="var(--bt-muted)" stroke-width="1.5"/><text x="45" y="151">Enseignement</text>
+            <rect x="18" y="164" width="114" height="26" rx="8" fill="var(--bt-soft)"/><rect x="28" y="172" width="10" height="10" rx="3" fill="var(--bt-blue)"/><text x="45" y="181" fill="var(--bt-blue)" font-weight="600" textLength="84" lengthAdjust="spacingAndGlyphs">Analytique d'apprentissage</text>
+            <rect x="28" y="202" width="10" height="10" rx="3" fill="none" stroke="var(--bt-muted)" stroke-width="1.5"/><text x="45" y="211">Bureau</text>
+            <rect x="28" y="232" width="10" height="10" rx="3" fill="none" stroke="var(--bt-muted)" stroke-width="1.5"/><text x="45" y="241">Famille-école</text>
+            <rect x="28" y="262" width="10" height="10" rx="3" fill="none" stroke="var(--bt-muted)" stroke-width="1.5"/><text x="45" y="271">Cinq éducations</text>
+            <rect x="28" y="292" width="10" height="10" rx="3" fill="none" stroke="var(--bt-muted)" stroke-width="1.5"/><text x="45" y="301">Sécurité du campus</text>
+            <rect x="28" y="322" width="10" height="10" rx="3" fill="none" stroke="var(--bt-muted)" stroke-width="1.5"/><text x="45" y="331">Cantine transparente</text>
+          </g>
+          <path d="M20 372h110" stroke="var(--bt-line)"/>
+          <circle cx="38" cy="398" r="15" fill="#cfe0ff"/><text x="38" y="402" text-anchor="middle" font-size="10" font-weight="700" fill="var(--bt-blue)">JC</text>
+          <image onerror="this.remove()" clip-path="url(#cpT)" x="23" y="383" width="30" height="30" preserveAspectRatio="xMidYMid slice"
+            href="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=120&amp;h=120&amp;fit=crop&amp;crop=faces"/>
+          <text x="60" y="396" font-size="11" font-weight="600" fill="var(--bt-navy)">Mr. J. Chen</text>
+          <text x="60" y="409" font-size="9.5" fill="var(--bt-muted)">Professeur de mathématiques</text>
+
+          <text x="156" y="76" font-size="17" font-weight="700" fill="var(--bt-navy)">Classe 7B · Mathématiques</text>
+          <text x="156" y="94" font-size="10.5" fill="var(--bt-muted)">32 élèves · Analytique d'apprentissage · Semaine 6</text>
+          <g>
+            <rect x="156" y="110" width="142" height="62" rx="12" fill="#fff" stroke="var(--bt-line)"/>
+            <text x="170" y="129" font-size="10" fill="var(--bt-muted)">Entrées au portail (reconnaissance faciale)</text>
+            <text x="170" y="152" font-size="20" font-weight="700" fill="var(--bt-navy)"><tspan class="d-count" data-to="96">96</tspan>%</text>
+            <rect x="236" y="146" width="48" height="5" rx="2.5" fill="var(--bt-soft)"/>
+            <rect class="d-bar fl" style="--w:.96" x="236" y="146" width="48" height="5" rx="2.5" fill="var(--bt-teal)"/>
+
+            <rect x="314" y="110" width="142" height="62" rx="12" fill="#fff" stroke="var(--bt-line)"/>
+            <text x="328" y="129" font-size="10" fill="var(--bt-muted)">Avis lus par les parents</text>
+            <text x="328" y="152" font-size="20" font-weight="700" fill="var(--bt-navy)"><tspan class="d-count" data-to="31">31</tspan></text>
+            <text x="352" y="152" font-size="10" fill="var(--bt-muted)">/ 32</text>
+            <rect x="394" y="146" width="48" height="5" rx="2.5" fill="var(--bt-soft)"/>
+            <rect class="d-bar d2 fl" style="--w:.97" x="394" y="146" width="48" height="5" rx="2.5" fill="var(--bt-blue)"/>
+
+            <rect x="472" y="110" width="142" height="62" rx="12" fill="#fff" stroke="var(--bt-line)"/>
+            <text x="486" y="129" font-size="10" fill="var(--bt-muted)">Devoirs corrigés automatiquement</text>
+            <text x="486" y="152" font-size="20" font-weight="700" fill="var(--bt-navy)"><tspan class="d-count" data-to="124">124</tspan></text>
+            <text x="526" y="152" font-size="10" fill="var(--bt-muted)">/ 124</text>
+            <rect x="562" y="146" width="38" height="5" rx="2.5" fill="var(--bt-soft)"/>
+            <rect class="d-bar d3 fl" style="--w:1" x="562" y="146" width="38" height="5" rx="2.5" fill="var(--bt-amber)"/>
+          </g>
+
+          <rect x="156" y="186" width="274" height="228" rx="12" fill="#fff" stroke="var(--bt-line)"/>
+          <text x="170" y="206" font-size="12" font-weight="700" fill="var(--bt-navy)">Maîtrise des points de connaissance</text>
+          <circle class="d-live" cx="378" cy="202" r="3.5" fill="var(--bt-teal)"/>
+          <text x="386" y="206" font-size="9.5" fill="var(--bt-muted)">En direct</text>
+
+          <rect class="d-flag" x="162" y="219" width="262" height="56" rx="10" fill="#fff8eb" stroke="#fbd38d"/>
+          <circle cx="182" cy="246" r="17" fill="#ffe2e8"/><text x="182" y="250" text-anchor="middle" font-size="11" font-weight="700" fill="#d6456b">ML</text>
+          <image onerror="this.remove()" clip-path="url(#cp1)" x="165" y="229" width="34" height="34" preserveAspectRatio="xMidYMid slice"
+            href="https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=120&amp;h=120&amp;fit=crop&amp;crop=faces"/>
+          <text x="208" y="240" font-size="12" font-weight="600" fill="var(--bt-navy)">Maya Lin</text>
+          <text x="208" y="253" font-size="9.5" fill="var(--bt-muted)">Point faible : opérations sur les fractions</text>
+          <rect x="208" y="261" width="140" height="5" rx="2.5" fill="var(--bt-soft)"/>
+          <rect class="d-bar fl" style="--w:.57" x="208" y="261" width="140" height="5" rx="2.5" fill="var(--bt-amber)"/>
+          <g class="d-badge1 fb">
+            <rect x="360" y="236" width="58" height="20" rx="10" fill="#fff1d6"/>
+            <text x="389" y="250" text-anchor="middle" font-size="9.5" font-weight="700" fill="#b46a00">Point faible</text>
+          </g>
+
+          <circle cx="182" cy="310" r="17" fill="#d9e6ff"/><text x="182" y="314" text-anchor="middle" font-size="11" font-weight="700" fill="var(--bt-blue)">DW</text>
+          <image onerror="this.remove()" clip-path="url(#cp2)" x="165" y="293" width="34" height="34" preserveAspectRatio="xMidYMid slice"
+            href="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=120&amp;h=120&amp;fit=crop&amp;crop=faces"/>
+          <text x="208" y="304" font-size="12" font-weight="600" fill="var(--bt-navy)">Daniel Wong</text>
+          <text x="208" y="317" font-size="9.5" fill="var(--bt-muted)">Algèbre · 86 % maîtrisé</text>
+          <rect x="208" y="325" width="140" height="5" rx="2.5" fill="var(--bt-soft)"/>
+          <rect class="d-bar d2 fl" style="--w:.86" x="208" y="325" width="140" height="5" rx="2.5" fill="var(--bt-blue)"/>
+          <g class="d-badge2 fb">
+            <rect x="360" y="300" width="58" height="20" rx="10" fill="#e3edff"/>
+            <text x="389" y="314" text-anchor="middle" font-size="9.5" font-weight="700" fill="var(--bt-blue)">Sur la bonne voie</text>
+          </g>
+          <path d="M170 282h246" stroke="var(--bt-line)"/>
+
+          <circle cx="182" cy="374" r="17" fill="#d3f5ef"/><text x="182" y="378" text-anchor="middle" font-size="11" font-weight="700" fill="#0d8f82">AR</text>
+          <image onerror="this.remove()" clip-path="url(#cp3)" x="165" y="357" width="34" height="34" preserveAspectRatio="xMidYMid slice"
+            href="https://images.unsplash.com/photo-1544005313-94ddf0286df2?w=120&amp;h=120&amp;fit=crop&amp;crop=faces"/>
+          <text x="208" y="368" font-size="12" font-weight="600" fill="var(--bt-navy)">Aisha Rahman</text>
+          <text x="208" y="381" font-size="9.5" fill="var(--bt-muted)">Géométrie · 100 % maîtrisé</text>
+          <rect x="208" y="389" width="140" height="5" rx="2.5" fill="var(--bt-soft)"/>
+          <rect class="d-bar d3 fl" style="--w:1" x="208" y="389" width="140" height="5" rx="2.5" fill="var(--bt-teal)"/>
+          <g class="d-badge3 fb">
+            <rect x="360" y="364" width="58" height="20" rx="10" fill="#d9f7f2"/>
+            <text x="389" y="378" text-anchor="middle" font-size="9.5" font-weight="700" fill="#0d8f82">Excellent</text>
+          </g>
+          <path d="M170 346h246" stroke="var(--bt-line)"/>
+
+          <g clip-path="url(#dlist)">
+            <rect class="d-scan" x="156" y="176" width="274" height="44" fill="url(#dscan)"/>
+          </g>
+
+          <rect x="446" y="186" width="168" height="116" rx="12" fill="#fff" stroke="var(--bt-line)"/>
+          <text x="460" y="204" font-size="11.5" font-weight="700" fill="var(--bt-navy)">Cinq éducations</text>
+          <text x="600" y="204" text-anchor="end" font-size="9" fill="var(--bt-muted)">Classe 7B</text>
+          <g transform="translate(530 256)">
+            <polygon points="0,-34 32.3,-10.5 20,27.5 -20,27.5 -32.3,-10.5" fill="none" stroke="var(--bt-line)" stroke-width="1.2"/>
+            <polygon points="0,-17 16.2,-5.3 10,13.8 -10,13.8 -16.2,-5.3" fill="none" stroke="var(--bt-line)" stroke-width="1"/>
+            <path d="M0 0L0-34M0 0L32.3-10.5M0 0L20 27.5M0 0L-20 27.5M0 0L-32.3-10.5" stroke="var(--bt-line)" stroke-width="1"/>
+            <polygon class="d-radar" points="0,-30.6 27.5,-8.9 14,19.3 -16,22 -24.2,-7.9" fill="var(--bt-teal)" fill-opacity=".22" stroke="var(--bt-teal)" stroke-width="2" stroke-linejoin="round"/>
+            <g fill="var(--bt-teal)">
+              <circle class="d-rdot fb" cx="0" cy="-30.6" r="2.8"/><circle class="d-rdot fb" cx="27.5" cy="-8.9" r="2.8"/>
+              <circle class="d-rdot fb" cx="14" cy="19.3" r="2.8"/><circle class="d-rdot fb" cx="-16" cy="22" r="2.8"/>
+              <circle class="d-rdot fb" cx="-24.2" cy="-7.9" r="2.8"/>
+            </g>
+            <g font-size="8.5" font-weight="600" fill="var(--bt-text)">
+              <text x="0" y="-38" text-anchor="middle">Moral</text>
+              <text x="36" y="-9">Intellect</text>
+              <text x="24" y="40" text-anchor="middle">Physique</text>
+              <text x="-24" y="40" text-anchor="middle">Arts</text>
+              <text x="-36" y="-9" text-anchor="end">Travail</text>
+            </g>
+          </g>
+
+          <rect x="446" y="314" width="168" height="100" rx="12" fill="var(--bt-soft)"/>
+          <text x="530" y="360" text-anchor="middle" font-size="9.5" fill="var(--bt-muted)">Analyse en cours…</text>
+          <g class="d-insight">
+            <rect x="446" y="314" width="168" height="100" rx="12" fill="var(--bt-navy)"/>
+            <path d="M464 328l1.4 3.8 3.8 1.4-3.8 1.4-1.4 3.8-1.4-3.8-3.8-1.4 3.8-1.4z" fill="#3fd0c9"/>
+            <text x="474" y="337" font-size="10" font-weight="700" fill="#3fd0c9">Révision des erreurs · IA</text>
+            <text font-size="10.5" fill="#fff"><tspan x="460" y="356">Maya a manqué 3 questions sur les fractions.</tspan><tspan x="460" y="370" fill="#b8c6dc">5 nouveaux exercices</tspan><tspan x="460" y="383" fill="#b8c6dc">envoyés à ses parents.</tspan></text>
+            <rect x="460" y="391" width="84" height="16" rx="8" fill="var(--bt-teal)"/>
+            <text x="502" y="402" text-anchor="middle" font-size="9" font-weight="700" fill="#fff">Ouvrir le carnet d'erreurs</text>
+          </g>
+
+          <g class="d-toast">
+            <rect x="186" y="-6" width="268" height="42" rx="12" fill="#fff" stroke="var(--bt-line)" filter="url(#dsh2)"/>
+            <circle cx="208" cy="15" r="11" fill="var(--bt-blue)"/>
+            <path d="M203 15l3.5 3.5 6.5-7" fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+            <text x="228" y="12" font-size="11.5" font-weight="700" fill="var(--bt-navy)">Enseignant remplaçant trouvé</text>
+            <text x="228" y="25" font-size="9.5" fill="var(--bt-muted)">Congé approuvé · Mme Ho assure le cours 3</text>
+          </g>
+          <g class="d-toastB">
+            <rect x="186" y="-6" width="268" height="42" rx="12" fill="#fff" stroke="var(--bt-line)" filter="url(#dsh2)"/>
+            <circle cx="208" cy="15" r="11" fill="var(--bt-teal)"/>
+            <path d="M203 15l3.5 3.5 6.5-7" fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+            <text x="228" y="12" font-size="11.5" font-weight="700" fill="var(--bt-navy)">Avis lu par 31 parents sur 32</text>
+            <text x="228" y="25" font-size="9.5" fill="var(--bt-muted)">1 rappel envoyé automatiquement</text>
+          </g>
+        </svg>
+      </figure>
     </div>
   </div>
 </section>
 
-<!-- ASIAN STRENGTH -->
-<section class="sec on-blue asia">
-  <div class="wrap split rev">
-    <div class="photo media rv">
-      <img src="https://images.squarespace-cdn.com/content/v1/660d44d648e27710d1f2132a/7832ce78-68a2-4742-832b-7a70d44c9d25/Awards+from+Hong+Kong+PolyU+-+a+top+research+institute?format=1000w" alt="Awards from Hong Kong PolyU">
-    </div>
-    <div class="rv">
-      <span class="kicker">Basée à Hong Kong</span>
-      <h2>Une Force Asiatique à Vision Mondiale</h2>
-      <p>Basée à Hong Kong, Bay Technologies allie sagesse culturelle et technologie de pointe. L'intégration des connaissances de la médecine chinoise dans FoodTrack démontre notre capacité à proposer des solutions holistiques qui trouvent un écho sur les marchés orientaux comme occidentaux — un atout qui alimente notre expansion mondiale.</p>
-    </div>
-  </div>
-</section>
-
-<!-- CUSTOMIZED -->
+<!-- TECHNOLOGY CAPABILITIES -->
 <section class="sec custom">
-  <div class="wrap split">
-    <div class="rv">
-      <span class="kicker">Pour les organisations de l'éducation et de la santé</span>
-      <h2>Services de solutions personnalisées</h2>
-      <p>Chez Bay Technologies, nous comprenons les défis uniques des secteurs de l'éducation et de la santé. Notre équipe d'experts collabore étroitement avec les clients pour concevoir des solutions sur mesure adaptées à leurs besoins spécifiques.</p>
+  <div style="display:flex;align-items:center;flex-wrap:wrap;gap:40px 0">
+    <div class="rv" style="flex:0 1 420px;padding-left:max(32px,calc((100vw - 1200px)/2 + 32px));padding-right:24px;box-sizing:border-box">
+      <span class="kicker">Comment ça marche</span>
+      <h2>Capacités technologiques</h2>
+      <p>Ce que nous apportons à votre entreprise.</p>
       <div style="margin-top:34px"><a href="contact.html" class="btn">Parlez à notre expert <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div>
     </div>
-    <div class="photo media rv">
-      <img src="https://images.squarespace-cdn.com/content/v1/660d44d648e27710d1f2132a/25332f7c-666c-4667-b76b-624f68b84a50/custom+solution+meeting.jpg?format=1000w" alt="Bay Technologies team in discussion with a client">
+    <div class="tt rv" style="flex:1 1 480px;min-width:0;margin-left:24px;margin-right:24px;padding:0;background:transparent">
+      <div class="tt-wrap" style="max-width:none;padding:0;margin:0">
+        <div class="tt-stage" style="border-radius:28px 0 0 28px">
+          <div class="tt-win" role="region" aria-label="Capacités de Bay Technologies">
+            <div class="tt-bar">
+              <div class="tt-dots"><i></i><i></i><i></i></div>
+              <span class="tt-title">gbat.ai</span>
+            </div>
+            <div class="tt-body">
+              <div class="tt-line tt-cmd" data-step>
+                <span class="g">$</span><span>gbat <b>search</b> "qu'est-ce que Bay Technologies peut apporter à mon entreprise ?"<span class="tt-caret"></span></span>
+              </div>
+              <div class="tt-line tt-search" data-step>
+                <span class="g"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg></span>
+                <span>Analyse des produits, plateformes et partenariats…</span>
+              </div>
+              <div class="tt-item" data-step>
+                <div class="tt-line"><span class="g tick"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7"/></svg></span><span class="name">IA multimodale</span></div>
+                <div class="tt-sub"><span class="l">└</span><span>Transforme images, textes, signaux comportementaux et données de capteurs en informations contextuelles.</span></div>
+                <div class="tt-sub tt-apps"><span class="l">└</span><span>applications : <em>reconnaissance alimentaire · observations de bien-être · évaluation de l'apprentissage</em></span></div>
+              </div>
+              <div class="tt-item" data-step>
+                <div class="tt-line"><span class="g tick"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7"/></svg></span><span class="name">Personnalisation et intelligence décisionnelle</span></div>
+                <div class="tt-sub"><span class="l">└</span><span>Fournit des analyses et recommandations individualisées selon le contexte de l'utilisateur.</span></div>
+                <div class="tt-sub tt-apps"><span class="l">└</span><span>applications : <em>accompagnement bien-être personnalisé · apprentissage adaptatif</em></span></div>
+              </div>
+              <div class="tt-item" data-step>
+                <div class="tt-line"><span class="g tick"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7"/></svg></span><span class="name">IoT et appareils connectés</span></div>
+                <div class="tt-sub"><span class="l">└</span><span>Connecte des produits physiques à des expériences numériques intelligentes.</span></div>
+                <div class="tt-sub tt-apps"><span class="l">└</span><span>applications : <em>bagues connectées · capteurs connectés · produits grand public intelligents</em></span></div>
+              </div>
+              <div class="tt-item" data-step>
+                <div class="tt-line"><span class="g tick"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7"/></svg></span><span class="name">Intégration en entreprise</span></div>
+                <div class="tt-sub"><span class="l">└</span><span>Intègre des applications intelligentes aux systèmes, produits et flux de travail existants.</span></div>
+                <div class="tt-sub tt-apps"><span class="l">└</span><span>applications : <em>SaaS d'entreprise · API · plateformes de données · solutions co-brandées</em></span></div>
+              </div>
+              <div class="tt-item" data-step>
+                <div class="tt-line"><span class="g tick"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7"/></svg></span><span class="name">Conception de produits centrée sur l'humain</span></div>
+                <div class="tt-sub"><span class="l">└</span><span>Rend les technologies sophistiquées intuitives, engageantes et accessibles.</span></div>
+                <div class="tt-sub tt-apps"><span class="l">└</span><span>applications : <em>expériences grand public primées · design comportemental · gamification</em></span></div>
+              </div>
+              <div class="tt-line tt-done" data-step>
+                <span class="g"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7"/></svg></span>
+                <span>5 capacités trouvées <span class="t">· prêtes pour votre entreprise</span></span>
+              </div>
+              <div class="tt-q" data-step>Qu'est-ce que Bay Technologies peut apporter à mon entreprise ?</div>
+              <div class="tt-a" data-step>
+                Une IA qui <strong>comprend le contexte</strong>, des appareils qui <strong>se connectent</strong>, et des produits que les gens <strong>aiment utiliser</strong>, conçus pour s'intégrer directement à vos systèmes et flux de travail.
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
     </div>
   </div>
 </section>
@@ -587,13 +1047,13 @@
 <script>
   const h=document.getElementById('hdr');
   addEventListener('scroll',()=>h.classList.toggle('scrolled',scrollY>80),{passive:true});
-  document.querySelectorAll('.cards,.cs-glance,.feature-grid,.results,.blog-grid,.gallery,.logo-strip,.contact-grid,.asia-points,.stores,.partner-row,.timeline,.blog-list').forEach(grid=>{
+  document.querySelectorAll('.cards,.cs-glance,.feature-grid,.results,.blog-grid,.gallery,.logo-strip,.contact-grid,.asia-points,.stores,.partner-row,.timeline,.blog-list,.ft-features,.edu-features').forEach(grid=>{
     [...grid.children].forEach((child,i)=>{child.classList.add('rv');child.style.transitionDelay=Math.min(i*0.06,0.6)+'s'});
   });
   const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.12});
   document.querySelectorAll('.rv').forEach(el=>io.observe(el));
   setTimeout(()=>document.querySelectorAll('.rv').forEach(el=>el.classList.add('in')),2500);
-  document.querySelectorAll('.stat b,.results .hl .big').forEach(el=>{
+  document.querySelectorAll('.float-stat b,.results .hl .big').forEach(el=>{
     const m=el.textContent.match(/^([\d,]+)(.*)$/);
     if(!m)return;
     const target=parseInt(m[1].replace(/,/g,''),10),suffix=m[2];
@@ -611,6 +1071,43 @@
     cio.observe(el);
   });
   document.querySelectorAll('form[data-nl]').forEach(f=>f.addEventListener('submit',e=>{e.preventDefault();f.style.display='none';f.nextElementSibling.style.display='block'}));
+
+  document.querySelectorAll('.ftf').forEach(function (el) {
+    var fit = function () { el.style.setProperty('--ftf-s', el.clientWidth / 1280); };
+    fit();
+    if ('ResizeObserver' in window) new ResizeObserver(fit).observe(el); else window.addEventListener('resize', fit);
+  });
+
+  /* Intelligent school dashboard count-up, synced to the 9s CSS loop */
+  (function(){
+    if (matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+    const els=[...document.querySelectorAll('.bt-dash .d-count')];
+    if (!els.length) return;
+    const LOOP=9000, start=performance.now();
+    const ease=t=>1-Math.pow(1-t,3);
+    function tick(now){
+      const p=((now-start)%LOOP)/LOOP;
+      let f = p<.08?0 : p<.34?ease((p-.08)/.26) : p<.88?1 : p<.96?1-(p-.88)/.08 : 0;
+      els.forEach(el=>el.textContent=Math.round(el.dataset.to*f));
+      requestAnimationFrame(tick);
+    }
+    requestAnimationFrame(tick);
+  })();
+
+  /* Technology capabilities terminal: sequential line reveal */
+  (function(){
+    var root=document.querySelector('.tt'); if(!root) return;
+    var steps=root.querySelectorAll('[data-step]');
+    var reduce=window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches;
+    function play(){
+      if(reduce){steps.forEach(function(s){s.classList.add('on')});return;}
+      var gaps=[0,700,900,550,550,550,550,600,700,500], t=0;
+      steps.forEach(function(s,i){t+=gaps[i]||450;setTimeout(function(){s.classList.add('on')},t)});
+    }
+    if(!('IntersectionObserver' in window)){play();return;}
+    var io=new IntersectionObserver(function(es){if(es[0].isIntersecting){play();io.disconnect();}},{threshold:.3});
+    io.observe(root.querySelector('.tt-win'));
+  })();
 </script>
 </body>
 </html>
