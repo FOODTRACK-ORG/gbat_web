@@ -5,6 +5,9 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Bay Technologies | Transform with AI Today</title>
 <meta name="description" content="Bay Technologies empowers wellness and education with AI, Big Data and IoT. Headquartered in Hong Kong.">
+<link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="assets/favicon-16.png">
+<link rel="apple-touch-icon" sizes="180x180" href="assets/favicon-180.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700&family=Sora:wght@600;700;800&family=IBM+Plex+Mono:wght@400;600&display=swap" rel="stylesheet">
 <style>
@@ -137,6 +140,59 @@
   .edu .photo{aspect-ratio:4/3;position:relative;overflow:visible}
   .edu .photo img{border-radius:var(--r)}
   .custom .photo{aspect-ratio:4/3}
+  /* ===== Technology capabilities (terminal), tt- prefixed ===== */
+  .tt{
+    --tt-blue:var(--blue,#5B84F5);--tt-deep:var(--blue-deep,#3E68E0);--tt-navy:var(--navy,#0E1A3A);
+    --tt-violet:#8B5CF6;--tt-sky:#A9C1FF;--tt-ease:var(--ease,cubic-bezier(.22,.9,.32,1));
+    --tt-display:var(--font-display,'Sora','Plus Jakarta Sans',sans-serif);
+    --tt-mono:'IBM Plex Mono',ui-monospace,SFMono-Regular,Menlo,monospace;
+    position:relative;
+  }
+  .tt-stage{position:relative;border-radius:22px;padding:26px 0 0 26px;overflow:hidden;
+    background:
+      radial-gradient(60% 80% at 0% 0%,#C9D7FF 0%,transparent 60%),
+      radial-gradient(55% 70% at 100% 10%,#DDD0FF 0%,transparent 60%),
+      radial-gradient(70% 80% at 10% 100%,#9DB6FB 0%,transparent 65%),
+      linear-gradient(135deg,#E7EDFF,#D9E3FF 50%,#E9E2FF)}
+  .tt-stage::before{content:"";position:absolute;inset:0;opacity:.35;mix-blend-mode:overlay;
+    background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='140' height='140'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E")}
+  .tt-win{position:relative;background:linear-gradient(180deg,#0F1A36,#0B1430);color:#E6ECFA;
+    border-radius:18px 0 0 0;border:1px solid rgba(169,193,255,.14);border-right:0;border-bottom:0;
+    box-shadow:0 40px 90px -30px rgba(14,26,58,.65),0 0 0 1px rgba(255,255,255,.03) inset}
+  .tt-bar{display:flex;align-items:center;gap:12px;padding:10px 16px;border-bottom:1px solid rgba(169,193,255,.1)}
+  .tt-dots{display:flex;gap:8px}
+  .tt-dots i{width:9px;height:9px;border-radius:50%;background:#2A3557;box-shadow:inset 0 0 0 .5px rgba(0,0,0,.25)}
+  .tt-dots i:nth-child(1){background:#FF5F57}
+  .tt-dots i:nth-child(2){background:#FEBC2E}
+  .tt-dots i:nth-child(3){background:#28C840}
+  .tt-title{font-family:var(--tt-mono);font-size:11.5px;color:#C5D1EE}
+  .tt-body{padding:14px 20px 16px 20px;font-family:var(--tt-mono);font-size:11.5px;line-height:1.45}
+  .tt-line{display:flex;gap:12px;align-items:flex-start;white-space:normal}
+  .tt-line .g{flex:0 0 15px;display:inline-flex;justify-content:center;padding-top:4px}
+  .tt-line .g svg{width:12.5px;height:12.5px}
+  .tt-search{color:#5F6E94}
+  .tt-search .g{color:#5F6E94}
+  .tt-cmd{color:#7C8DB8;margin-bottom:9px}
+  .tt-cmd b{color:var(--tt-sky);font-weight:600}
+  .tt-caret{display:inline-block;width:8px;height:17px;margin-left:2px;vertical-align:-3px;background:var(--tt-sky);animation:ttBlink 1s steps(1) infinite}
+  .tt-item{margin-top:5px}
+  .tt-item .tick{color:#4ADE80}
+  .tt-item .name{color:#fff;font-weight:600}
+  .tt-sub{color:#C5D1EE;padding-left:24px;display:flex;gap:8px}
+  .tt-sub .l{color:#5F6E94;flex:0 0 auto}
+  .tt-apps{color:#7C8DB8}
+  .tt-apps em{font-style:normal;color:var(--tt-sky)}
+  .tt-done{margin-top:10px;color:#fff;font-weight:600}
+  .tt-done .g{color:#4ADE80}
+  .tt-done .t{color:#7C8DB8;font-weight:400}
+  .tt-q{margin-top:12px;font-family:'Plus Jakarta Sans',system-ui,sans-serif;font-size:12.5px;color:var(--tt-sky)}
+  .tt-a{margin-top:4px;font-family:'Plus Jakarta Sans',system-ui,sans-serif;font-size:clamp(13px,1.1vw,14.5px);line-height:1.4;color:#F4F7FF;font-weight:500}
+  .tt-a strong{font-weight:700;background:linear-gradient(90deg,#9FB7FF,#C4B5FD);-webkit-background-clip:text;background-clip:text;color:transparent}
+  .tt [data-step]{opacity:0;transform:translateY(6px);transition:opacity .45s var(--tt-ease),transform .45s var(--tt-ease)}
+  .tt [data-step].on{opacity:1;transform:none}
+  @keyframes ttBlink{50%{opacity:0}}
+  @media (prefers-reduced-motion:reduce){.tt [data-step]{opacity:1;transform:none;transition:none}.tt-caret{animation:none}}
+  @media (max-width:900px){.tt-stage{padding:24px 0 0 20px}.tt-body{padding:18px 18px 28px 18px;font-size:12.5px}}
   .edu-features{display:grid;gap:18px;margin:26px 0 32px}
   .edu-features div{display:flex;gap:16px;align-items:center}
   .edu-features .thumb{flex:none;width:96px;height:76px;border-radius:12px;overflow:hidden;display:flex;align-items:center;justify-content:center;padding:8px}
@@ -879,17 +935,68 @@
   </div>
 </section>
 
-<!-- CUSTOMIZED -->
+<!-- TECHNOLOGY CAPABILITIES -->
 <section class="sec custom">
-  <div class="wrap split">
-    <div class="rv">
-      <span class="kicker">For education &amp; health organisations</span>
-      <h2>Customized solution services</h2>
-      <p>At Bay Technologies, we understand the unique challenges within the education and health industries. Our team of experts collaborates closely with clients to design bespoke solutions that cater to their specific needs.</p>
+  <div style="display:flex;align-items:center;flex-wrap:wrap;gap:40px 0">
+    <div class="rv" style="flex:0 1 420px;padding-left:max(32px,calc((100vw - 1200px)/2 + 32px));padding-right:24px;box-sizing:border-box">
+      <span class="kicker">How it works</span>
+      <h2>Technology capabilities</h2>
+      <p>What we bring to your business.</p>
       <div style="margin-top:34px"><a href="contact.html" class="btn">Talk to our expert <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div>
     </div>
-    <div class="photo media rv">
-      <img src="https://images.squarespace-cdn.com/content/v1/660d44d648e27710d1f2132a/25332f7c-666c-4667-b76b-624f68b84a50/custom+solution+meeting.jpg?format=1000w" alt="Bay Technologies team in discussion with a client">
+    <div class="tt rv" style="flex:1 1 480px;min-width:0;margin-left:24px;margin-right:24px;padding:0;background:transparent">
+      <div class="tt-wrap" style="max-width:none;padding:0;margin:0">
+        <div class="tt-stage" style="border-radius:28px 0 0 28px">
+          <div class="tt-win" role="region" aria-label="Bay Technologies capabilities">
+            <div class="tt-bar">
+              <div class="tt-dots"><i></i><i></i><i></i></div>
+              <span class="tt-title">gbat.ai</span>
+            </div>
+            <div class="tt-body">
+              <div class="tt-line tt-cmd" data-step>
+                <span class="g">$</span><span>gbat <b>search</b> "what can Bay Technologies bring to my business?"<span class="tt-caret"></span></span>
+              </div>
+              <div class="tt-line tt-search" data-step>
+                <span class="g"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg></span>
+                <span>Scanning products, platforms and partnerships…</span>
+              </div>
+              <div class="tt-item" data-step>
+                <div class="tt-line"><span class="g tick"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7"/></svg></span><span class="name">Multimodal AI</span></div>
+                <div class="tt-sub"><span class="l">└</span><span>Turning images, text, behavioural signals and sensor readings into contextual information.</span></div>
+                <div class="tt-sub tt-apps"><span class="l">└</span><span>applications: <em>food recognition · wellness observations · learning assessment</em></span></div>
+              </div>
+              <div class="tt-item" data-step>
+                <div class="tt-line"><span class="g tick"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7"/></svg></span><span class="name">Personalization &amp; Decision Intelligence</span></div>
+                <div class="tt-sub"><span class="l">└</span><span>Delivering individualized insights and recommendations based on user context.</span></div>
+                <div class="tt-sub tt-apps"><span class="l">└</span><span>applications: <em>personalized wellness guidance · adaptive learning</em></span></div>
+              </div>
+              <div class="tt-item" data-step>
+                <div class="tt-line"><span class="g tick"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7"/></svg></span><span class="name">IoT &amp; Connected Devices</span></div>
+                <div class="tt-sub"><span class="l">└</span><span>Connecting physical products to intelligent digital experiences.</span></div>
+                <div class="tt-sub tt-apps"><span class="l">└</span><span>applications: <em>smart rings · connected sensing · intelligent consumer products</em></span></div>
+              </div>
+              <div class="tt-item" data-step>
+                <div class="tt-line"><span class="g tick"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7"/></svg></span><span class="name">Enterprise Integration</span></div>
+                <div class="tt-sub"><span class="l">└</span><span>Integrating intelligent applications into existing systems, products and business workflows.</span></div>
+                <div class="tt-sub tt-apps"><span class="l">└</span><span>applications: <em>enterprise SaaS · APIs · data platforms · co-branded solutions</em></span></div>
+              </div>
+              <div class="tt-item" data-step>
+                <div class="tt-line"><span class="g tick"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7"/></svg></span><span class="name">Human-centered Product Design</span></div>
+                <div class="tt-sub"><span class="l">└</span><span>Making sophisticated technology intuitive, engaging and accessible.</span></div>
+                <div class="tt-sub tt-apps"><span class="l">└</span><span>applications: <em>award-winning consumer experiences · behavioural design · gamification</em></span></div>
+              </div>
+              <div class="tt-line tt-done" data-step>
+                <span class="g"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7"/></svg></span>
+                <span>5 capabilities found <span class="t">· ready for your business</span></span>
+              </div>
+              <div class="tt-q" data-step>What can Bay Technologies bring to my business?</div>
+              <div class="tt-a" data-step>
+                AI that <strong>understands context</strong>, devices that <strong>connect</strong>, and products people <strong>love to use</strong>, built to plug straight into your systems and workflows.
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
     </div>
   </div>
 </section>
@@ -985,6 +1092,21 @@
       requestAnimationFrame(tick);
     }
     requestAnimationFrame(tick);
+  })();
+
+  /* Technology capabilities terminal: sequential line reveal */
+  (function(){
+    var root=document.querySelector('.tt'); if(!root) return;
+    var steps=root.querySelectorAll('[data-step]');
+    var reduce=window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches;
+    function play(){
+      if(reduce){steps.forEach(function(s){s.classList.add('on')});return;}
+      var gaps=[0,700,900,550,550,550,550,600,700,500], t=0;
+      steps.forEach(function(s,i){t+=gaps[i]||450;setTimeout(function(){s.classList.add('on')},t)});
+    }
+    if(!('IntersectionObserver' in window)){play();return;}
+    var io=new IntersectionObserver(function(es){if(es[0].isIntersecting){play();io.disconnect();}},{threshold:.3});
+    io.observe(root.querySelector('.tt-win'));
   })();
 </script>
 </body>
