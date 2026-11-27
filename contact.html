@@ -6,7 +6,7 @@
 <title>Contact | Connect with Us Today — Bay Technologies</title>
 <meta name="description" content="Bay Technologies empowers wellness and education with AI, Big Data and IoT. Headquartered in Hong Kong.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Sora:wght@600;700;800&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=Sora:wght@600;700;800&display=swap" rel="stylesheet">
 <style>
   /* Asset base — all images are Bay Technologies' own, from the current site */
   :root{
@@ -15,12 +15,12 @@
     --blue-ink:#1E3A8A;
     --navy:#0E1A3A;
     --ink:#111827; --body:#4B5563; --muted:#6B7280; --line:#E5E9F2;
-    --soft:#F6F8FD;--font-display:'Sora',Poppins,sans-serif;
+    --soft:#F6F8FD;--font-display:'Sora','Plus Jakarta Sans',sans-serif;
     --r:20px;
   }
   *{box-sizing:border-box;margin:0;padding:0}
   html{scroll-behavior:smooth}
-  body{font-family:Poppins,system-ui,sans-serif;color:var(--ink);font-weight:400;line-height:1.75;-webkit-font-smoothing:antialiased;background:#fff}
+  body{font-family:'Plus Jakarta Sans',system-ui,sans-serif;color:var(--ink);font-weight:400;line-height:1.75;-webkit-font-smoothing:antialiased;background:#fff}
   img{display:block;max-width:100%}
   a{color:inherit;text-decoration:none}
   .wrap{max-width:1200px;margin:0 auto;padding:0 32px}
@@ -38,9 +38,14 @@
   .underline-blue{background:linear-gradient(transparent 68%,rgba(91,132,245,.22) 68%);padding:0 2px}
 
   /* ===== Header ===== */
-  header{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.9);backdrop-filter:blur(14px) saturate(180%);border-bottom:1px solid transparent;transition:.2s}
-  header.scrolled{border-color:var(--line);box-shadow:0 4px 24px -16px rgba(14,26,58,.25)}
-  header .wrap{height:84px;display:flex;align-items:center;justify-content:space-between}
+  header{position:fixed;top:0;left:0;right:0;width:100%;z-index:50;background:rgba(255,255,255,.9);backdrop-filter:blur(14px) saturate(180%);border-bottom:1px solid transparent;transition:padding .45s var(--ease),background .3s,border-color .3s}
+  main{display:block;margin-top:84px}
+  header.scrolled{background:transparent;backdrop-filter:none;-webkit-backdrop-filter:none;padding-top:14px}
+  header .wrap{height:84px;display:flex;align-items:center;justify-content:space-between;border-radius:999px;transition:all .45s var(--ease)}
+  header.scrolled .wrap{max-width:860px;height:60px;padding:0 14px 0 26px;background:rgba(255,255,255,.75);backdrop-filter:blur(22px) saturate(180%);-webkit-backdrop-filter:blur(22px) saturate(180%);border:1px solid rgba(255,255,255,.6);box-shadow:0 20px 50px -22px rgba(14,26,58,.35)}
+  header.scrolled .logo img{height:36px}
+  header.scrolled nav{gap:20px}
+  header.scrolled nav a,header.scrolled nav .top{font-size:14px}
   .logo img{height:46px;width:auto}
   nav{display:flex;gap:34px;font-size:15px}
   nav a{display:flex;align-items:center;gap:6px;color:#1f2937;position:relative;padding:6px 0}
@@ -158,6 +163,7 @@
   @media(max-width:640px){
     .wrap{padding:0 22px}
     header .wrap{height:70px}
+    main{margin-top:70px}
     .logo img{height:36px}
     .sec,.welcome{padding:76px 0}
     .snapshot{padding:110px 0 130px}
@@ -262,6 +268,19 @@
   .contact-tile small{display:block;color:var(--muted);font-size:13px}
   .contact-tile b{font-size:20px;font-weight:600;color:var(--ink)}
 
+  .contact-list{display:grid;gap:18px;margin-top:20px}
+  .contact-list .row{display:flex;gap:14px;align-items:flex-start}
+  .contact-list .ic{width:38px;height:38px;flex:none;border-radius:10px;background:#EEF2FF;color:var(--blue-deep);display:grid;place-items:center;margin-top:1px}
+  .contact-list .ic svg{width:17px;height:17px}
+  .contact-list small{display:block;color:var(--muted);font-size:12.5px;margin-bottom:2px}
+  .contact-list b{font-size:15.5px;font-weight:600;color:var(--ink);line-height:1.5}
+  .contact-list a:hover b{color:var(--blue-deep)}
+
+  .form-card{background:#fff;border:1px solid var(--line);border-radius:var(--r);box-shadow:0 30px 70px -40px rgba(14,26,58,.3);padding:36px}
+  @media(max-width:480px){.form-card{padding:24px}}
+  .sell-points{list-style:none;display:grid;gap:14px;margin:28px 0 0;padding:0}
+  .sell-points li{position:relative;padding-left:30px;color:var(--body);font-weight:300;font-size:16px}
+  .sell-points li::before{content:"";position:absolute;left:0;top:7px;width:16px;height:16px;border-radius:50%;background:var(--blue) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='white' stroke-width='3.5'%3E%3Cpath d='M5 12l5 5L20 7'/%3E%3C/svg%3E") center/10px no-repeat}
   .fl{display:flex;flex-direction:column;gap:6px;font-size:14px;font-weight:500;color:var(--ink)}
   .fl span{color:var(--muted);font-weight:400}
   .fl input,.fl textarea{font:inherit;font-weight:400;font-size:15px;padding:13px 16px;border:1px solid var(--line);border-radius:12px;background:#fff;outline:none;resize:vertical;transition:.15s}
@@ -286,7 +305,7 @@
   @media(max-width:600px){form.single{grid-template-columns:1fr}}
 
   /* Language switch in header */
-  :lang(zh) body,:lang(zh-Hant) body,:lang(zh-Hans) body{font-family:Poppins,"PingFang HK","PingFang SC","Noto Sans TC","Noto Sans SC","Microsoft JhengHei",sans-serif}
+  :lang(zh) body,:lang(zh-Hant) body,:lang(zh-Hans) body{font-family:'Plus Jakarta Sans',"PingFang HK","PingFang SC","Noto Sans TC","Noto Sans SC","Microsoft JhengHei",sans-serif}
   form input,form textarea,form button{min-width:0;width:100%}
   form .chk input{width:18px}
   .fl .lt{display:block}
@@ -382,6 +401,14 @@
   .page-hero .kicker{animation-delay:.05s}
   .page-hero h1{animation-delay:.15s}
   .page-hero .lead{animation-delay:.3s}
+
+  /* ===== Future CTA (canvas particle text) ===== */
+  .ftc{position:relative;height:clamp(260px,34vw,420px);overflow:hidden;background:radial-gradient(70% 80% at 50% 50%,#0a1a45 0%,#050c24 45%,#02050f 100%);cursor:crosshair}
+  .ftc canvas{position:absolute;inset:0;width:100%;height:100%;display:block}
+  .ftc::after{content:"";position:absolute;inset:-50%;pointer-events:none;opacity:.07;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");animation:ftc-grain 1s steps(4) infinite}
+  @keyframes ftc-grain{25%{transform:translate(-3%,2%)}50%{transform:translate(2%,-3%)}75%{transform:translate(-2%,-1%)}}
+  .ftc__sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+  @media (prefers-reduced-motion: reduce){.ftc::after{animation:none}}
 </style>
 </head>
 <body>
@@ -407,44 +434,42 @@
   </div>
 </header>
 <main>
-<section class="page-hero plain">
-  <div class="wrap">
-    <span class="kicker" style="color:rgba(255,255,255,.8)">Contact</span>
-    <h1>Get in touch with us</h1>
-    <p class="lead">If you have any questions or comments, please leave a message below or contact us via email or phone.</p>
-  </div>
-</section>
-
-<section class="sec">
+<section class="sec" style="padding-top:64px">
   <div class="wrap split" style="align-items:start;gap:64px">
     <div class="rv">
-      <h2 style="font-size:26px;margin-bottom:24px">Send us a message</h2>
+      <h1 style="font-size:clamp(32px,4vw,48px);line-height:1.1;letter-spacing:-.02em">Get in touch with us</h1>
+      <p style="font-size:17px;max-width:460px;margin-top:20px">If you have any questions or comments, please leave a message below or contact us via email or phone.</p>
+      <h2 style="font-size:22px;margin-top:40px;margin-bottom:20px">Find us at Hong Kong Science Park</h2>
+      <div class="contact-list">
+        <a class="row" href="mailto:info@gbat.ai"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="M2 6l10 7 10-7"/></svg></span><div><small>Our email</small><b>info@gbat.ai</b></div></a>
+        <a class="row" href="tel:+85246812720"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.9v3a2 2 0 01-2.2 2 19.8 19.8 0 01-8.6-3.1 19.5 19.5 0 01-6-6A19.8 19.8 0 012.1 4.2 2 2 0 014.1 2h3a2 2 0 012 1.7c.1.9.4 1.8.7 2.7a2 2 0 01-.5 2.1L8 9.8a16 16 0 006 6l1.3-1.3a2 2 0 012.1-.4c.9.3 1.8.6 2.7.7a2 2 0 011.7 2z"/></svg></span><div><small>Phone</small><b>+852 4681 2720</b></div></a>
+        <div class="row"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s7-6 7-12a7 7 0 10-14 0c0 6 7 12 7 12z"/><circle cx="12" cy="10" r="2.5"/></svg></span><div><small>Address</small><b>No. 19 Science Park West Avenue, Hong Kong Science Park, Pak Shek Kok, N.T., Hong Kong SAR</b></div></div>
+      </div>
+    </div>
+    <div class="rv form-card">
       <form class="contact-form" data-nl style="display:grid;grid-template-columns:1fr 1fr;gap:14px;margin:0">
-        <label class="fl"><span class="lt">First Name <em>(required)</em></span><input required></label>
-        <label class="fl"><span class="lt">Last Name <em>(required)</em></span><input required></label>
-        <label class="fl" style="grid-column:1/-1"><span class="lt">Email <em>(required)</em></span><input type="email" required></label>
-        <label class="chk" style="grid-column:1/-1"><input type="checkbox"> Sign up for news and updates</label>
-        <label class="fl" style="grid-column:1/-1"><span class="lt">Message <em>(required)</em></span><textarea rows="6" required></textarea></label>
-        <button type="submit" class="btn" style="grid-column:1/-1;justify-content:center;border:none;cursor:pointer;font:inherit;font-weight:500">Submit 提交</button>
+        <label class="fl"><span class="lt">First name <em>*</em></span><input required></label>
+        <label class="fl"><span class="lt">Last name <em>*</em></span><input required></label>
+        <label class="fl" style="grid-column:1/-1"><span class="lt">Work Email <em>*</em></span><input type="email" required></label>
+        <p style="grid-column:1/-1;font-size:13px;color:var(--muted);margin:4px 0 0">By clicking Next below, you agree to Bay Technologies' <a href="#" style="text-decoration:underline;color:var(--ink)">Privacy Policy</a> and to receive marketing emails from Bay Technologies. You may unsubscribe at any time.</p>
+        <button type="submit" class="btn" style="grid-column:1/-1;justify-content:center;border:none;cursor:pointer;font:inherit;font-weight:600;border-radius:12px;padding:16px;margin-top:6px">Next <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
       </form>
       <div class="thanks" style="color:var(--blue-deep);padding:24px;border-radius:16px;background:#EEF2FF">Thank you! We’ll be in touch soon.</div>
     </div>
-    <div class="rv">
-      <div class="contact-grid" style="grid-template-columns:1fr;margin-top:0">
-        <a class="contact-tile" href="mailto:info@gbat.ai"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="M2 6l10 7 10-7"/></svg></div><div><small>Our email</small><b>info@gbat.ai</b></div></a>
-        <a class="contact-tile" href="tel:+85246812720"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.9v3a2 2 0 01-2.2 2 19.8 19.8 0 01-8.6-3.1 19.5 19.5 0 01-6-6A19.8 19.8 0 012.1 4.2 2 2 0 014.1 2h3a2 2 0 012 1.7c.1.9.4 1.8.7 2.7a2 2 0 01-.5 2.1L8 9.8a16 16 0 006 6l1.3-1.3a2 2 0 012.1-.4c.9.3 1.8.6 2.7.7a2 2 0 011.7 2z"/></svg></div><div><small>Phone</small><b>+852 4681 2720</b></div></a>
-        <div class="contact-tile"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s7-6 7-12a7 7 0 10-14 0c0 6 7 12 7 12z"/><circle cx="12" cy="10" r="2.5"/></svg></div><div><small>Address</small><b style="font-size:16px;line-height:1.5;display:block">No. 19 Science Park West Avenue, Hong Kong Science Park, Pak Shek Kok, N.T., Hong Kong SAR</b></div></div>
-      </div>
-      <div class="photo" style="aspect-ratio:16/10;margin-top:24px">
-        <iframe title="Map — Hong Kong Science Park" src="https://www.google.com/maps?q=19+Science+Park+West+Avenue,+Hong+Kong+Science+Park,+Pak+Shek+Kok&output=embed" style="width:100%;height:100%;border:0" loading="lazy"></iframe>
-      </div>
+  </div>
+</section>
+
+<section class="sec soft">
+  <div class="wrap">
+    <div class="rv photo" style="aspect-ratio:21/9">
+      <iframe title="Map — Hong Kong Science Park" src="https://www.google.com/maps?q=19+Science+Park+West+Avenue,+Hong+Kong+Science+Park,+Pak+Shek+Kok&output=embed" style="width:100%;height:100%;border:0" loading="lazy"></iframe>
     </div>
   </div>
 </section>
 
-<section class="snapshot" style="padding:130px 0">
-  <div class="snapshot-bg" style="background-image:url('https://images.squarespace-cdn.com/content/v1/660d44d648e27710d1f2132a/f604b426-2040-47e9-b8fa-dd3707662036/pexels-tara-winstead-8386440.jpg?format=2500w')"></div>
-  <div class="wrap"><h2>Future comes today.</h2></div>
+<section class="ftc" id="future-cta">
+  <h2 class="ftc__sr">Future comes today.</h2>
+  <canvas aria-hidden="true"></canvas>
 </section>
 
 </main>
@@ -475,7 +500,7 @@
 </footer>
 <script>
   const h=document.getElementById('hdr');
-  addEventListener('scroll',()=>h.classList.toggle('scrolled',scrollY>10),{passive:true});
+  addEventListener('scroll',()=>h.classList.toggle('scrolled',scrollY>80),{passive:true});
   document.querySelectorAll('.cards,.cs-glance,.feature-grid,.results,.blog-grid,.gallery,.logo-strip,.contact-grid,.asia-points,.stores,.partner-row,.timeline,.blog-list').forEach(grid=>{
     [...grid.children].forEach((child,i)=>{child.classList.add('rv');child.style.transitionDelay=Math.min(i*0.06,0.6)+'s'});
   });
@@ -500,6 +525,121 @@
     cio.observe(el);
   });
   document.querySelectorAll('form[data-nl]').forEach(f=>f.addEventListener('submit',e=>{e.preventDefault();f.style.display='none';f.nextElementSibling.style.display='block'}));
+</script>
+<script>
+(() => {
+  const root = document.getElementById("future-cta");
+  if (!root) return;
+  const cv = root.querySelector("canvas"), ctx = cv.getContext("2d");
+  const reduce = matchMedia("(prefers-reduced-motion: reduce)").matches;
+  const FONT = '800 {s}px "Plus Jakarta Sans", system-ui, sans-serif';
+
+  let W, H, dpr, parts = [], stars = [], mouse = { x: -1e4, y: -1e4 }, raf, running = false, t0 = 0, built = false;
+
+  /* Sample the text into particle targets */
+  function build() {
+    dpr = Math.min(devicePixelRatio || 1, 2);
+    W = root.clientWidth; H = root.clientHeight;
+    cv.width = W * dpr; cv.height = H * dpr; ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+
+    const narrow = W < 640;
+    const lines = narrow ? ["Future comes", "today."] : ["Future comes today."];
+    const oc = document.createElement("canvas"), o = oc.getContext("2d");
+    oc.width = W; oc.height = H;
+    let size = narrow ? W * 0.13 : W * 0.095;
+    size = Math.min(size, 140);
+    o.font = FONT.replace("{s}", size);
+    o.letterSpacing = (-0.04 * size) + "px";
+    o.textAlign = "center"; o.textBaseline = "middle"; o.fillStyle = "#fff";
+    const lh = size * 1.0;
+    lines.forEach((l, i) => o.fillText(l, W / 2, H / 2 + (i - (lines.length - 1) / 2) * lh));
+
+    const data = o.getImageData(0, 0, W, H).data;
+    const gap = Math.max(2, Math.round(size / 34));
+    parts = [];
+    for (let y = 0; y < H; y += gap)
+      for (let x = 0; x < W; x += gap)
+        if (data[(y * W + x) * 4 + 3] > 128) {
+          const a = Math.random() * Math.PI * 2, r = Math.max(W, H) * (0.4 + Math.random() * 0.8);
+          parts.push({
+            tx: x, ty: y,
+            x: W / 2 + Math.cos(a) * r, y: H / 2 + Math.sin(a) * r * 0.6,
+            vx: 0, vy: 0,
+            delay: (x / W) * 0.9 + Math.random() * 0.5,           // assemble left → right
+            s: gap * (0.55 + Math.random() * 0.4),
+            hot: Math.random() < 0.06                               // a few cyan sparks
+          });
+        }
+    stars = Array.from({ length: Math.round(W * H / 5000) }, newStar);
+    built = true;
+  }
+  function newStar() {
+    return { x: (Math.random() - .5) * W * 2, y: (Math.random() - .5) * H * 2, z: Math.random() * W, pz: 0 };
+  }
+
+  function frame(now) {
+    const t = (now - t0) / 1000;
+    ctx.clearRect(0, 0, W, H);
+
+    /* warp starfield */
+    const cx = W / 2, cy = H / 2;
+    ctx.lineCap = "round";
+    for (const s of stars) {
+      s.pz = s.z; s.z -= reduce ? 0 : 1.6;
+      if (s.z < 1) { Object.assign(s, newStar()); s.z = s.pz = W; }
+      const sx = cx + s.x / s.z * 300, sy = cy + s.y / s.z * 300;
+      const px = cx + s.x / s.pz * 300, py = cy + s.y / s.pz * 300;
+      const k = 1 - s.z / W;
+      ctx.strokeStyle = `rgba(140,175,255,${k * 0.55})`;
+      ctx.lineWidth = k * 1.6;
+      ctx.beginPath(); ctx.moveTo(px, py); ctx.lineTo(sx, sy); ctx.stroke();
+    }
+
+    /* text particles */
+    const sweep = ((t * 0.35) % 1.6 - 0.3) * W;   // scanning light band
+    for (const p of parts) {
+      if (t > p.delay || reduce) {
+        // spring to target
+        p.vx += (p.tx - p.x) * 0.045; p.vy += (p.ty - p.y) * 0.045;
+        // cursor shockwave
+        const dx = p.x - mouse.x, dy = p.y - mouse.y, d2 = dx * dx + dy * dy;
+        if (d2 < 9000) { const f = (9000 - d2) / 9000 * 6; const d = Math.sqrt(d2) || 1; p.vx += dx / d * f; p.vy += dy / d * f; }
+        p.vx *= 0.82; p.vy *= 0.82;
+        p.x += p.vx; p.y += p.vy;
+      }
+      const off = Math.hypot(p.x - p.tx, p.y - p.ty);
+      const band = Math.max(0, 1 - Math.abs(p.tx - sweep) / 90);
+      let a = Math.min(1, 0.25 + 30 / (off + 30));
+      if (p.hot || band > 0) {
+        ctx.fillStyle = `rgba(${p.hot ? "110,235,255" : "255,255,255"},${Math.min(1, a + band)})`;
+        ctx.shadowColor = "rgba(110,220,255,.9)"; ctx.shadowBlur = p.hot ? 6 : band * 10;
+      } else {
+        ctx.fillStyle = `rgba(225,235,255,${a})`; ctx.shadowBlur = 0;
+      }
+      const sz = p.s * (1 + band * 0.6);
+      ctx.fillRect(p.x - sz / 2, p.y - sz / 2, sz, sz);
+    }
+    ctx.shadowBlur = 0;
+
+    if (running) raf = requestAnimationFrame(frame);
+  }
+
+  function start() { if (running) return; running = true; t0 = performance.now(); raf = requestAnimationFrame(frame); }
+  function stop() { running = false; cancelAnimationFrame(raf); }
+
+  const init = () => {
+    build();
+    if (reduce) { parts.forEach(p => { p.x = p.tx; p.y = p.ty; }); frame(performance.now()); return; }
+    new IntersectionObserver(([e]) => {
+      if (e.isIntersecting) { build(); start(); } else stop();   // re-assembles each time it scrolls in
+    }, { threshold: 0.25 }).observe(root);
+  };
+  (document.fonts ? document.fonts.load(FONT.replace("{s}", 80)).then(init, init) : init());
+
+  let rt; addEventListener("resize", () => { clearTimeout(rt); rt = setTimeout(() => { build(); parts.forEach(p => { p.x = p.tx; p.y = p.ty; }); if (reduce) frame(performance.now()); }, 150); });
+  root.addEventListener("pointermove", e => { const r = cv.getBoundingClientRect(); mouse.x = e.clientX - r.left; mouse.y = e.clientY - r.top; });
+  root.addEventListener("pointerleave", () => { mouse.x = mouse.y = -1e4; });
+})();
 </script>
 </body>
 </html>
