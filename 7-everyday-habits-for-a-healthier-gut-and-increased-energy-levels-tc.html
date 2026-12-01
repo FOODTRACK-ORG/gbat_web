@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>7個日常習慣，助你腸道更健康、能量更充足 — Bay Technologies Blog</title>
+<meta name="description" content="腸道健康是你身心健康的根本。培養滋養消化系統的日常習慣，可以改善營養吸收、提升能量，並促進均衡的生活方式。">
+<link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="assets/favicon-16.png">
+<link rel="apple-touch-icon" sizes="180x180" href="assets/favicon-180.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700&family=Sora:wght@600;700;800&display=swap" rel="stylesheet">
+<style>
+  :root{--blue:#5B84F5;--blue-deep:#3E68E0;--navy:#0E1A3A;--ink:#111827;--body:#4B5563;--muted:#6B7280;--line:#E5E9F2;--soft:#F6F8FD;--font-display:'Sora','Plus Jakarta Sans',sans-serif;--r:20px;--ease:cubic-bezier(.22,.9,.32,1)}
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  body{font-family:'Plus Jakarta Sans',system-ui,sans-serif;color:var(--ink);font-weight:400;line-height:1.75;-webkit-font-smoothing:antialiased;background:#fff}
+  img{display:block;max-width:100%}
+  a{color:inherit;text-decoration:none}
+  .wrap{max-width:1200px;margin:0 auto;padding:0 32px}
+  h1,h2,h3{font-family:var(--font-display);font-weight:700;letter-spacing:-.025em;line-height:1.15}
+  p{color:var(--body);font-weight:300;font-size:17px}
+  .kicker{font-family:var(--font-display);font-size:12.5px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:var(--blue-deep);margin-bottom:14px;display:block}
+  .btn{display:inline-flex;align-items:center;gap:10px;padding:14px 26px;border-radius:999px;background:var(--blue);color:#fff;font-weight:500;font-size:15px;transition:.3s var(--ease);box-shadow:0 8px 20px -8px rgba(91,132,245,.7)}
+  .btn:hover{background:var(--blue-deep);transform:translateY(-2px) scale(1.03)}
+  .btn-outline{background:transparent;border:1px solid var(--line);color:var(--ink);box-shadow:none}
+  .btn-outline:hover{background:var(--soft);color:var(--ink)}
+  .btn svg{width:16px;height:16px}
+  header{position:fixed;top:0;left:0;right:0;width:100%;z-index:50;background:rgba(255,255,255,.9);backdrop-filter:blur(14px) saturate(180%);border-bottom:1px solid transparent;transition:padding .45s var(--ease),background .3s,border-color .3s}
+  main{display:block;margin-top:84px}
+  header.scrolled{background:transparent;backdrop-filter:none;-webkit-backdrop-filter:none;padding-top:14px}
+  header .wrap{height:84px;display:flex;align-items:center;justify-content:space-between;border-radius:999px;transition:all .45s var(--ease)}
+  header.scrolled .wrap{max-width:860px;height:60px;padding:0 14px 0 26px;background:rgba(255,255,255,.75);backdrop-filter:blur(22px) saturate(180%);-webkit-backdrop-filter:blur(22px) saturate(180%);border:1px solid rgba(255,255,255,.6);box-shadow:0 20px 50px -22px rgba(14,26,58,.35)}
+  header.scrolled .logo img{height:36px}
+  header.scrolled nav{gap:20px}
+  header.scrolled nav a,header.scrolled nav .top{font-size:14px}
+  .logo img{height:46px;width:auto;max-width:200px}
+  nav{display:flex;gap:28px;font-size:15px;white-space:nowrap}
+  @media(max-width:1180px){nav{gap:22px;font-size:14px}}
+  nav .dd{position:relative}
+  nav .top{display:flex;align-items:center;gap:6px;color:#1f2937;position:relative;padding:6px 0;cursor:pointer}
+  nav .top svg{width:12px;height:12px;opacity:.55;transition:.2s}
+  nav .top::after{content:"";position:absolute;left:0;right:0;bottom:0;height:2px;background:var(--blue);transform:scaleX(0);transition:.2s;transform-origin:left}
+  nav .dd:hover .top::after,nav .top.active::after,nav a.active::after{transform:scaleX(1)}
+  nav a::after{content:"";position:absolute;left:0;right:0;bottom:0;height:2px;background:var(--blue);transform:scaleX(0);transition:.2s;transform-origin:left}
+  nav a:hover::after{transform:scaleX(1)}
+  nav .dd:hover .top svg{transform:rotate(180deg)}
+  .dd-menu{position:absolute;top:calc(100% + 10px);left:-18px;min-width:290px;background:#fff;border:1px solid var(--line);border-radius:16px;padding:10px;box-shadow:0 24px 50px -24px rgba(14,26,58,.35);opacity:0;visibility:hidden;transform:translateY(6px);transition:.18s}
+  .dd:hover .dd-menu{opacity:1;visibility:visible;transform:none}
+  .dd-menu a{display:block;padding:10px 14px;border-radius:10px;font-size:14px;color:#1f2937}
+  .dd-menu a:hover{background:var(--soft);color:var(--blue-deep)}
+  @media(max-width:1000px){nav{display:none}}
+  html,body{overflow-x:hidden}
+  .page-hero.plain{position:relative;color:#fff;overflow:hidden;background:linear-gradient(135deg,#3E68E0 0%,#5B84F5 55%,#7C9CFA 100%);min-height:260px;display:flex;align-items:flex-end;padding:140px 0 56px}
+  .page-hero.plain::after{content:"";position:absolute;inset:0;background:radial-gradient(700px 300px at 85% 0%,rgba(255,255,255,.18),transparent 70%)}
+  .page-hero .wrap{position:relative;z-index:2;width:100%}
+  .page-hero .kicker{color:rgba(255,255,255,.8)}
+  .page-hero h1{font-size:clamp(28px,3.6vw,42px);max-width:780px}
+  .page-hero .byline{color:rgba(255,255,255,.8);font-size:14px;margin-top:14px}
+  .sec{padding:70px 0 110px}
+  .article{max-width:720px;margin:0 auto}
+  .article .lead-para{font-size:19px;color:var(--ink);font-weight:300;line-height:1.7;margin-bottom:8px}
+  .article h3{font-size:21px;margin:40px 0 12px;color:var(--ink)}
+  .article p{margin-bottom:16px;font-size:16.5px}
+  .article .conclusion{margin-top:44px;padding-top:28px;border-top:1px solid var(--line)}
+  .article .conclusion h3{margin-top:0}
+  .back-link{display:inline-flex;align-items:center;gap:8px;color:var(--blue-deep);font-weight:500;font-size:14.5px;margin-bottom:28px}
+  .back-link svg{width:16px;height:16px}
+  .back-link:hover{text-decoration:underline}
+  footer{background:var(--navy);color:#A5B0C8;padding:80px 0 34px;font-size:14px}
+  .fgrid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1.3fr .8fr;gap:36px}
+  footer h4{color:#fff;font-size:14px;font-weight:600;margin-bottom:18px}
+  footer ul{list-style:none;display:grid;gap:11px}
+  footer a:hover{color:#fff}
+  .flogo{background:#fff;border-radius:12px;padding:10px 14px;display:inline-block}
+  .flogo img{height:36px;width:auto}
+  .fcontact li{display:flex;gap:10px;align-items:center}
+  .fcontact svg{width:16px;height:16px;flex:none;color:#7f9cf5}
+  .legal{margin-top:60px;padding-top:26px;border-top:1px solid rgba(255,255,255,.1);font-size:13px;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+  @media(max-width:1000px){.fgrid{grid-template-columns:1fr 1fr}}
+  .rv{opacity:0;transform:translateY(24px);transition:opacity .8s var(--ease),transform .8s var(--ease)}
+  .rv.in{opacity:1;transform:none}
+  @media(max-width:640px){.wrap{padding:0 22px}header .wrap{height:70px}
+    main{margin-top:70px}.logo img{height:36px}.sec{padding:50px 0 76px}.fgrid{grid-template-columns:1fr}}
+  .nav-toggle{display:none}
+  .nav-burger{display:none;flex-direction:column;justify-content:center;gap:5px;width:30px;height:30px;cursor:pointer;flex-shrink:0}
+  .nav-burger span{display:block;width:100%;height:2px;background:var(--ink);border-radius:2px;transition:.25s}
+  @media(max-width:1000px){
+    .nav-burger{display:flex}
+    header .wrap{position:relative}
+    nav{display:none;position:absolute;top:100%;left:0;right:0;flex-direction:column;gap:0;background:#fff;padding:8px 32px 26px;border-top:1px solid var(--line);box-shadow:0 20px 40px -24px rgba(14,26,58,.3);max-height:calc(100vh - 70px);overflow-y:auto}
+    #navToggle:checked ~ nav{display:flex}
+    nav .dd{width:100%;border-bottom:1px solid var(--line)}
+    nav .dd:last-child{border-bottom:none}
+    nav a.top,nav .dd .top{width:100%;padding:16px 0;font-weight:500}
+    nav .top svg{transform:rotate(-90deg)}
+    .dd-menu{position:static;opacity:1;visibility:visible;transform:none;box-shadow:none;border:none;min-width:0;padding:0 0 14px 6px}
+    .dd-menu a{padding:8px 6px;font-size:14.5px}
+    #navToggle:checked ~ .nav-group .nav-burger span:nth-child(1){transform:translateY(7px) rotate(45deg)}
+    #navToggle:checked ~ .nav-group .nav-burger span:nth-child(2){opacity:0}
+    #navToggle:checked ~ .nav-group .nav-burger span:nth-child(3){transform:translateY(-7px) rotate(-45deg)}
+  }
+  .nav-group{display:flex;align-items:center;gap:18px}
+  .lang-dd{position:relative;display:flex;align-items:center}
+  .lang-top{display:flex;align-items:center;justify-content:center;width:38px;height:38px;border-radius:999px;border:none;background:none;color:#1f2937;cursor:pointer}
+  .lang-top:hover{background:var(--soft)}
+  .lang-top svg{width:19px;height:19px}
+  .lang-menu{position:absolute;top:calc(100% + 10px);right:-6px;min-width:190px;background:#fff;border:1px solid var(--line);border-radius:14px;padding:8px;box-shadow:0 24px 50px -24px rgba(14,26,58,.35);opacity:0;visibility:hidden;transform:translateY(6px);transition:.18s}
+  .lang-dd:hover .lang-menu,.lang-dd:focus-within .lang-menu{opacity:1;visibility:visible;transform:none}
+  .lang-menu a{display:block;padding:9px 12px;border-radius:9px;font-size:14px;color:#1f2937}
+  .lang-menu a:hover{background:var(--soft);color:var(--blue-deep)}
+  @media(max-width:1000px){.nav-group{gap:10px}.lang-top{width:34px;height:34px}.lang-top svg{width:17px;height:17px}}
+  .footer-lang-dd{position:relative;display:inline-flex}
+  .footer-lang-top{display:inline-flex;align-items:center;gap:8px;padding:10px 16px;border-radius:999px;border:1px solid rgba(255,255,255,.18);background:rgba(255,255,255,.06);color:#fff;font-size:14px;font:inherit;cursor:pointer}
+  .footer-lang-top:hover{background:rgba(255,255,255,.12)}
+  .footer-lang-top svg{width:17px;height:17px;flex:none}
+  .footer-lang-top .chev{width:10px;height:10px;opacity:.6;transition:.2s}
+  .footer-lang-dd:hover .footer-lang-top .chev,.footer-lang-dd:focus-within .footer-lang-top .chev{transform:rotate(180deg)}
+  .footer-lang-menu{position:absolute;bottom:calc(100% + 10px);left:0;min-width:190px;background:#fff;border:1px solid var(--line);border-radius:14px;padding:8px;box-shadow:0 24px 50px -24px rgba(0,0,0,.5);opacity:0;visibility:hidden;transform:translateY(6px);transition:.18s}
+  .footer-lang-dd:hover .footer-lang-menu,.footer-lang-dd:focus-within .footer-lang-menu{opacity:1;visibility:visible;transform:none}
+  .footer-lang-menu a{display:block;padding:9px 12px;border-radius:9px;font-size:14px;color:#1f2937}
+  .footer-lang-menu a:hover{background:var(--soft);color:var(--blue-deep)}
+</style>
+</head>
+<body>
+<header id="hdr">
+  <div class="wrap">
+    <input type="checkbox" id="navToggle" class="nav-toggle">
+    <a href="home-tc.html" class="logo"><img src="https://images.squarespace-cdn.com/content/v1/660d44d648e27710d1f2132a/bec3cc64-1075-447d-bcb8-21aac0853b69/website-logo-large.png?format=500w" alt="Bay Technologies 灣區部落科技有限公司"></a>
+    <div class="nav-group">
+    <nav>
+      <div class="dd"><a href="home-tc.html" class="top">首頁</a></div>
+      <div class="dd"><span class="top">關於我們 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M6 9l6 6 6-6"/></svg></span><div class="dd-menu"><a href="about-the-company-tc.html">公司</a><a href="partners-tc.html">合作夥伴</a><a href="sustainability-tc.html">可持續發展</a></div></div>
+      <div class="dd"><span class="top">產品與解決方案 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M6 9l6 6 6-6"/></svg></span><div class="dd-menu"><a href="foodtrack-tc.html">Xinera (FoodTrack)</a><a href="intelligent-education-tc.html">智慧教育</a></div></div>
+      <div class="dd"><span class="top">案例研究 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M6 9l6 6 6-6"/></svg></span><div class="dd-menu"><a href="digital-campus-tc.html">公立大學數碼校園</a><a href="community-engagement-with-foodtrack-tc.html">FoodTrack社區參與</a><a href="learning-evaluation-management-system-tc.html">學習與評估管理系統</a></div></div>
+      <div class="dd"><a href="blog-tc.html" class="top active">網誌</a></div>
+          <div class="dd"><a href="contact-tc.html" class="top">聯絡我們</a></div>
+    </nav>
+    <div class="lang-dd">
+      <button type="button" class="lang-top" aria-label="語言"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M3 12h18"/><path d="M12 3c2.6 2.6 4 6 4 9s-1.4 6.4-4 9c-2.6-2.6-4-6-4-9s1.4-6.4 4-9z"/></svg></button>
+      <div class="lang-menu"><a href="7-everyday-habits-for-a-healthier-gut-and-increased-energy-levels.html" class="">English</a><a href="7-everyday-habits-for-a-healthier-gut-and-increased-energy-levels-tc.html" class="on">繁體中文</a><a href="7-everyday-habits-for-a-healthier-gut-and-increased-energy-levels-tc-1.html" class="">简体中文</a><a href="7-everyday-habits-for-a-healthier-gut-and-increased-energy-levels-es.html" class="">Español</a><a href="7-everyday-habits-for-a-healthier-gut-and-increased-energy-levels-fr.html" class="">Français</a><a href="7-everyday-habits-for-a-healthier-gut-and-increased-energy-levels-ja.html" class="">日本語</a><a href="7-everyday-habits-for-a-healthier-gut-and-increased-energy-levels-ko.html" class="">한국어</a><a href="7-everyday-habits-for-a-healthier-gut-and-increased-energy-levels-pl.html" class="">Polski</a></div></div>
+    </div>
+    <label for="navToggle" class="nav-burger" aria-label="選單"><span></span><span></span><span></span></label>
+  </div>
+  </div>
+</header>
+<main>
+<section class="page-hero plain">
+  <div class="wrap">
+    <span class="kicker">健康生活網誌</span>
+    <h1>7個日常習慣，助你腸道更健康、能量更充足</h1>
+    <p class="byline">12月19日 · Bay Tech 撰寫</p>
+  </div>
+</section>
+
+<section class="sec">
+  <div class="wrap">
+    <div class="article rv">
+      <a href="blog-tc.html" class="back-link"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M19 12H5M12 19l-7-7 7-7"/></svg>返回網誌</a>
+
+      <p class="lead-para">腸道健康是你身心健康的根本。培養滋養消化系統的日常習慣，可以改善營養吸收、提升能量，並促進均衡的生活方式。以下是七個簡單而有效的方法，助你自然支援消化健康。</p>
+
+      <h3>1. 在飲食中加入全穀物</h3>
+      <p>燕麥、藜麥及糙米等全穀物富含纖維，有助促進健康排便並餵養有益的腸道菌群。以全穀物取代精製穀物，有助維持全日穩定的能量水平。</p>
+
+      <h3>2. 在餐膳中加入薑黃</h3>
+      <p>薑黃以其消炎特性著稱，能舒緩消化道並支援整體腸道健康。將其加入湯品、茶飲或咖喱中，即可攝取其消化及免疫方面的益處。</p>
+
+      <h3>3. 保持規律的進食時間</h3>
+      <p>每天在固定時間進食，有助調節消化系統，確保營養能有效分解及吸收。避免跳過餐膳或夜間進食零食，給予消化系統所需的規律節奏。</p>
+
+      <h3>4. 保持充足睡眠</h3>
+      <p>睡眠不足會打亂腸腦連結，影響消化及能量水平。每晚應爭取7至9小時的優質睡眠，讓身體得以修復並支援健康腸道。</p>
+
+      <h3>5. 探索骨湯的益處</h3>
+      <p>骨湯富含膠原蛋白及氨基酸，有助強化腸道黏膜並促進營養吸收。將其納入日常飲食，能改善消化並帶來持久能量。</p>
+
+      <h3>6. 限制酒精及咖啡因攝取量</h3>
+      <p>過量飲酒或攝取咖啡因，會刺激腸道黏膜並打亂好菌的平衡。建議以草本茶或無咖啡因飲品代替，特別是在晚間。</p>
+
+      <h3>7. 持之以恆進行體能活動</h3>
+      <p>運動透過增強腸道肌肉收縮來刺激消化。瑜伽、游泳甚至快步走等活動，都能減少脹氣、支援腸道健康，同時提升能量。</p>
+
+      <div class="conclusion">
+        <h3>總結</h3>
+        <p>達致理想的腸道健康，需要持之以恆及用心經營。透過優先選擇天然食物、管理壓力及維持規律作息，你可以自然改善消化並感覺更有活力。這些習慣不但有益腸道，更為整體健康及活力奠定堅實基礎。</p>
+      </div>
+
+      <div style="margin-top:40px"><a href="blog-tc.html" class="btn btn-outline">&larr; 返回網誌</a></div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="fgrid">
+      <div>
+        <span class="flogo"><img src="https://images.squarespace-cdn.com/content/v1/660d44d648e27710d1f2132a/7dcf297a-5ffa-45eb-859d-a3f3f63d08e5/website-logo-large.png?format=500w" alt="Bay Technologies"></span>
+        <p style="color:#A5B0C8;font-size:14px;margin-top:18px;max-width:260px">Empower Wellness &amp; Education with AI, Big Data &amp; IoT.</p>
+      </div>
+      <div><h4>關於我們</h4><ul><li><a href="about-the-company-tc.html">公司</a></li><li><a href="partners-tc.html">合作夥伴</a></li><li><a href="sustainability-tc.html">可持續發展</a></li></ul></div>
+      <div><h4>產品與解決方案</h4><ul><li><a href="foodtrack-tc.html">Xinera (FoodTrack)</a></li><li><a href="intelligent-education-tc.html">智慧教育</a></li></ul></div>
+      <div><h4>案例研究</h4><ul><li><a href="digital-campus-tc.html">公立大學數碼校園</a></li><li><a href="community-engagement-with-foodtrack-tc.html">FoodTrack社區參與</a></li><li><a href="learning-evaluation-management-system-tc.html">學習與評估管理系統</a></li></ul></div>
+      <div><h4>語言</h4><div class="footer-lang-dd"><button type="button" class="footer-lang-top"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M3 12h18"/><path d="M12 3c2.6 2.6 4 6 4 9s-1.4 6.4-4 9c-2.6-2.6-4-6-4-9s1.4-6.4 4-9z"/></svg><span>繁體中文</span><svg class="chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M6 9l6 6 6-6"/></svg></button><div class="footer-lang-menu"><a href="7-everyday-habits-for-a-healthier-gut-and-increased-energy-levels.html" class="">English</a><a href="7-everyday-habits-for-a-healthier-gut-and-increased-energy-levels-tc.html" class="on">繁體中文</a><a href="7-everyday-habits-for-a-healthier-gut-and-increased-energy-levels-tc-1.html" class="">简体中文</a><a href="7-everyday-habits-for-a-healthier-gut-and-increased-energy-levels-es.html" class="">Español</a><a href="7-everyday-habits-for-a-healthier-gut-and-increased-energy-levels-fr.html" class="">Français</a><a href="7-everyday-habits-for-a-healthier-gut-and-increased-energy-levels-ja.html" class="">日本語</a><a href="7-everyday-habits-for-a-healthier-gut-and-increased-energy-levels-ko.html" class="">한국어</a><a href="7-everyday-habits-for-a-healthier-gut-and-increased-energy-levels-pl.html" class="">Polski</a></div></div></div>
+    </div>
+    <div style="margin-top:44px">
+      <h4 style="color:#fff;font-size:14px;margin-bottom:14px">聯絡方式</h4>
+      <ul class="fcontact" style="display:flex;gap:32px;flex-wrap:wrap;list-style:none">
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="M2 6l10 7 10-7"/></svg><a href="mailto:info@gbat.ai">info@gbat.ai</a></li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.9v3a2 2 0 01-2.2 2 19.8 19.8 0 01-8.6-3.1 19.5 19.5 0 01-6-6A19.8 19.8 0 012.1 4.2 2 2 0 014.1 2h3a2 2 0 012 1.7c.1.9.4 1.8.7 2.7a2 2 0 01-.5 2.1L8 9.8a16 16 0 006 6l1.3-1.3a2 2 0 012.1-.4c.9.3 1.8.6 2.7.7a2 2 0 011.7 2z"/></svg><a href="tel:+85246812720">+852 6840 8183</a></li>
+      </ul>
+    </div>
+    <div class="legal">
+      <span>版權所有©灣區部落科技有限公司</span>
+    </div>
+  </div>
+</footer>
+<script>
+  const h=document.getElementById('hdr');
+  addEventListener('scroll',()=>h.classList.toggle('scrolled',scrollY>80),{passive:true});
+  const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.12});
+  document.querySelectorAll('.rv').forEach(el=>io.observe(el));
+  setTimeout(()=>document.querySelectorAll('.rv').forEach(el=>el.classList.add('in')),2500);
+</script>
+</body>
+</html>

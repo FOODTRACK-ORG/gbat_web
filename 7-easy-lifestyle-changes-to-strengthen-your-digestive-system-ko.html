@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>소화 시스템을 강화하는 7가지 쉬운 생활 습관 변화 — Bay Technologies Blog</title>
+<meta name="description" content="소화 시스템은 건강의 기초로 에너지 수준, 면역력, 정신적 명료함에까지 영향을 미칩니다. 소화를 강화하는 데는 극단적인 조치가 필요하지 않습니다.">
+<link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="assets/favicon-16.png">
+<link rel="apple-touch-icon" sizes="180x180" href="assets/favicon-180.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700&family=Sora:wght@600;700;800&display=swap" rel="stylesheet">
+<style>
+  :root{--blue:#5B84F5;--blue-deep:#3E68E0;--navy:#0E1A3A;--ink:#111827;--body:#4B5563;--muted:#6B7280;--line:#E5E9F2;--soft:#F6F8FD;--font-display:'Sora','Plus Jakarta Sans',sans-serif;--r:20px;--ease:cubic-bezier(.22,.9,.32,1)}
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  body{font-family:'Plus Jakarta Sans',system-ui,sans-serif;color:var(--ink);font-weight:400;line-height:1.75;-webkit-font-smoothing:antialiased;background:#fff}
+  img{display:block;max-width:100%}
+  a{color:inherit;text-decoration:none}
+  .wrap{max-width:1200px;margin:0 auto;padding:0 32px}
+  h1,h2,h3{font-family:var(--font-display);font-weight:700;letter-spacing:-.025em;line-height:1.15}
+  p{color:var(--body);font-weight:300;font-size:17px}
+  .kicker{font-family:var(--font-display);font-size:12.5px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:var(--blue-deep);margin-bottom:14px;display:block}
+  .btn{display:inline-flex;align-items:center;gap:10px;padding:14px 26px;border-radius:999px;background:var(--blue);color:#fff;font-weight:500;font-size:15px;transition:.3s var(--ease);box-shadow:0 8px 20px -8px rgba(91,132,245,.7)}
+  .btn:hover{background:var(--blue-deep);transform:translateY(-2px) scale(1.03)}
+  .btn-outline{background:transparent;border:1px solid var(--line);color:var(--ink);box-shadow:none}
+  .btn-outline:hover{background:var(--soft);color:var(--ink)}
+  .btn svg{width:16px;height:16px}
+  header{position:fixed;top:0;left:0;right:0;width:100%;z-index:50;background:rgba(255,255,255,.9);backdrop-filter:blur(14px) saturate(180%);border-bottom:1px solid transparent;transition:padding .45s var(--ease),background .3s,border-color .3s}
+  main{display:block;margin-top:84px}
+  header.scrolled{background:transparent;backdrop-filter:none;-webkit-backdrop-filter:none;padding-top:14px}
+  header .wrap{height:84px;display:flex;align-items:center;justify-content:space-between;border-radius:999px;transition:all .45s var(--ease)}
+  header.scrolled .wrap{max-width:860px;height:60px;padding:0 14px 0 26px;background:rgba(255,255,255,.75);backdrop-filter:blur(22px) saturate(180%);-webkit-backdrop-filter:blur(22px) saturate(180%);border:1px solid rgba(255,255,255,.6);box-shadow:0 20px 50px -22px rgba(14,26,58,.35)}
+  header.scrolled .logo img{height:36px}
+  header.scrolled nav{gap:20px}
+  header.scrolled nav a,header.scrolled nav .top{font-size:14px}
+  .logo img{height:46px;width:auto;max-width:200px}
+  nav{display:flex;gap:28px;font-size:15px;white-space:nowrap}
+  @media(max-width:1180px){nav{gap:22px;font-size:14px}}
+  nav .dd{position:relative}
+  nav .top{display:flex;align-items:center;gap:6px;color:#1f2937;position:relative;padding:6px 0;cursor:pointer}
+  nav .top svg{width:12px;height:12px;opacity:.55;transition:.2s}
+  nav .top::after{content:"";position:absolute;left:0;right:0;bottom:0;height:2px;background:var(--blue);transform:scaleX(0);transition:.2s;transform-origin:left}
+  nav .dd:hover .top::after,nav .top.active::after,nav a.active::after{transform:scaleX(1)}
+  nav a::after{content:"";position:absolute;left:0;right:0;bottom:0;height:2px;background:var(--blue);transform:scaleX(0);transition:.2s;transform-origin:left}
+  nav a:hover::after{transform:scaleX(1)}
+  nav .dd:hover .top svg{transform:rotate(180deg)}
+  .dd-menu{position:absolute;top:calc(100% + 10px);left:-18px;min-width:290px;background:#fff;border:1px solid var(--line);border-radius:16px;padding:10px;box-shadow:0 24px 50px -24px rgba(14,26,58,.35);opacity:0;visibility:hidden;transform:translateY(6px);transition:.18s}
+  .dd:hover .dd-menu{opacity:1;visibility:visible;transform:none}
+  .dd-menu a{display:block;padding:10px 14px;border-radius:10px;font-size:14px;color:#1f2937}
+  .dd-menu a:hover{background:var(--soft);color:var(--blue-deep)}
+  @media(max-width:1000px){nav{display:none}}
+  html,body{overflow-x:hidden}
+  .page-hero.plain{position:relative;color:#fff;overflow:hidden;background:linear-gradient(135deg,#3E68E0 0%,#5B84F5 55%,#7C9CFA 100%);min-height:260px;display:flex;align-items:flex-end;padding:140px 0 56px}
+  .page-hero.plain::after{content:"";position:absolute;inset:0;background:radial-gradient(700px 300px at 85% 0%,rgba(255,255,255,.18),transparent 70%)}
+  .page-hero .wrap{position:relative;z-index:2;width:100%}
+  .page-hero .kicker{color:rgba(255,255,255,.8)}
+  .page-hero h1{font-size:clamp(28px,3.6vw,42px);max-width:780px}
+  .page-hero .byline{color:rgba(255,255,255,.8);font-size:14px;margin-top:14px}
+  .sec{padding:70px 0 110px}
+  .article{max-width:720px;margin:0 auto}
+  .article .lead-para{font-size:19px;color:var(--ink);font-weight:300;line-height:1.7;margin-bottom:8px}
+  .article h3{font-size:21px;margin:40px 0 12px;color:var(--ink)}
+  .article p{margin-bottom:16px;font-size:16.5px}
+  .article .conclusion{margin-top:44px;padding-top:28px;border-top:1px solid var(--line)}
+  .article .conclusion h3{margin-top:0}
+  .back-link{display:inline-flex;align-items:center;gap:8px;color:var(--blue-deep);font-weight:500;font-size:14.5px;margin-bottom:28px}
+  .back-link svg{width:16px;height:16px}
+  .back-link:hover{text-decoration:underline}
+  footer{background:var(--navy);color:#A5B0C8;padding:80px 0 34px;font-size:14px}
+  .fgrid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1.3fr .8fr;gap:36px}
+  footer h4{color:#fff;font-size:14px;font-weight:600;margin-bottom:18px}
+  footer ul{list-style:none;display:grid;gap:11px}
+  footer a:hover{color:#fff}
+  .flogo{background:#fff;border-radius:12px;padding:10px 14px;display:inline-block}
+  .flogo img{height:36px;width:auto}
+  .fcontact li{display:flex;gap:10px;align-items:center}
+  .fcontact svg{width:16px;height:16px;flex:none;color:#7f9cf5}
+  .legal{margin-top:60px;padding-top:26px;border-top:1px solid rgba(255,255,255,.1);font-size:13px;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+  @media(max-width:1000px){.fgrid{grid-template-columns:1fr 1fr}}
+  .rv{opacity:0;transform:translateY(24px);transition:opacity .8s var(--ease),transform .8s var(--ease)}
+  .rv.in{opacity:1;transform:none}
+  @media(max-width:640px){.wrap{padding:0 22px}header .wrap{height:70px}
+    main{margin-top:70px}.logo img{height:36px}.sec{padding:50px 0 76px}.fgrid{grid-template-columns:1fr}}
+  .nav-toggle{display:none}
+  .nav-burger{display:none;flex-direction:column;justify-content:center;gap:5px;width:30px;height:30px;cursor:pointer;flex-shrink:0}
+  .nav-burger span{display:block;width:100%;height:2px;background:var(--ink);border-radius:2px;transition:.25s}
+  @media(max-width:1000px){
+    .nav-burger{display:flex}
+    header .wrap{position:relative}
+    nav{display:none;position:absolute;top:100%;left:0;right:0;flex-direction:column;gap:0;background:#fff;padding:8px 32px 26px;border-top:1px solid var(--line);box-shadow:0 20px 40px -24px rgba(14,26,58,.3);max-height:calc(100vh - 70px);overflow-y:auto}
+    #navToggle:checked ~ nav{display:flex}
+    nav .dd{width:100%;border-bottom:1px solid var(--line)}
+    nav .dd:last-child{border-bottom:none}
+    nav a.top,nav .dd .top{width:100%;padding:16px 0;font-weight:500}
+    nav .top svg{transform:rotate(-90deg)}
+    .dd-menu{position:static;opacity:1;visibility:visible;transform:none;box-shadow:none;border:none;min-width:0;padding:0 0 14px 6px}
+    .dd-menu a{padding:8px 6px;font-size:14.5px}
+    #navToggle:checked ~ .nav-group .nav-burger span:nth-child(1){transform:translateY(7px) rotate(45deg)}
+    #navToggle:checked ~ .nav-group .nav-burger span:nth-child(2){opacity:0}
+    #navToggle:checked ~ .nav-group .nav-burger span:nth-child(3){transform:translateY(-7px) rotate(-45deg)}
+  }
+  .nav-group{display:flex;align-items:center;gap:18px}
+  .lang-dd{position:relative;display:flex;align-items:center}
+  .lang-top{display:flex;align-items:center;justify-content:center;width:38px;height:38px;border-radius:999px;border:none;background:none;color:#1f2937;cursor:pointer}
+  .lang-top:hover{background:var(--soft)}
+  .lang-top svg{width:19px;height:19px}
+  .lang-menu{position:absolute;top:calc(100% + 10px);right:-6px;min-width:190px;background:#fff;border:1px solid var(--line);border-radius:14px;padding:8px;box-shadow:0 24px 50px -24px rgba(14,26,58,.35);opacity:0;visibility:hidden;transform:translateY(6px);transition:.18s}
+  .lang-dd:hover .lang-menu,.lang-dd:focus-within .lang-menu{opacity:1;visibility:visible;transform:none}
+  .lang-menu a{display:block;padding:9px 12px;border-radius:9px;font-size:14px;color:#1f2937}
+  .lang-menu a:hover{background:var(--soft);color:var(--blue-deep)}
+  @media(max-width:1000px){.nav-group{gap:10px}.lang-top{width:34px;height:34px}.lang-top svg{width:17px;height:17px}}
+  .footer-lang-dd{position:relative;display:inline-flex}
+  .footer-lang-top{display:inline-flex;align-items:center;gap:8px;padding:10px 16px;border-radius:999px;border:1px solid rgba(255,255,255,.18);background:rgba(255,255,255,.06);color:#fff;font-size:14px;font:inherit;cursor:pointer}
+  .footer-lang-top:hover{background:rgba(255,255,255,.12)}
+  .footer-lang-top svg{width:17px;height:17px;flex:none}
+  .footer-lang-top .chev{width:10px;height:10px;opacity:.6;transition:.2s}
+  .footer-lang-dd:hover .footer-lang-top .chev,.footer-lang-dd:focus-within .footer-lang-top .chev{transform:rotate(180deg)}
+  .footer-lang-menu{position:absolute;bottom:calc(100% + 10px);left:0;min-width:190px;background:#fff;border:1px solid var(--line);border-radius:14px;padding:8px;box-shadow:0 24px 50px -24px rgba(0,0,0,.5);opacity:0;visibility:hidden;transform:translateY(6px);transition:.18s}
+  .footer-lang-dd:hover .footer-lang-menu,.footer-lang-dd:focus-within .footer-lang-menu{opacity:1;visibility:visible;transform:none}
+  .footer-lang-menu a{display:block;padding:9px 12px;border-radius:9px;font-size:14px;color:#1f2937}
+  .footer-lang-menu a:hover{background:var(--soft);color:var(--blue-deep)}
+</style>
+</head>
+<body>
+<header id="hdr">
+  <div class="wrap">
+    <input type="checkbox" id="navToggle" class="nav-toggle">
+    <a href="home-ko.html" class="logo"><img src="https://images.squarespace-cdn.com/content/v1/660d44d648e27710d1f2132a/bec3cc64-1075-447d-bcb8-21aac0853b69/website-logo-large.png?format=500w" alt="Bay Technologies 灣區部落科技有限公司"></a>
+    <div class="nav-group">
+    <nav>
+      <div class="dd"><a href="home-ko.html" class="top">홈</a></div>
+      <div class="dd"><span class="top">회사 소개 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M6 9l6 6 6-6"/></svg></span><div class="dd-menu"><a href="about-the-company-ko.html">회사 개요</a><a href="partners-ko.html">파트너</a><a href="sustainability-ko.html">지속가능성</a></div></div>
+      <div class="dd"><span class="top">제품 및 솔루션 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M6 9l6 6 6-6"/></svg></span><div class="dd-menu"><a href="foodtrack-ko.html">Xinera (FoodTrack)</a><a href="intelligent-education-ko.html">지능형 교육</a></div></div>
+      <div class="dd"><span class="top">사례 연구 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M6 9l6 6 6-6"/></svg></span><div class="dd-menu"><a href="digital-campus-ko.html">공립대학 디지털 캠퍼스</a><a href="community-engagement-with-foodtrack-ko.html">FoodTrack 지역사회 참여</a><a href="learning-evaluation-management-system-ko.html">학습 평가 관리 시스템</a></div></div>
+      <div class="dd"><a href="blog-ko.html" class="top active">블로그</a></div>
+          <div class="dd"><a href="contact-ko.html" class="top">문의하기</a></div>
+    </nav>
+    <div class="lang-dd">
+      <button type="button" class="lang-top" aria-label="언어"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M3 12h18"/><path d="M12 3c2.6 2.6 4 6 4 9s-1.4 6.4-4 9c-2.6-2.6-4-6-4-9s1.4-6.4 4-9z"/></svg></button>
+      <div class="lang-menu"><a href="7-easy-lifestyle-changes-to-strengthen-your-digestive-system.html" class="">English</a><a href="7-easy-lifestyle-changes-to-strengthen-your-digestive-system-tc.html" class="">繁體中文</a><a href="7-easy-lifestyle-changes-to-strengthen-your-digestive-system-tc-1.html" class="">简体中文</a><a href="7-easy-lifestyle-changes-to-strengthen-your-digestive-system-es.html" class="">Español</a><a href="7-easy-lifestyle-changes-to-strengthen-your-digestive-system-fr.html" class="">Français</a><a href="7-easy-lifestyle-changes-to-strengthen-your-digestive-system-ja.html" class="">日本語</a><a href="7-easy-lifestyle-changes-to-strengthen-your-digestive-system-ko.html" class="on">한국어</a><a href="7-easy-lifestyle-changes-to-strengthen-your-digestive-system-pl.html" class="">Polski</a></div></div>
+    </div>
+    <label for="navToggle" class="nav-burger" aria-label="메뉴"><span></span><span></span><span></span></label>
+  </div>
+  </div>
+</header>
+<main>
+<section class="page-hero plain">
+  <div class="wrap">
+    <span class="kicker">웰빙 블로그</span>
+    <h1>소화 시스템을 강화하는 7가지 쉬운 생활 습관 변화</h1>
+    <p class="byline">12월 25일 · Bay Tech 작성</p>
+  </div>
+</section>
+
+<section class="sec">
+  <div class="wrap">
+    <div class="article rv">
+      <a href="blog-ko.html" class="back-link"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M19 12H5M12 19l-7-7 7-7"/></svg>블로그로 돌아가기</a>
+
+      <p class="lead-para">소화 시스템은 건강의 기초이며, 에너지 수준부터 면역력, 정신적 명료함까지 모든 것에 영향을 미칩니다. 소화를 강화하는 데 극단적인 조치가 필요한 것은 아닙니다. 일상적인 습관에 작고 꾸준한 변화를 주는 것만으로도 큰 차이를 만들 수 있습니다. 더 나은 장 건강과 전반적인 웰빙을 위한 일곱 가지 실천 팁을 소개합니다.</p>
+
+      <h3>1. 따뜻한 레몬물로 하루를 시작하세요</h3>
+      <p>매일 아침 따뜻한 물과 신선한 레몬즙 한 잔으로 소화 시스템을 깨워보세요. 레몬의 산성 성분은 위산 생성을 촉진해 하루 동안 더 나은 소화를 돕고 동시에 몸에 수분을 공급합니다.</p>
+
+      <h3>2. 음식에 생강을 더하세요</h3>
+      <p>항염 효능으로 알려진 생강은 소화관을 진정시키고 더부룩함을 줄여줍니다. 차, 스무디, 요리에 신선한 생강을 활용해 소화를 돕고 소화불량으로 인한 불편함을 완화하세요.</p>
+
+      <h3>3. 탄산음료를 허브차로 바꾸세요</h3>
+      <p>탄산음료는 가스와 더부룩함을 유발할 수 있지만, 페퍼민트, 펜넬, 카모마일 같은 허브차는 소화 근육을 이완시켜 소화를 편안하게 해줍니다. 이러한 차는 메스꺼움이나 복통 같은 증상을 완화하는 데도 도움이 됩니다.</p>
+
+      <h3>4. 가공되지 않은 자연식품 섭취에 집중하세요</h3>
+      <p>가공된 간식과 식사를 영양이 풍부한 자연식품으로 대체하세요. 잎채소, 퀴노아, 고구마, 자연산 생선 같은 음식은 필수 영양소를 제공하고 건강한 장내 박테리아의 성장을 촉진합니다.</p>
+
+      <h3>5. 규칙적인 식사 시간을 만드세요</h3>
+      <p>불규칙한 시간에 식사하면 소화 리듬이 흐트러질 수 있습니다. 규칙적인 식사 시간을 지키면 몸이 식사를 미리 예상할 수 있어 효소 생성과 소화가 최적화됩니다.</p>
+
+      <h3>6. 늦은 밤 식사를 피하세요</h3>
+      <p>자기 직전에 식사하면 소화에 부담을 주고 수면의 질을 떨어뜨릴 수 있습니다. 잠자리에 들기 최소 2~3시간 전에 마지막 식사를 마쳐 위가 음식을 효과적으로 처리할 시간을 주세요.</p>
+
+      <h3>7. 식사 전 깊게 호흡하세요</h3>
+      <p>스트레스는 소화 기관으로 가는 혈류를 다른 곳으로 돌려 소화를 방해할 수 있습니다. 식사 전 몇 번의 깊은 호흡은 부교감신경계를 활성화해 몸을 '휴식과 소화' 모드로 전환시켜 영양소 흡수를 돕습니다.</p>
+
+      <div class="conclusion">
+        <h3>결론</h3>
+        <p>소화를 개선하는 일이 부담스럽게 느껴질 필요는 없습니다. 허브차를 즐기고, 규칙적인 식사 시간을 지키고, 마음을 기울여 식사하는 습관을 더하면 장 건강을 자연스럽게 지원할 수 있습니다. 작게 시작해 꾸준히 이어가며 더 강한 소화 시스템이 주는 혜택을 누려보세요.</p>
+      </div>
+
+      <div style="margin-top:40px"><a href="blog-ko.html" class="btn btn-outline">&larr; 블로그로 돌아가기</a></div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="fgrid">
+      <div>
+        <span class="flogo"><img src="https://images.squarespace-cdn.com/content/v1/660d44d648e27710d1f2132a/7dcf297a-5ffa-45eb-859d-a3f3f63d08e5/website-logo-large.png?format=500w" alt="Bay Technologies"></span>
+        <p style="color:#A5B0C8;font-size:14px;margin-top:18px;max-width:260px">AI, 빅데이터, IoT로 웰빙과 교육을 지원합니다.</p>
+      </div>
+      <div><h4>회사 소개</h4><ul><li><a href="about-the-company-ko.html">회사 개요</a></li><li><a href="partners-ko.html">파트너</a></li><li><a href="sustainability-ko.html">지속가능성</a></li></ul></div>
+      <div><h4>제품 및 솔루션</h4><ul><li><a href="foodtrack-ko.html">Xinera (FoodTrack)</a></li><li><a href="intelligent-education-ko.html">지능형 교육</a></li></ul></div>
+      <div><h4>사례 연구</h4><ul><li><a href="digital-campus-ko.html">공립대학 디지털 캠퍼스</a></li><li><a href="community-engagement-with-foodtrack-ko.html">FoodTrack 지역사회 참여</a></li><li><a href="learning-evaluation-management-system-ko.html">학습 평가 관리 시스템</a></li></ul></div>
+      <div><h4>언어</h4><div class="footer-lang-dd"><button type="button" class="footer-lang-top"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M3 12h18"/><path d="M12 3c2.6 2.6 4 6 4 9s-1.4 6.4-4 9c-2.6-2.6-4-6-4-9s1.4-6.4 4-9z"/></svg><span>한국어</span><svg class="chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M6 9l6 6 6-6"/></svg></button><div class="footer-lang-menu"><a href="7-easy-lifestyle-changes-to-strengthen-your-digestive-system.html" class="">English</a><a href="7-easy-lifestyle-changes-to-strengthen-your-digestive-system-tc.html" class="">繁體中文</a><a href="7-easy-lifestyle-changes-to-strengthen-your-digestive-system-tc-1.html" class="">简体中文</a><a href="7-easy-lifestyle-changes-to-strengthen-your-digestive-system-es.html" class="">Español</a><a href="7-easy-lifestyle-changes-to-strengthen-your-digestive-system-fr.html" class="">Français</a><a href="7-easy-lifestyle-changes-to-strengthen-your-digestive-system-ja.html" class="">日本語</a><a href="7-easy-lifestyle-changes-to-strengthen-your-digestive-system-ko.html" class="on">한국어</a><a href="7-easy-lifestyle-changes-to-strengthen-your-digestive-system-pl.html" class="">Polski</a></div></div></div>
+    </div>
+    <div style="margin-top:44px">
+      <h4 style="color:#fff;font-size:14px;margin-bottom:14px">문의하기</h4>
+      <ul class="fcontact" style="display:flex;gap:32px;flex-wrap:wrap;list-style:none">
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="M2 6l10 7 10-7"/></svg><a href="mailto:info@gbat.ai">info@gbat.ai</a></li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.9v3a2 2 0 01-2.2 2 19.8 19.8 0 01-8.6-3.1 19.5 19.5 0 01-6-6A19.8 19.8 0 012.1 4.2 2 2 0 014.1 2h3a2 2 0 012 1.7c.1.9.4 1.8.7 2.7a2 2 0 01-.5 2.1L8 9.8a16 16 0 006 6l1.3-1.3a2 2 0 012.1-.4c.9.3 1.8.6 2.7.7a2 2 0 011.7 2z"/></svg><a href="tel:+85246812720">+852 6840 8183</a></li>
+      </ul>
+    </div>
+    <div class="legal">
+      <span>&copy;Bay Technologies Limited. 모든 권리 보유.</span>
+    </div>
+  </div>
+</footer>
+<script>
+  const h=document.getElementById('hdr');
+  addEventListener('scroll',()=>h.classList.toggle('scrolled',scrollY>80),{passive:true});
+  const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.12});
+  document.querySelectorAll('.rv').forEach(el=>io.observe(el));
+  setTimeout(()=>document.querySelectorAll('.rv').forEach(el=>el.classList.add('in')),2500);
+</script>
+</body>
+</html>
