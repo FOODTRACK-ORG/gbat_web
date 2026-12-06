@@ -95,22 +95,32 @@
   .architecture-links a::after{content:"↗";flex:none;font-size:12px;opacity:.65}
   .architecture-links a:hover{border-color:#C8D5FA;background:#F5F7FC}
   .architecture-links a:focus-visible{outline:2px solid var(--blue-deep);outline-offset:2px}
+  .feature-box{background:linear-gradient(180deg,var(--soft) 0%,#fff 100%);border:1px solid var(--line);border-radius:28px;padding:56px}
+  @media(max-width:640px){.feature-box{padding:30px 22px;border-radius:20px}}
+  .module-layout.rev{grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr)}
+  .related-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px;margin-top:36px}
+  .related-card{display:block;border:1px solid var(--line);border-radius:16px;overflow:hidden;background:#fff}
+  .related-card .shot{aspect-ratio:16/10;background-size:cover;background-position:center}
+  .related-card .body{padding:20px 22px}
+  .related-card .tag{font-size:11.5px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--blue-deep)}
+  .related-card h3{font-size:17px;margin-top:8px;color:var(--navy);line-height:1.4}
+  .related-card .go{display:inline-flex;align-items:center;gap:6px;margin-top:12px;font-size:13.5px;font-weight:600;color:var(--blue-deep)}
+  @media(max-width:900px){.related-grid{grid-template-columns:1fr}}
   .section-heading{max-width:760px;margin:0 auto 52px;text-align:center}
   .section-heading h2{margin-bottom:14px}
   .section-heading p{font-size:16px}
-  .module-grid{display:grid;grid-template-columns:minmax(0,1fr);gap:24px;max-width:1120px;margin:0 auto}
-  .module-card{padding:38px 42px;border:1px solid #E3E7EE;border-radius:16px;background:#fff;box-shadow:0 8px 24px -22px rgba(14,26,58,.35);scroll-margin-top:110px;transition:transform .35s var(--ease),box-shadow .35s var(--ease)}
-  .module-card:hover{transform:translateY(-3px);box-shadow:0 20px 40px -24px rgba(14,26,58,.3)}
-  .module-card.wide{grid-column:auto}
+  .module-grid{display:flex;flex-direction:column;max-width:1120px;margin:0 auto}
+  .module-row{padding:64px 0;scroll-margin-top:110px;border-bottom:1px solid var(--line)}
+  .module-row:last-child{border-bottom:none}
   .module-head{display:flex;align-items:center;gap:15px;margin-bottom:16px}
   .module-number{display:grid;place-items:center;width:36px;height:36px;flex:none;border:1px solid #DCE3F0;border-radius:8px;background:#F8F9FB;color:var(--blue-deep);font-family:var(--font-display);font-size:12px;font-weight:700}
   .module-head h3{font-size:22px;color:var(--navy)}
-  .module-card>p{font-size:15px;line-height:1.65}
-  .module-layout{display:grid;grid-template-columns:minmax(0,.95fr) minmax(0,1.05fr);gap:44px;align-items:center}
+  .module-row>p{font-size:15px;line-height:1.65}
+  .module-layout{display:grid;grid-template-columns:minmax(0,.95fr) minmax(0,1.05fr);gap:56px;align-items:center}
   .module-copy{max-width:510px}
   .module-layout .module-list{margin-top:18px}
   .module-layout .pdf-gallery{margin-top:0}
-  .module-card h4{margin:22px 0 10px;color:var(--navy);font-family:var(--font-display);font-size:15px}
+  .module-row h4{margin:22px 0 10px;color:var(--navy);font-family:var(--font-display);font-size:15px}
   .module-list{display:grid;gap:9px;margin:14px 0 0;padding:0;list-style:none}
   .module-list li{position:relative;padding-left:19px;color:var(--body);font-size:14px;line-height:1.6}
   .module-list li::before{content:"";position:absolute;left:0;top:.62em;width:7px;height:7px;border-radius:50%;background:var(--blue)}
@@ -122,15 +132,16 @@
   .academic-showcase>p{flex:1 1 320px;margin:0}
   .academic-images{display:flex;gap:12px;flex:none}
   .academic-images img{width:96px;height:68px;object-fit:contain;padding:8px;border-radius:10px;background:#fff;border:1px solid var(--line)}
-  .pdf-figure{min-width:0;padding:12px;border:1px solid var(--line);border-radius:16px;background:#fff;transition:transform .35s var(--ease),box-shadow .35s var(--ease)}
+  .pdf-figure{width:220px;min-width:0;padding:10px;border:1px solid var(--line);border-radius:14px;background:#fff;transition:transform .35s var(--ease),box-shadow .35s var(--ease)}
   .pdf-figure:hover{transform:translateY(-4px);box-shadow:0 20px 36px -24px rgba(14,26,58,.4)}
-  .pdf-figure .shot{width:100%;aspect-ratio:4/3;border-radius:10px;background:#F7F9FD;display:flex;align-items:center;justify-content:center;overflow:hidden}
-  .pdf-figure .shot img{width:100%;height:100%;object-fit:contain}
+  .pdf-figure .shot{display:block;width:100%;height:auto;border-radius:9px;background:#F7F9FD;overflow:hidden}
+  .pdf-figure .shot img{width:100%;height:100%;object-fit:cover;display:block}
   .pdf-figure figcaption{padding:10px 3px 1px;color:var(--muted);font-size:12px;line-height:1.5}
-  .architecture-figure{margin-top:4px}
-  .architecture-figure .shot{background:#111b2d;aspect-ratio:auto}
-  .architecture-figure img{height:auto;max-height:300px;padding:8px}
-  .pdf-gallery{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:14px;margin-top:22px}
+  .architecture-figure{width:100%;margin-top:4px}
+  .architecture-figure .shot{background:#111b2d}
+  .architecture-figure img{width:100%;height:auto;object-fit:contain;padding:8px}
+  .pdf-gallery{display:flex;flex-wrap:wrap;align-items:flex-start;gap:16px;margin-top:22px}
+  @media(max-width:640px){.pdf-gallery{justify-content:center}.pdf-figure{width:170px}}
   .gallery-label{margin-top:24px;color:var(--navy);font-family:var(--font-display);font-size:16px}
   .pillars{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:12px;margin-top:16px}
   .pillar{padding:18px 12px 16px;border:1px solid var(--line);border-top:3px solid var(--p-color,var(--blue));border-radius:10px;background:#fff;text-align:center;transition:transform .3s var(--ease),box-shadow .3s var(--ease)}
@@ -144,17 +155,10 @@
   .pillar span{display:block;margin-top:5px;color:var(--muted);font-size:11px;line-height:1.45}
   .outcome-note{margin-top:15px;color:var(--muted);font-size:12px!important;line-height:1.55!important}
   @media(max-width:1100px){.architecture-links{grid-template-columns:repeat(3,minmax(0,1fr))}}
-  @media(max-width:900px){.overview-grid{grid-template-columns:1fr;gap:38px}.overview-copy{position:static}.academic-showcase{flex-direction:column;align-items:flex-start}.module-layout{grid-template-columns:1fr;gap:26px;align-items:start}.module-copy{max-width:720px}.module-layout .pdf-gallery{max-width:720px}}
-  @media(max-width:640px){.architecture-row{flex-direction:column}.architecture-label{flex:none;padding:11px 13px;border-right:none;border-bottom:1px solid var(--line)}.architecture-content{padding:15px}.architecture-links{grid-template-columns:1fr 1fr;gap:7px}.architecture-links a{padding:8px 9px;font-size:10px}.module-grid,.feature-grid{grid-template-columns:1fr}.module-card.wide{grid-column:auto}.module-card{padding:24px 21px;border-radius:19px}.module-head h3{font-size:19px}.pillars{grid-template-columns:repeat(2,minmax(0,1fr))}.pdf-gallery{grid-template-columns:1fr}}
+  @media(max-width:900px){.overview-grid{grid-template-columns:1fr;gap:38px}.overview-copy{position:static}.academic-showcase{flex-direction:column;align-items:flex-start}.module-layout,.module-layout.rev{grid-template-columns:1fr;gap:26px;align-items:start}.module-copy{max-width:720px}.module-layout .pdf-gallery{max-width:720px}}
+  @media(max-width:640px){.architecture-row{flex-direction:column}.architecture-label{flex:none;padding:11px 13px;border-right:none;border-bottom:1px solid var(--line)}.architecture-content{padding:15px}.architecture-links{grid-template-columns:1fr 1fr;gap:7px}.architecture-links a{padding:8px 9px;font-size:10px}.feature-grid{grid-template-columns:1fr}.module-row{padding:42px 0}.module-head h3{font-size:19px}.pillars{grid-template-columns:repeat(2,minmax(0,1fr))}}
   .on-blue{background:var(--blue);color:#fff}
   .on-blue p{color:rgba(255,255,255,.88)}
-  .cta-band{padding:0 0 110px}
-  .cta-box{background:var(--navy);border-radius:28px;padding:60px 64px;display:flex;justify-content:space-between;align-items:center;gap:32px;flex-wrap:wrap;position:relative;overflow:hidden}
-  .cta-box::after{content:"";position:absolute;right:-140px;top:-140px;width:420px;height:420px;border-radius:50%;background:radial-gradient(circle,rgba(91,132,245,.55),transparent 70%)}
-  .cta-box h2{color:#fff;font-size:clamp(26px,2.6vw,36px);max-width:640px}
-  .cta-box p{color:#A5B0C8;margin-top:10px;max-width:600px}
-  .cta-box .btn{position:relative;z-index:1}
-  @media(max-width:640px){.cta-box{padding:36px 28px}}
   footer{background:var(--navy);color:#A5B0C8;padding:80px 0 34px;font-size:14px}
   .fgrid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1.3fr .8fr;gap:36px}
   footer h4{color:#fff;font-size:14px;font-weight:600;margin-bottom:18px}
@@ -173,22 +177,22 @@
 
   /* Mobile nav */
   .nav-toggle{display:none}
-  .nav-burger{display:none;flex-direction:column;justify-content:center;gap:5px;width:30px;height:30px;cursor:pointer;flex-shrink:0}
-  .nav-burger span{display:block;width:100%;height:2px;background:var(--ink);border-radius:2px;transition:.25s}
+  .nav-burger{display:none;flex-direction:column;justify-content:center;align-items:center;gap:5px;width:44px;height:44px;cursor:pointer;flex-shrink:0;touch-action:manipulation;-webkit-tap-highlight-color:transparent}
+  .nav-burger span{display:block;width:22px;height:2px;background:var(--ink);border-radius:2px;transition:.25s}
   @media(max-width:1000px){
     .nav-burger{display:flex}
     header .wrap{position:relative}
     nav{display:none;position:absolute;top:100%;left:0;right:0;flex-direction:column;gap:0;background:#fff;padding:8px 32px 26px;border-top:1px solid var(--line);box-shadow:0 20px 40px -24px rgba(14,26,58,.3);max-height:calc(100vh - 70px);overflow-y:auto}
-    #navToggle:checked ~ .nav-group nav{display:flex}
+    #navToggle:checked ~ .nav-group nav,header.nav-open .nav-group nav{display:flex}
     nav .dd{width:100%;border-bottom:1px solid var(--line)}
     nav .dd:last-child{border-bottom:none}
     nav a.top,nav .dd .top{width:100%;padding:16px 0;font-weight:500}
     nav .top svg{transform:rotate(-90deg)}
     .dd-menu{position:static;opacity:1;visibility:visible;transform:none;box-shadow:none;border:none;min-width:0;padding:0 0 14px 6px}
     .dd-menu a{padding:8px 6px;font-size:14.5px}
-    #navToggle:checked ~ .nav-group .nav-burger span:nth-child(1){transform:translateY(7px) rotate(45deg)}
-    #navToggle:checked ~ .nav-group .nav-burger span:nth-child(2){opacity:0}
-    #navToggle:checked ~ .nav-group .nav-burger span:nth-child(3){transform:translateY(-7px) rotate(-45deg)}
+    #navToggle:checked ~ .nav-burger span:nth-child(1),header.nav-open .nav-burger span:nth-child(1){transform:translateY(7px) rotate(45deg)}
+    #navToggle:checked ~ .nav-burger span:nth-child(2),header.nav-open .nav-burger span:nth-child(2){opacity:0}
+    #navToggle:checked ~ .nav-burger span:nth-child(3),header.nav-open .nav-burger span:nth-child(3){transform:translateY(-7px) rotate(-45deg)}
   }
 
   /* Nav group + language switcher */
@@ -284,51 +288,59 @@
 
 <section class="sec">
   <div class="wrap overview-grid">
-    <div class="overview-copy rv">
+    <div class="rv">
       <span class="kicker">One connected school ecosystem</span>
       <h2>School life, connected from campus to home</h2>
+    </div>
+    <div class="rv">
       <p class="intro-lead">Intelligent Campus Platform is an end-to-end campus management platform for kindergartens, primary schools and secondary schools. It connects administrators, teachers, parents and students with the tools and information they need across the school day.</p>
       <p>By bringing school operations, teaching, family engagement, safety and student wellbeing together, the platform aims to make learning support more responsive, widen educational opportunity and help schools prepare students for the future.</p>
-      <div class="stat"><b>280+</b><span>schools have adopted the system</span></div>
       <div class="credential-list" aria-label="Platform credentials">
         <span>MLPS Level 3 information system security certification</span>
         <span>Software copyrights</span>
         <span>Registered trademarks</span>
       </div>
     </div>
-    <div class="architecture rv" aria-label="Intelligent Campus Platform architecture">
-      <div class="architecture-heading">
-        <span class="kicker">Platform architecture</span>
-        <h3>Four layers. One connected campus.</h3>
-        <p>From the people using the system to the infrastructure and data services behind it.</p>
-      </div>
-      <div class="architecture-row">
-        <div class="architecture-label"><span class="architecture-index">01</span><span>Display &amp; access</span></div>
-        <div class="architecture-content"><strong>One entry point for every school community</strong><p>Role-based portals for administrators, faculty and staff, parents, and students, available through PC web, mobile and WeChat Official Account access.</p></div>
-      </div>
-      <div class="architecture-row">
-        <div class="architecture-label"><span class="architecture-index">02</span><span>Applications</span></div>
-        <div class="architecture-content"><strong>Six connected campus services</strong><p>Daily workflows and student support in one coordinated platform.</p>
+  </div>
+</section>
+
+<section class="sec">
+  <div class="wrap">
+    <div class="feature-box">
+      <div class="architecture rv" aria-label="Intelligent Campus Platform architecture">
+        <div class="architecture-heading">
+          <span class="kicker">Platform architecture</span>
+          <h3>Four layers. One connected campus.</h3>
+          <p>From the people using the system to the infrastructure and data services behind it.</p>
         </div>
-      </div>
-      <div class="architecture-row">
-        <div class="architecture-label"><span class="architecture-index">03</span><span>Services &amp; data</span></div>
-        <div class="architecture-content"><strong>Shared data, dashboards and integration</strong><p>Data exchange, processing and services power campus, user-activity, energy, dormitory, student-quality and IoT dashboards. Role, resource-menu and data permissions help manage access; unified authentication supports third-party school apps.</p></div>
-      </div>
-      <div class="architecture-row">
-        <div class="architecture-label"><span class="architecture-index">04</span><span>Foundation</span></div>
-        <div class="architecture-content"><strong>Infrastructure for school-wide services</strong><p>Servers, storage management, network resources, operating systems and big-data infrastructure underpin the platform.</p></div>
-      </div>
-      <div class="architecture-services">
-        <h4>Explore the six campus services</h4>
-        <div class="architecture-links">
-          <a href="#daily-office">Daily Office</a><a href="#academic-teaching">Academic &amp; Teaching</a><a href="#five-pillar">Five-Pillar Evaluation</a><a href="#campus-safety">Campus Safety</a><a href="#home-school">Home–School Co-Education</a><a href="#sunshine-canteen">Sunshine Canteen</a>
+        <div class="architecture-row">
+          <div class="architecture-label"><span class="architecture-index">01</span><span>Display &amp; access</span></div>
+          <div class="architecture-content"><strong>One entry point for every school community</strong><p>Role-based portals for administrators, faculty and staff, parents, and students, available through PC web, mobile and WeChat Official Account access.</p></div>
         </div>
+        <div class="architecture-row">
+          <div class="architecture-label"><span class="architecture-index">02</span><span>Applications</span></div>
+          <div class="architecture-content"><strong>Six connected campus services</strong><p>Daily workflows and student support in one coordinated platform.</p>
+          </div>
+        </div>
+        <div class="architecture-row">
+          <div class="architecture-label"><span class="architecture-index">03</span><span>Services &amp; data</span></div>
+          <div class="architecture-content"><strong>Shared data, dashboards and integration</strong><p>Data exchange, processing and services power campus, user-activity, energy, dormitory, student-quality and IoT dashboards. Role, resource-menu and data permissions help manage access; unified authentication supports third-party school apps.</p></div>
+        </div>
+        <div class="architecture-row">
+          <div class="architecture-label"><span class="architecture-index">04</span><span>Foundation</span></div>
+          <div class="architecture-content"><strong>Infrastructure for school-wide services</strong><p>Servers, storage management, network resources, operating systems and big-data infrastructure underpin the platform.</p></div>
+        </div>
+        <div class="architecture-services">
+          <h4>Explore the six campus services</h4>
+          <div class="architecture-links">
+            <a href="#daily-office">Daily Office</a><a href="#academic-teaching">Academic &amp; Teaching</a><a href="#five-pillar">Five-Pillar Evaluation</a><a href="#campus-safety">Campus Safety</a><a href="#home-school">Home–School Co-Education</a><a href="#sunshine-canteen">Sunshine Canteen</a>
+          </div>
+        </div>
+        <figure class="pdf-figure architecture-figure rv">
+          <div class="shot"><img src="assets/intelligent-education/pdf/campus-dashboard.jpg" alt="Intelligent Campus Platform campus overview dashboard with a campus map and school operations summaries"></div>
+          <figcaption>Campus overview dashboard from the Intelligent Campus Platform.</figcaption>
+        </figure>
       </div>
-      <figure class="pdf-figure architecture-figure rv">
-        <div class="shot"><img src="assets/intelligent-education/pdf/campus-dashboard.jpg" alt="Intelligent Campus Platform campus overview dashboard with a campus map and school operations summaries"></div>
-        <figcaption>Campus overview dashboard from the Intelligent Campus Platform.</figcaption>
-      </figure>
     </div>
   </div>
 </section>
@@ -341,7 +353,7 @@
       <p>Explore the services that bring school teams, learning, families and campus operations into one shared system.</p>
     </div>
     <div class="module-grid">
-      <article class="module-card wide rv" id="daily-office">
+      <section class="module-row rv" id="daily-office">
         <div class="module-layout">
           <div class="module-copy">
             <div class="module-head"><span class="module-number">01</span><h3>Daily Office</h3></div>
@@ -354,18 +366,18 @@
           </div>
           <div class="pdf-gallery office-gallery" aria-label="Daily Office workflow screens">
             <figure class="pdf-figure">
-              <div class="shot"><img src="assets/intelligent-education/pdf/daily-office-workflows.png" alt="Daily Office web portal displaying approval workflows and staff requests"></div>
+              <div class="shot" style="aspect-ratio:1544/721"><img src="assets/intelligent-education/pdf/daily-office-workflows.png" alt="Daily Office web portal displaying approval workflows and staff requests"></div>
               <figcaption>Web portal for staff requests and school workflow approvals.</figcaption>
             </figure>
             <figure class="pdf-figure">
-              <div class="shot"><img src="assets/intelligent-education/pdf/daily-office-mobile.png" alt="Mobile view of submitted school office workflows and request statuses"></div>
+              <div class="shot" style="aspect-ratio:540/1170"><img src="assets/intelligent-education/pdf/daily-office-mobile.png" alt="Mobile view of submitted school office workflows and request statuses"></div>
               <figcaption>Mobile view keeps staff updated on request progress.</figcaption>
             </figure>
           </div>
         </div>
-      </article>
+      </section>
 
-      <article class="module-card wide rv" id="academic-teaching">
+      <section class="module-row rv" id="academic-teaching">
         <div class="module-head"><span class="module-number">02</span><h3>Academic &amp; Teaching</h3></div>
         <p>Connect teaching resources and classroom workflows with targeted learning support. Precision Teaching helps teachers identify learning gaps across practice, homework and exams, then match students with relevant lessons and exercises.</p>
         <div class="feature-grid">
@@ -383,25 +395,25 @@
         </div>
         <div class="pdf-gallery" aria-label="Teaching and personalized learning screens">
           <figure class="pdf-figure">
-            <div class="shot"><img src="assets/intelligent-education/pdf/precision-teaching.jpg" alt="Precision teaching resource and homework management interface"></div>
+            <div class="shot" style="aspect-ratio:1105/567"><img src="assets/intelligent-education/pdf/precision-teaching.jpg" alt="Precision teaching resource and homework management interface"></div>
             <figcaption>Precision Teaching: school-based resources and homework workflows.</figcaption>
           </figure>
           <figure class="pdf-figure">
-            <div class="shot"><img src="assets/intelligent-education/pdf/error-reinforcement.jpg" alt="Mobile practice screen with a worked question and answer explanation"></div>
+            <div class="shot" style="aspect-ratio:342/738"><img src="assets/intelligent-education/pdf/error-reinforcement.jpg" alt="Mobile practice screen with a worked question and answer explanation"></div>
             <figcaption>Error Reinforcement: targeted practice with answer explanations.</figcaption>
           </figure>
           <figure class="pdf-figure">
-            <div class="shot"><img src="assets/intelligent-education/pdf/error-book.jpg" alt="Mobile Error Book showing questions organized for review"></div>
+            <div class="shot" style="aspect-ratio:382/821"><img src="assets/intelligent-education/pdf/error-book.jpg" alt="Mobile Error Book showing questions organized for review"></div>
             <figcaption>Error Book: a structured collection of questions for review.</figcaption>
           </figure>
           <figure class="pdf-figure">
-            <div class="shot"><img src="assets/intelligent-education/pdf/snap-and-learn.jpg" alt="Mobile question-solving screen with a scanned problem and solution"></div>
+            <div class="shot" style="aspect-ratio:432/960"><img src="assets/intelligent-education/pdf/snap-and-learn.jpg" alt="Mobile question-solving screen with a scanned problem and solution"></div>
             <figcaption>Snap &amp; Learn: scan a question and review its solution.</figcaption>
           </figure>
         </div>
-      </article>
+      </section>
 
-      <article class="module-card wide rv" id="five-pillar">
+      <section class="module-row rv" id="five-pillar">
         <div class="module-head"><span class="module-number">03</span><h3>Five-Pillar Evaluation</h3></div>
         <p>Support a broader view of student development across Moral, Intellectual, Physical, Aesthetic and Labor education, with evidence and perspectives gathered from across the school community.</p>
         <div class="pillars" aria-label="Five pillars of student development">
@@ -419,18 +431,24 @@
         <h4 class="gallery-label">Smart sports in practice</h4>
         <div class="pdf-gallery sports-gallery" aria-label="Smart sports product visuals">
           <figure class="pdf-figure">
-            <div class="shot"><img src="assets/intelligent-education/pdf/group-jump-rope.jpg" alt="Students using the group jump-rope mode during a PE class"></div>
+            <div class="shot" style="aspect-ratio:522/643"><img src="assets/intelligent-education/pdf/group-jump-rope.jpg" alt="Students using the group jump-rope mode during a PE class"></div>
             <figcaption>Group jump-rope mode supports class participation and live score tracking.</figcaption>
           </figure>
           <figure class="pdf-figure">
-            <div class="shot"><img src="assets/intelligent-education/pdf/personal-training.jpg" alt="Student using a mobile-connected personal jump-rope training device"></div>
+            <div class="shot" style="aspect-ratio:522/699"><img src="assets/intelligent-education/pdf/personal-training.jpg" alt="Student using a mobile-connected personal jump-rope training device"></div>
             <figcaption>Personal training syncs workout counts and metrics to mobile.</figcaption>
           </figure>
         </div>
-      </article>
+      </section>
 
-      <article class="module-card wide rv" id="campus-safety">
-        <div class="module-layout">
+      <section class="module-row rv" id="campus-safety">
+        <div class="module-layout rev">
+          <div class="pdf-gallery safety-gallery" aria-label="Classroom and campus video analysis">
+            <figure class="pdf-figure architecture-figure">
+              <div class="shot"><iframe src="classroom-feed.html" title="Animated classroom with AI detection overlays" loading="lazy" style="width:100%;aspect-ratio:1360/630;border:0;display:block;border-radius:10px"></iframe></div>
+              <figcaption>Classroom AI analysis: edge-based detection flags raised hands, posture and attention in real time.</figcaption>
+            </figure>
+          </div>
           <div class="module-copy">
             <div class="module-head"><span class="module-number">04</span><h3>Campus Safety</h3></div>
             <p>Bring daily campus visibility and attendance workflows together to support safer, more informed operations.</p>
@@ -440,16 +458,10 @@
               <li>School-bus attendance, with connected campus devices and school-wide data views.</li>
             </ul>
           </div>
-          <div class="pdf-gallery safety-gallery" aria-label="Campus entry and access control">
-            <figure class="pdf-figure">
-              <div class="shot"><img src="assets/intelligent-education/pdf/campus-entry-gates.png" alt="Campus entry gates fitted with access-control readers"></div>
-              <figcaption>Entry gates support controlled campus access and attendance workflows.</figcaption>
-            </figure>
-          </div>
         </div>
-      </article>
+      </section>
 
-      <article class="module-card wide rv" id="home-school">
+      <section class="module-row rv" id="home-school">
         <div class="module-layout">
           <div class="module-copy">
             <div class="module-head"><span class="module-number">05</span><h3>Home–School Co-Education</h3></div>
@@ -462,19 +474,29 @@
           </div>
           <div class="pdf-gallery family-gallery" aria-label="Home-school mobile app views">
             <figure class="pdf-figure">
-              <div class="shot"><img src="assets/intelligent-education/pdf/home-school-parent-app.png" alt="Parent-facing mobile app screen for school meal services"></div>
+              <div class="shot" style="aspect-ratio:432/656"><img src="assets/intelligent-education/pdf/home-school-parent-app.png" alt="Parent-facing mobile app screen for school meal services"></div>
               <figcaption>Parent-facing mobile access to school services.</figcaption>
             </figure>
             <figure class="pdf-figure">
-              <div class="shot"><img src="assets/intelligent-education/pdf/home-school-meal-signup.png" alt="Mobile meal sign-up interface with student meal options"></div>
+              <div class="shot" style="aspect-ratio:432/656"><img src="assets/intelligent-education/pdf/home-school-meal-signup.png" alt="Mobile meal sign-up interface with student meal options"></div>
               <figcaption>Mobile meal sign-up helps families coordinate with school.</figcaption>
             </figure>
           </div>
         </div>
-      </article>
+      </section>
 
-      <article class="module-card wide rv" id="sunshine-canteen">
-        <div class="module-layout">
+      <section class="module-row rv" id="sunshine-canteen">
+        <div class="module-layout rev">
+          <div class="pdf-gallery canteen-gallery" aria-label="Sunshine Canteen food-safety and procurement visuals">
+            <figure class="pdf-figure">
+              <div class="shot" style="aspect-ratio:1293/763"><img src="assets/intelligent-education/pdf/sunshine-canteen-chain.png" alt="Diagram showing linked canteen data for school information, meals, procurement, inventory, finance, tenders and food safety"></div>
+              <figcaption>Connected records support oversight across procurement, meals, inventory and food safety.</figcaption>
+            </figure>
+            <figure class="pdf-figure">
+              <div class="shot" style="aspect-ratio:1152/864"><img src="assets/intelligent-education/pdf/sunshine-canteen-inspection.png" alt="Canteen staff reviewing a food procurement and inspection device on site"></div>
+              <figcaption>On-site procurement and inspection workflows connect canteen operations with the platform.</figcaption>
+            </figure>
+          </div>
           <div class="module-copy">
             <div class="module-head"><span class="module-number">06</span><h3>Sunshine Canteen</h3></div>
             <p>Connect meal ordering and canteen operations with traceable workflows for food safety and school oversight.</p>
@@ -484,34 +506,42 @@
               <li>Video monitoring, food-safety management and data reporting.</li>
             </ul>
           </div>
-          <div class="pdf-gallery canteen-gallery" aria-label="Sunshine Canteen food-safety and procurement visuals">
-            <figure class="pdf-figure">
-              <div class="shot"><img src="assets/intelligent-education/pdf/sunshine-canteen-chain.png" alt="Diagram showing linked canteen data for school information, meals, procurement, inventory, finance, tenders and food safety"></div>
-              <figcaption>Connected records support oversight across procurement, meals, inventory and food safety.</figcaption>
-            </figure>
-            <figure class="pdf-figure">
-              <div class="shot"><img src="assets/intelligent-education/pdf/sunshine-canteen-inspection.png" alt="Canteen staff reviewing a food procurement and inspection device on site"></div>
-              <figcaption>On-site procurement and inspection workflows connect canteen operations with the platform.</figcaption>
-            </figure>
-          </div>
         </div>
-      </article>
+      </section>
     </div>
     <p class="outcome-note">The platform describes student tendencies, learning progress and operational data for educational support; it does not replace professional judgment or individual student assessment.</p>
   </div>
 </section>
 
 </main>
-<section class="cta-band"><div class="wrap"><div class="cta-box">
-  <div><h2>Contact us for demo</h2><p>Our team collaborates closely with clients in the education and health industries to design bespoke solutions.</p></div>
-  <a href="contact.html" class="btn">Contact us <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
-</div></div></section>
+<section class="sec">
+  <div class="wrap">
+    <div class="section-heading rv">
+      <span class="kicker">More from Bay Technologies</span>
+      <h2>Explore related case studies</h2>
+    </div>
+    <div class="related-grid">
+      <a class="related-card rv" href="digital-campus.html">
+        <div class="shot" style="background-image:url('https://images.squarespace-cdn.com/content/v1/660d44d648e27710d1f2132a/e9586b15-5a30-4009-a630-681655774f29/university+campus.png?format=2500w')"></div>
+        <div class="body"><span class="tag">Case Study</span><h3>Digital Campus Platform for Public University</h3><span class="go">Read the case study &rarr;</span></div>
+      </a>
+      <a class="related-card rv" href="community-engagement-with-foodtrack.html">
+        <div class="shot" style="background-image:url('https://images.squarespace-cdn.com/content/v1/660d44d648e27710d1f2132a/1759909950088-UXIFQYXZZ9XPEA28E2WU/unsplash-image-Ba4lqAhFHzw.jpg?format=2500w')"></div>
+        <div class="body"><span class="tag">Case Study</span><h3>Driving Community Engagement &amp; Clinic Relationships with FoodTrack</h3><span class="go">Read the case study &rarr;</span></div>
+      </a>
+      <a class="related-card rv" href="learning-evaluation-management-system.html">
+        <div class="shot" style="background-image:url('https://images.squarespace-cdn.com/content/v1/660d44d648e27710d1f2132a/4d6bdfa6-642d-488f-a74f-9a440f8b04c2/Picture+3.png?format=2500w')"></div>
+        <div class="body"><span class="tag">Case Study</span><h3>Learning &amp; Evaluation Management System (LEMS)</h3><span class="go">Read the case study &rarr;</span></div>
+      </a>
+    </div>
+  </div>
+</section>
 <footer>
   <div class="wrap">
     <div class="fgrid">
       <div>
         <span class="flogo"><img src="https://images.squarespace-cdn.com/content/v1/660d44d648e27710d1f2132a/7dcf297a-5ffa-45eb-859d-a3f3f63d08e5/website-logo-large.png?format=500w" alt="Bay Technologies"></span>
-        <p style="color:#A5B0C8;font-size:14px;margin-top:18px;max-width:260px">Empower Wellness &amp; Education with AI, Big Data &amp; IoT.</p>
+        <p style="color:#A5B0C8;font-size:14px;margin-top:18px;max-width:260px">Technology for Human Potential</p>
       </div>
       <div><h4>About</h4><ul><li><a href="about-the-company.html">Company</a></li><li><a href="partners.html">Partners</a></li><li><a href="sustainability.html">Sustainability</a></li></ul></div>
       <div><h4>Products and Solutions</h4><ul><li><a href="foodtrack.html">Xinera (FoodTrack)</a></li><li><a href="intelligent-education.html">Intelligent Education</a></li></ul></div>
@@ -533,6 +563,20 @@
 <script>
   const h=document.getElementById('hdr');
   addEventListener('scroll',()=>h.classList.toggle('scrolled',scrollY>80),{passive:true});
+  (()=>{
+    const toggle=document.getElementById('navToggle');
+    const burger=document.querySelector('.nav-burger');
+    if(!toggle||!burger)return;
+    const closeNav=()=>{toggle.checked=false;h.classList.remove('nav-open')};
+    burger.addEventListener('click',(e)=>{
+      e.preventDefault();
+      const open=!h.classList.contains('nav-open');
+      h.classList.toggle('nav-open',open);
+      toggle.checked=open;
+    });
+    document.querySelectorAll('nav a').forEach(a=>a.addEventListener('click',closeNav));
+    document.addEventListener('keydown',e=>{if(e.key==='Escape')closeNav()});
+  })();
   document.querySelectorAll('.cards,.cs-glance,.feature-grid,.results,.blog-grid,.gallery,.logo-strip,.contact-grid,.asia-points,.stores,.partner-row,.timeline,.blog-list').forEach(grid=>{
     [...grid.children].forEach((child,i)=>{child.classList.add('rv');child.style.transitionDelay=Math.min(i*0.06,0.6)+'s'});
   });
