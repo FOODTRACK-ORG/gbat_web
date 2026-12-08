@@ -80,7 +80,7 @@
   .welcome{padding:130px 0 120px}
   .welcome-title{font-size:clamp(34px,4.4vw,58px);font-weight:700;letter-spacing:-.02em;line-height:1.1;max-width:980px;margin-bottom:56px}
   .welcome-title span{color:var(--blue)}
-  .welcome-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:72px;align-items:center}
+  .welcome-grid{display:grid;grid-template-columns:1fr 1.2fr;gap:72px;align-items:center}
   .welcome-grid p{font-size:18px}
   .partners{margin-top:44px;padding-top:32px;border-top:1px solid var(--line)}
   .partners small{display:block;font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);font-weight:500;margin-bottom:20px}
@@ -140,59 +140,38 @@
   .edu .photo{aspect-ratio:4/3;position:relative;overflow:visible}
   .edu .photo img{border-radius:var(--r)}
   .custom .photo{aspect-ratio:4/3}
-  /* ===== Technology capabilities (terminal), tt- prefixed ===== */
-  .tt{
-    --tt-blue:var(--blue,#5B84F5);--tt-deep:var(--blue-deep,#3E68E0);--tt-navy:var(--navy,#0E1A3A);
-    --tt-violet:#8B5CF6;--tt-sky:#A9C1FF;--tt-ease:var(--ease,cubic-bezier(.22,.9,.32,1));
-    --tt-display:var(--font-display,'Sora','Plus Jakarta Sans',sans-serif);
-    --tt-mono:'IBM Plex Mono',ui-monospace,SFMono-Regular,Menlo,monospace;
-    position:relative;
-  }
-  .tt-stage{position:relative;border-radius:22px;padding:26px 0 0 26px;overflow:hidden;
-    background:
-      radial-gradient(60% 80% at 0% 0%,#C9D7FF 0%,transparent 60%),
-      radial-gradient(55% 70% at 100% 10%,#DDD0FF 0%,transparent 60%),
-      radial-gradient(70% 80% at 10% 100%,#9DB6FB 0%,transparent 65%),
-      linear-gradient(135deg,#E7EDFF,#D9E3FF 50%,#E9E2FF)}
-  .tt-stage::before{content:"";position:absolute;inset:0;opacity:.35;mix-blend-mode:overlay;
-    background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='140' height='140'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E")}
-  .tt-win{position:relative;background:linear-gradient(180deg,#0F1A36,#0B1430);color:#E6ECFA;
-    border-radius:18px 0 0 0;border:1px solid rgba(169,193,255,.14);border-right:0;border-bottom:0;
-    box-shadow:0 40px 90px -30px rgba(14,26,58,.65),0 0 0 1px rgba(255,255,255,.03) inset}
-  .tt-bar{display:flex;align-items:center;gap:12px;padding:10px 16px;border-bottom:1px solid rgba(169,193,255,.1)}
-  .tt-dots{display:flex;gap:8px}
-  .tt-dots i{width:9px;height:9px;border-radius:50%;background:#2A3557;box-shadow:inset 0 0 0 .5px rgba(0,0,0,.25)}
-  .tt-dots i:nth-child(1){background:#FF5F57}
-  .tt-dots i:nth-child(2){background:#FEBC2E}
-  .tt-dots i:nth-child(3){background:#28C840}
-  .tt-title{font-family:var(--tt-mono);font-size:11.5px;color:#C5D1EE}
-  .tt-body{padding:14px 20px 16px 20px;font-family:var(--tt-mono);font-size:11.5px;line-height:1.45}
-  .tt-line{display:flex;gap:12px;align-items:flex-start;white-space:normal}
-  .tt-line .g{flex:0 0 15px;display:inline-flex;justify-content:center;padding-top:4px}
-  .tt-line .g svg{width:12.5px;height:12.5px}
-  .tt-search{color:#5F6E94}
-  .tt-search .g{color:#5F6E94}
-  .tt-cmd{color:#7C8DB8;margin-bottom:9px}
-  .tt-cmd b{color:var(--tt-sky);font-weight:600}
-  .tt-caret{display:inline-block;width:8px;height:17px;margin-left:2px;vertical-align:-3px;background:var(--tt-sky);animation:ttBlink 1s steps(1) infinite}
-  .tt-item{margin-top:5px}
-  .tt-item .tick{color:#4ADE80}
-  .tt-item .name{color:#fff;font-weight:600}
-  .tt-sub{color:#C5D1EE;padding-left:24px;display:flex;gap:8px}
-  .tt-sub .l{color:#5F6E94;flex:0 0 auto}
-  .tt-apps{color:#7C8DB8}
-  .tt-apps em{font-style:normal;color:var(--tt-sky)}
-  .tt-done{margin-top:10px;color:#fff;font-weight:600}
-  .tt-done .g{color:#4ADE80}
-  .tt-done .t{color:#7C8DB8;font-weight:400}
-  .tt-q{margin-top:12px;font-family:'Plus Jakarta Sans',system-ui,sans-serif;font-size:12.5px;color:var(--tt-sky)}
-  .tt-a{margin-top:4px;font-family:'Plus Jakarta Sans',system-ui,sans-serif;font-size:clamp(13px,1.1vw,14.5px);line-height:1.4;color:#F4F7FF;font-weight:500}
-  .tt-a strong{font-weight:700;background:linear-gradient(90deg,#9FB7FF,#C4B5FD);-webkit-background-clip:text;background-clip:text;color:transparent}
-  .tt [data-step]{opacity:0;transform:translateY(6px);transition:opacity .45s var(--tt-ease),transform .45s var(--tt-ease)}
-  .tt [data-step].on{opacity:1;transform:none}
-  @keyframes ttBlink{50%{opacity:0}}
-  @media (prefers-reduced-motion:reduce){.tt [data-step]{opacity:1;transform:none;transition:none}.tt-caret{animation:none}}
-  @media (max-width:900px){.tt-stage{padding:24px 0 0 20px}.tt-body{padding:18px 18px 28px 18px;font-size:12.5px}}
+  /* ===== Technology capabilities, tc- prefixed ===== */
+  .tc-grid{display:grid;grid-template-columns:340px 1fr;gap:20px 64px;align-items:center}
+  @media(max-width:900px){.tc-grid{grid-template-columns:1fr;gap:36px}}
+  .tc-side{position:relative;padding:4px 0;text-align:center}
+  .tc-side>*{position:relative;z-index:1}
+  .tc-side h2{font-size:clamp(26px,3vw,36px);margin-bottom:10px}
+  .tc-side p{color:var(--body);margin-bottom:26px}
+  .tc-link{justify-content:center}
+  .tc-deco{position:absolute;top:-70px;left:-60px;right:-60px;bottom:-70px;z-index:0;pointer-events:none}
+  .tc-deco span{position:absolute;display:block;background:var(--blue);border-radius:6px}
+  .tc-deco span:nth-child(1){width:46px;height:46px;top:0;left:4%;opacity:.14}
+  .tc-deco span:nth-child(2){width:24px;height:24px;top:14%;left:78%;opacity:.22}
+  .tc-deco span:nth-child(3){width:64px;height:64px;top:30%;left:2%;opacity:.08}
+  .tc-deco span:nth-child(4){width:18px;height:18px;top:6%;left:46%;opacity:.2}
+  .tc-deco span:nth-child(5){width:32px;height:32px;top:62%;left:84%;opacity:.12}
+  .tc-deco span:nth-child(6){width:14px;height:14px;top:84%;left:20%;opacity:.24}
+  .tc-deco span:nth-child(7){width:20px;height:20px;top:42%;left:62%;opacity:.16}
+  .tc-deco span:nth-child(8){width:50px;height:50px;top:70%;left:48%;opacity:.07}
+  .tc-deco span:nth-child(9){width:16px;height:16px;top:2%;left:90%;opacity:.2}
+  .tc-deco span:nth-child(10){width:28px;height:28px;top:94%;left:66%;opacity:.15}
+  .tc-deco span:nth-child(11){width:12px;height:12px;top:48%;left:10%;opacity:.26}
+  .tc-deco span:nth-child(12){width:38px;height:38px;top:16%;left:30%;opacity:.1}
+  .tc-link{display:inline-flex;align-items:center;gap:8px;font-weight:600;font-size:15px;color:var(--blue-deep)}
+  .tc-link svg{width:16px;height:16px;transition:transform .25s var(--ease)}
+  .tc-link:hover svg{transform:translateX(4px)}
+  .tc-list{border-top:1px solid var(--line)}
+  .tc-row{padding:28px 0;border-bottom:1px solid var(--line);transition:background .25s var(--ease)}
+  .tc-row:hover{background:rgba(59,104,224,.04)}
+  .tc-row h3{font-size:18.5px;font-weight:700;color:var(--navy);margin-bottom:10px}
+  .tc-row-body{display:flex;gap:12px;align-items:flex-start}
+  .tc-row .arr{color:var(--blue-deep);font-weight:700;flex:none;margin-top:1px}
+  .tc-row p{color:var(--body);font-size:15px;line-height:1.6;margin:0}
   .edu-features{display:grid;gap:18px;margin:26px 0 32px}
   .edu-features div{display:flex;gap:16px;align-items:center}
   .edu-features .thumb{flex:none;width:96px;height:76px;border-radius:12px;overflow:hidden;display:flex;align-items:center;justify-content:center;padding:8px}
@@ -409,7 +388,7 @@
     .nav-burger{display:flex}
     header .wrap{position:relative}
     nav{display:none;position:absolute;top:100%;left:0;right:0;flex-direction:column;gap:0;background:#fff;padding:8px 32px 26px;border-top:1px solid var(--line);box-shadow:0 20px 40px -24px rgba(14,26,58,.3);max-height:calc(100vh - 70px);overflow-y:auto}
-    #navToggle:checked ~ nav{display:flex}
+    #navToggle:checked ~ .nav-group nav{display:flex}
     nav .dd{width:100%;border-bottom:1px solid var(--line)}
     nav .dd:last-child{border-bottom:none}
     nav a.top,nav .dd .top{width:100%;padding:16px 0;font-weight:500}
@@ -523,46 +502,29 @@
   .ftf:hover .ftf-stage *{animation-play-state:running}
   @media (prefers-reduced-motion:reduce){.ftf *{animation:none!important}}
 
-  /* ===== Intelligent school dashboard animation (bt-/d- prefixed, no clashes) ===== */
-  :root{--bt-navy:#13294b;--bt-blue:#3a6bd6;--bt-teal:#009999;--bt-amber:#ed7d31;--bt-red:#ef4444;--bt-soft:#e9effb;--bt-line:#e3e9f2;--bt-muted:#8a9ab3;--bt-text:#41526b;--bt-loop:9s}
-  .bt-dash{margin:0;width:100%;max-width:680px}
-  .bt-dash svg{width:100%;height:auto;display:block;overflow:visible;font-family:inherit}
-  .bt-dash *{animation-duration:var(--bt-loop);animation-iteration-count:infinite;animation-fill-mode:both;animation-timing-function:ease-in-out}
-  .bt-dash .fb{transform-box:fill-box;transform-origin:center}
-  .bt-dash .fl{transform-box:fill-box;transform-origin:left center}
-  .d-bar{animation-name:d-bar;transform:scaleX(var(--w))}
-  @keyframes d-bar{0%,8%{transform:scaleX(0)}34%,88%{transform:scaleX(var(--w))}96%,100%{transform:scaleX(0)}}
-  .d2{animation-delay:.25s}.d3{animation-delay:.5s}
-  .d-scan{animation-name:d-scan}
-  @keyframes d-scan{0%,6%{transform:translateY(0);opacity:0}10%{opacity:1}40%{transform:translateY(190px);opacity:1}45%,100%{transform:translateY(190px);opacity:0}}
-  .d-badge1{animation-name:d-badge1}.d-badge2{animation-name:d-badge2}.d-badge3{animation-name:d-badge3}
-  @keyframes d-badge1{0%,16%{opacity:0;transform:scale(.7)}21%,88%{opacity:1;transform:scale(1)}95%,100%{opacity:0}}
-  @keyframes d-badge2{0%,26%{opacity:0;transform:scale(.7)}31%,88%{opacity:1;transform:scale(1)}95%,100%{opacity:0}}
-  @keyframes d-badge3{0%,36%{opacity:0;transform:scale(.7)}41%,88%{opacity:1;transform:scale(1)}95%,100%{opacity:0}}
-  .d-line{animation-name:d-line}
-  @keyframes d-line{0%,14%{stroke-dashoffset:100}50%,88%{stroke-dashoffset:0;opacity:1}95%,100%{stroke-dashoffset:0;opacity:0}}
-  .d-area{animation-name:d-area}
-  @keyframes d-area{0%,38%{opacity:0}54%,88%{opacity:1}95%,100%{opacity:0}}
-  .d-enddot{animation-name:d-enddot}
-  @keyframes d-enddot{0%,48%{opacity:0;transform:scale(0)}53%,88%{opacity:1;transform:scale(1)}95%,100%{opacity:0}}
-  .d-radar{animation-name:d-radar;transform-origin:0 0}
-  @keyframes d-radar{0%,14%{transform:scale(0);opacity:0}20%{opacity:1}48%,88%{transform:scale(1);opacity:1}95%,100%{transform:scale(1);opacity:0}}
-  .d-rdot{animation-name:d-enddot}
-  .d-toastB{animation-name:d-toastB}
-  @keyframes d-toastB{0%,74%{opacity:0;transform:translateY(-18px)}79%,90%{opacity:1;transform:none}96%,100%{opacity:0;transform:translateY(-18px)}}
-  .d-insight{animation-name:d-insight}
-  @keyframes d-insight{0%,50%{opacity:0;transform:translateY(16px)}56%,88%{opacity:1;transform:none}95%,100%{opacity:0;transform:translateY(16px)}}
-  .d-flag{animation-name:d-flag}
-  @keyframes d-flag{0%,50%{opacity:0}56%,88%{opacity:1}95%,100%{opacity:0}}
-  .d-toast{animation-name:d-toast}
-  @keyframes d-toast{0%,60%{opacity:0;transform:translateY(-18px)}65%,72%{opacity:1;transform:none}76%,100%{opacity:0;transform:translateY(-10px)}}
-  .d-chip{animation-name:d-chip;animation-duration:2s}
-  @keyframes d-chip{0%,100%{transform:scale(1)}50%{transform:scale(1.05)}}
-  .d-ring{animation-name:d-ring;animation-duration:2s;animation-timing-function:ease-out}
-  @keyframes d-ring{0%{transform:scale(1);opacity:.5}100%{transform:scale(1.35,1.7);opacity:0}}
-  .d-live{animation-name:d-live;animation-duration:1.2s}
-  @keyframes d-live{0%,100%{opacity:1}50%{opacity:.25}}
-  @media (prefers-reduced-motion:reduce){.bt-dash *{animation:none!important}.d-scan,.d-ring{opacity:0}}
+  .arch-stack{margin:0;width:100%;max-width:980px}
+  .arch-stack svg{width:100%;height:auto;display:block;overflow:visible}
+  .edu .split{grid-template-columns:.55fr 1.45fr}
+  @media(max-width:900px){.edu .split{grid-template-columns:1fr}}
+  .arch-l1,.arch-l2,.arch-l3,.arch-l4{animation-duration:9s;animation-iteration-count:infinite;animation-timing-function:ease-out;animation-fill-mode:both}
+  .arch-l1{animation-name:arch-l1}
+  .arch-l2{animation-name:arch-l2}
+  .arch-l3{animation-name:arch-l3}
+  .arch-l4{animation-name:arch-l4}
+  @keyframes arch-l1{0%,2%{opacity:0;transform:translateY(-90px) rotateX(58deg) rotateZ(-45deg)}10%,92%{opacity:1;transform:translateY(0) rotateX(58deg) rotateZ(-45deg)}100%{opacity:0;transform:translateY(-90px) rotateX(58deg) rotateZ(-45deg)}}
+  @keyframes arch-l2{0%,18%{opacity:0;transform:translateY(-90px) rotateX(58deg) rotateZ(-45deg)}26%,92%{opacity:1;transform:translateY(0) rotateX(58deg) rotateZ(-45deg)}100%{opacity:0;transform:translateY(-90px) rotateX(58deg) rotateZ(-45deg)}}
+  @keyframes arch-l3{0%,34%{opacity:0;transform:translateY(-90px) rotateX(58deg) rotateZ(-45deg)}42%,92%{opacity:1;transform:translateY(0) rotateX(58deg) rotateZ(-45deg)}100%{opacity:0;transform:translateY(-90px) rotateX(58deg) rotateZ(-45deg)}}
+  @keyframes arch-l4{0%,50%{opacity:0;transform:translateY(-90px) rotateX(58deg) rotateZ(-45deg)}58%,92%{opacity:1;transform:translateY(0) rotateX(58deg) rotateZ(-45deg)}100%{opacity:0;transform:translateY(-90px) rotateX(58deg) rotateZ(-45deg)}}
+  .arch-cap1,.arch-cap2,.arch-cap3,.arch-cap4{animation-duration:9s;animation-iteration-count:infinite;animation-timing-function:ease-out;animation-fill-mode:both}
+  .arch-cap1{animation-name:arch-cap1}
+  .arch-cap2{animation-name:arch-cap2}
+  .arch-cap3{animation-name:arch-cap3}
+  .arch-cap4{animation-name:arch-cap4}
+  @keyframes arch-cap1{0%,6%{opacity:0;transform:translateX(-24px)}14%,92%{opacity:1;transform:translateX(0)}100%{opacity:0;transform:translateX(-24px)}}
+  @keyframes arch-cap2{0%,22%{opacity:0;transform:translateX(-24px)}30%,92%{opacity:1;transform:translateX(0)}100%{opacity:0;transform:translateX(-24px)}}
+  @keyframes arch-cap3{0%,38%{opacity:0;transform:translateX(-24px)}46%,92%{opacity:1;transform:translateX(0)}100%{opacity:0;transform:translateX(-24px)}}
+  @keyframes arch-cap4{0%,54%{opacity:0;transform:translateX(-24px)}62%,92%{opacity:1;transform:translateX(0)}100%{opacity:0;transform:translateX(-24px)}}
+  @media(prefers-reduced-motion:reduce){.arch-l1,.arch-l2,.arch-l3,.arch-l4,.arch-cap1,.arch-cap2,.arch-cap3,.arch-cap4{animation:none!important}}
 </style>
 </head>
 <body>
@@ -574,7 +536,7 @@
     <nav>
       <div class="dd"><a href="index.html" class="top active">Home</a></div>
       <div class="dd"><span class="top">About <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M6 9l6 6 6-6"/></svg></span><div class="dd-menu"><a href="about-the-company.html">Company</a><a href="partners.html">Partners</a><a href="sustainability.html">Sustainability</a></div></div>
-      <div class="dd"><span class="top">Products and Solutions <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M6 9l6 6 6-6"/></svg></span><div class="dd-menu"><a href="foodtrack.html">FoodTrack - Eat Healthy</a><a href="intelligent-education.html">Intelligent Education</a></div></div>
+      <div class="dd"><span class="top">Products and Solutions <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M6 9l6 6 6-6"/></svg></span><div class="dd-menu"><a href="foodtrack.html">Xinera (FoodTrack)</a><a href="intelligent-education.html">Intelligent Education</a></div></div>
       <div class="dd"><span class="top">Case Studies <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M6 9l6 6 6-6"/></svg></span><div class="dd-menu"><a href="digital-campus.html">Digital Campus for Public University</a><a href="community-engagement-with-foodtrack.html">Community Engagement with Foodtrack</a><a href="learning-evaluation-management-system.html">Learning & Evaluation Management System</a></div></div>
       <div class="dd"><a href="blog.html" class="top">Blog</a></div>
           <div class="dd"><a href="contact.html" class="top">Contact</a></div>
@@ -595,8 +557,8 @@
   </video>
   <div class="wrap">
     <div>
-      <h1>Empower Wellness &amp; Education with <em>AI, Big Data &amp; IoT</em></h1>
-      <p class="hero-sub">Through two flagship product lines, we are transforming health management and education.</p>
+      <h1>Technology for Human Potential</h1>
+      <p class="hero-sub">We build intelligent products that help people live healthier lives, learn better and realize their potential. Combining artificial intelligence, data intelligence and connected devices, we turn complex technology into meaningful everyday experiences.</p>
       <div class="hero-ctas">
         <a href="#solutions" class="btn">Explore our solutions <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
         <a href="contact.html" class="btn btn-outline">Talk to our expert</a>
@@ -622,7 +584,7 @@
           <small>Supported by</small>
           <div class="partner-row">
             <img src="https://images.squarespace-cdn.com/content/v1/660d44d648e27710d1f2132a/a203c829-dbda-48a0-9589-d04b898ed167/HKSTP_PartnerLogo_EN_DeepBlue_RGB.png?format=500w" alt="HKSTP Partner">
-            <img src="https://images.squarespace-cdn.com/content/v1/660d44d648e27710d1f2132a/ee4f0a90-3741-494d-b956-86ad246e9f5a/PEP_PolyUTech+logo+810x580.jpg?format=500w" alt="PolyVentures — from PolyU Entrepreneurship Programme" style="height:64px">
+            <img src="assets/partners/polyventures.png" alt="PolyVentures — from PolyU Entrepreneurship Programme" style="height:64px">
             <img src="https://images.squarespace-cdn.com/content/v1/660d44d648e27710d1f2132a/a5f1bed1-9568-42cb-8059-436ecd540980/aws-activate.webp?format=500w" alt="AWS Activate" style="height:40px">
           </div>
         </div>
@@ -636,7 +598,7 @@
           </div>
         </div>
       </div>
-      <div class="photo media rv">
+      <div class="photo media rv" style="aspect-ratio:1000/661">
         <img src="https://images.squarespace-cdn.com/content/v1/660d44d648e27710d1f2132a/7832ce78-68a2-4742-832b-7a70d44c9d25/Awards+from+Hong+Kong+PolyU+-+a+top+research+institute?format=1000w" alt="Awards from Hong Kong PolyU">
       </div>
     </div>
@@ -746,189 +708,25 @@
     <div class="rv">
       <span class="kicker">Flagship product · Education</span>
       <h2><span class="underline-blue">Intelligent</span> school management</h2>
-      <p>Our SaaS-based AI frees teachers from routine tasks and tailors learning to each student.</p>
-      <div class="edu-features">
-        <div>
-          <div class="thumb blue"><img src="assets/intelligent-education/homework-dashboard.png" alt="Homework management system shown across desktop, tablet and phone" loading="lazy"></div>
-          <div><h4>Time back for teachers</h4><p>AI handles the busywork, freeing teachers to focus on students.</p></div>
-        </div>
-        <div>
-          <div class="thumb violet"><img src="assets/intelligent-education/smart-pen.png" alt="4G smart pen and box set used to capture student work" loading="lazy"></div>
-          <div><h4>Personalized learning paths</h4><p>Diagnoses each student's gaps to tailor what they learn next.</p></div>
-        </div>
-      </div>
       <div style="margin-top:34px"><a href="contact.html" class="btn">Contact us for demo <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div>
     </div>
     <div class="media rv">
-      <figure class="bt-dash" aria-label="Animated school dashboard: AI tracks knowledge-point mastery, flags a weak point, generates practice from the error book, matches a substitute teacher and tracks parent notice reads">
-        <svg viewBox="0 -14 640 464" role="img">
-          <defs>
-            <filter id="dsh" x="-10%" y="-10%" width="120%" height="130%"><feDropShadow dx="0" dy="14" stdDeviation="16" flood-color="#0f2a4a" flood-opacity=".14"/></filter>
-            <filter id="dsh2" x="-20%" y="-30%" width="140%" height="190%"><feDropShadow dx="0" dy="8" stdDeviation="9" flood-color="#0f2a4a" flood-opacity=".22"/></filter>
-            <linearGradient id="dscan" x1="0" y1="0" x2="0" y2="1">
-              <stop offset="0" stop-color="var(--bt-blue)" stop-opacity="0"/>
-              <stop offset=".85" stop-color="var(--bt-blue)" stop-opacity=".10"/>
-              <stop offset="1" stop-color="var(--bt-blue)" stop-opacity=".45"/>
-            </linearGradient>
-            <linearGradient id="darea" x1="0" y1="0" x2="0" y2="1">
-              <stop offset="0" stop-color="var(--bt-teal)" stop-opacity=".28"/>
-              <stop offset="1" stop-color="var(--bt-teal)" stop-opacity="0"/>
-            </linearGradient>
-            <clipPath id="dlist"><rect x="156" y="214" width="274" height="200"/></clipPath>
-            <clipPath id="cp1"><circle cx="182" cy="246" r="17"/></clipPath>
-            <clipPath id="cp2"><circle cx="182" cy="310" r="17"/></clipPath>
-            <clipPath id="cp3"><circle cx="182" cy="374" r="17"/></clipPath>
-            <clipPath id="cpT"><circle cx="38" cy="398" r="15"/></clipPath>
-          </defs>
-
-          <rect x="10" y="10" width="620" height="420" rx="16" fill="#fff" stroke="var(--bt-line)" filter="url(#dsh)"/>
-          <path d="M10 26a16 16 0 0 1 16-16h588a16 16 0 0 1 16 16v18H10z" fill="#f6f8fb"/>
-          <path d="M10 44h620" stroke="var(--bt-line)"/>
-          <circle cx="30" cy="27" r="5" fill="#ff6b6b"/><circle cx="46" cy="27" r="5" fill="#ffc94d"/><circle cx="62" cy="27" r="5" fill="#4cd38a"/>
-          <rect x="220" y="18" width="200" height="18" rx="9" fill="#fff" stroke="var(--bt-line)"/>
-          <text x="320" y="31" text-anchor="middle" font-size="10" fill="var(--bt-muted)">dashboard · Class 7B</text>
-
-          <path d="M10 44h130v386H26a16 16 0 0 1-16-16z" fill="#f8faff"/>
-          <path d="M140 44v386" stroke="var(--bt-line)"/>
-          <rect x="24" y="60" width="24" height="24" rx="7" fill="var(--bt-blue)"/>
-          <path d="M36 65l1.7 5 5 1.7-5 1.7-1.7 5-1.7-5-5-1.7 5-1.7z" fill="#fff"/>
-          <text x="56" y="77" font-size="13" font-weight="700" fill="var(--bt-navy)">家掌通 <tspan font-size="10" fill="var(--bt-muted)" font-weight="600">K12</tspan></text>
-          <g font-size="10.5" font-weight="500" fill="var(--bt-text)">
-            <rect x="28" y="112" width="10" height="10" rx="3" fill="none" stroke="var(--bt-muted)" stroke-width="1.5"/><text x="45" y="121">Campus</text>
-            <rect x="28" y="142" width="10" height="10" rx="3" fill="none" stroke="var(--bt-muted)" stroke-width="1.5"/><text x="45" y="151">Teaching</text>
-            <rect x="18" y="164" width="114" height="26" rx="8" fill="var(--bt-soft)"/><rect x="28" y="172" width="10" height="10" rx="3" fill="var(--bt-blue)"/><text x="45" y="181" fill="var(--bt-blue)" font-weight="600" textLength="84" lengthAdjust="spacingAndGlyphs">Learning analytics</text>
-            <rect x="28" y="202" width="10" height="10" rx="3" fill="none" stroke="var(--bt-muted)" stroke-width="1.5"/><text x="45" y="211">Office</text>
-            <rect x="28" y="232" width="10" height="10" rx="3" fill="none" stroke="var(--bt-muted)" stroke-width="1.5"/><text x="45" y="241">Home–school</text>
-            <rect x="28" y="262" width="10" height="10" rx="3" fill="none" stroke="var(--bt-muted)" stroke-width="1.5"/><text x="45" y="271">Five-Education</text>
-            <rect x="28" y="292" width="10" height="10" rx="3" fill="none" stroke="var(--bt-muted)" stroke-width="1.5"/><text x="45" y="301">Campus safety</text>
-            <rect x="28" y="322" width="10" height="10" rx="3" fill="none" stroke="var(--bt-muted)" stroke-width="1.5"/><text x="45" y="331">Sunshine canteen</text>
-          </g>
-          <path d="M20 372h110" stroke="var(--bt-line)"/>
-          <circle cx="38" cy="398" r="15" fill="#cfe0ff"/><text x="38" y="402" text-anchor="middle" font-size="10" font-weight="700" fill="var(--bt-blue)">JC</text>
-          <image onerror="this.remove()" clip-path="url(#cpT)" x="23" y="383" width="30" height="30" preserveAspectRatio="xMidYMid slice"
-            href="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=120&amp;h=120&amp;fit=crop&amp;crop=faces"/>
-          <text x="60" y="396" font-size="11" font-weight="600" fill="var(--bt-navy)">Mr. J. Chen</text>
-          <text x="60" y="409" font-size="9.5" fill="var(--bt-muted)">Maths teacher</text>
-
-          <text x="156" y="76" font-size="17" font-weight="700" fill="var(--bt-navy)">Class 7B · Mathematics</text>
-          <text x="156" y="94" font-size="10.5" fill="var(--bt-muted)">32 students · Learning analytics · Week 6</text>
-          <g>
-            <rect x="156" y="110" width="142" height="62" rx="12" fill="#fff" stroke="var(--bt-line)"/>
-            <text x="170" y="129" font-size="10" fill="var(--bt-muted)">Gate check-ins (face ID)</text>
-            <text x="170" y="152" font-size="20" font-weight="700" fill="var(--bt-navy)"><tspan class="d-count" data-to="96">96</tspan>%</text>
-            <rect x="236" y="146" width="48" height="5" rx="2.5" fill="var(--bt-soft)"/>
-            <rect class="d-bar fl" style="--w:.96" x="236" y="146" width="48" height="5" rx="2.5" fill="var(--bt-teal)"/>
-
-            <rect x="314" y="110" width="142" height="62" rx="12" fill="#fff" stroke="var(--bt-line)"/>
-            <text x="328" y="129" font-size="10" fill="var(--bt-muted)">Parents read notice</text>
-            <text x="328" y="152" font-size="20" font-weight="700" fill="var(--bt-navy)"><tspan class="d-count" data-to="31">31</tspan></text>
-            <text x="352" y="152" font-size="10" fill="var(--bt-muted)">/ 32</text>
-            <rect x="394" y="146" width="48" height="5" rx="2.5" fill="var(--bt-soft)"/>
-            <rect class="d-bar d2 fl" style="--w:.97" x="394" y="146" width="48" height="5" rx="2.5" fill="var(--bt-blue)"/>
-
-            <rect x="472" y="110" width="142" height="62" rx="12" fill="#fff" stroke="var(--bt-line)"/>
-            <text x="486" y="129" font-size="10" fill="var(--bt-muted)">Homework auto-graded</text>
-            <text x="486" y="152" font-size="20" font-weight="700" fill="var(--bt-navy)"><tspan class="d-count" data-to="124">124</tspan></text>
-            <text x="526" y="152" font-size="10" fill="var(--bt-muted)">/ 124</text>
-            <rect x="562" y="146" width="38" height="5" rx="2.5" fill="var(--bt-soft)"/>
-            <rect class="d-bar d3 fl" style="--w:1" x="562" y="146" width="38" height="5" rx="2.5" fill="var(--bt-amber)"/>
-          </g>
-
-          <rect x="156" y="186" width="274" height="228" rx="12" fill="#fff" stroke="var(--bt-line)"/>
-          <text x="170" y="206" font-size="12" font-weight="700" fill="var(--bt-navy)">Knowledge-point mastery</text>
-          <circle class="d-live" cx="378" cy="202" r="3.5" fill="var(--bt-teal)"/>
-          <text x="386" y="206" font-size="9.5" fill="var(--bt-muted)">Live</text>
-
-          <rect class="d-flag" x="162" y="219" width="262" height="56" rx="10" fill="#fff8eb" stroke="#fbd38d"/>
-          <circle cx="182" cy="246" r="17" fill="#ffe2e8"/><text x="182" y="250" text-anchor="middle" font-size="11" font-weight="700" fill="#d6456b">ML</text>
-          <image onerror="this.remove()" clip-path="url(#cp1)" x="165" y="229" width="34" height="34" preserveAspectRatio="xMidYMid slice"
-            href="https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=120&amp;h=120&amp;fit=crop&amp;crop=faces"/>
-          <text x="208" y="240" font-size="12" font-weight="600" fill="var(--bt-navy)">Maya Lin</text>
-          <text x="208" y="253" font-size="9.5" fill="var(--bt-muted)">Weak point: fraction operations</text>
-          <rect x="208" y="261" width="140" height="5" rx="2.5" fill="var(--bt-soft)"/>
-          <rect class="d-bar fl" style="--w:.57" x="208" y="261" width="140" height="5" rx="2.5" fill="var(--bt-amber)"/>
-          <g class="d-badge1 fb">
-            <rect x="360" y="236" width="58" height="20" rx="10" fill="#fff1d6"/>
-            <text x="389" y="250" text-anchor="middle" font-size="9.5" font-weight="700" fill="#b46a00">Weak point</text>
-          </g>
-
-          <circle cx="182" cy="310" r="17" fill="#d9e6ff"/><text x="182" y="314" text-anchor="middle" font-size="11" font-weight="700" fill="var(--bt-blue)">DW</text>
-          <image onerror="this.remove()" clip-path="url(#cp2)" x="165" y="293" width="34" height="34" preserveAspectRatio="xMidYMid slice"
-            href="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=120&amp;h=120&amp;fit=crop&amp;crop=faces"/>
-          <text x="208" y="304" font-size="12" font-weight="600" fill="var(--bt-navy)">Daniel Wong</text>
-          <text x="208" y="317" font-size="9.5" fill="var(--bt-muted)">Algebra · 86% mastered</text>
-          <rect x="208" y="325" width="140" height="5" rx="2.5" fill="var(--bt-soft)"/>
-          <rect class="d-bar d2 fl" style="--w:.86" x="208" y="325" width="140" height="5" rx="2.5" fill="var(--bt-blue)"/>
-          <g class="d-badge2 fb">
-            <rect x="360" y="300" width="58" height="20" rx="10" fill="#e3edff"/>
-            <text x="389" y="314" text-anchor="middle" font-size="9.5" font-weight="700" fill="var(--bt-blue)">On track</text>
-          </g>
-          <path d="M170 282h246" stroke="var(--bt-line)"/>
-
-          <circle cx="182" cy="374" r="17" fill="#d3f5ef"/><text x="182" y="378" text-anchor="middle" font-size="11" font-weight="700" fill="#0d8f82">AR</text>
-          <image onerror="this.remove()" clip-path="url(#cp3)" x="165" y="357" width="34" height="34" preserveAspectRatio="xMidYMid slice"
-            href="https://images.unsplash.com/photo-1544005313-94ddf0286df2?w=120&amp;h=120&amp;fit=crop&amp;crop=faces"/>
-          <text x="208" y="368" font-size="12" font-weight="600" fill="var(--bt-navy)">Aisha Rahman</text>
-          <text x="208" y="381" font-size="9.5" fill="var(--bt-muted)">Geometry · 100% mastered</text>
-          <rect x="208" y="389" width="140" height="5" rx="2.5" fill="var(--bt-soft)"/>
-          <rect class="d-bar d3 fl" style="--w:1" x="208" y="389" width="140" height="5" rx="2.5" fill="var(--bt-teal)"/>
-          <g class="d-badge3 fb">
-            <rect x="360" y="364" width="58" height="20" rx="10" fill="#d9f7f2"/>
-            <text x="389" y="378" text-anchor="middle" font-size="9.5" font-weight="700" fill="#0d8f82">Excelling</text>
-          </g>
-          <path d="M170 346h246" stroke="var(--bt-line)"/>
-
-          <g clip-path="url(#dlist)">
-            <rect class="d-scan" x="156" y="176" width="274" height="44" fill="url(#dscan)"/>
-          </g>
-
-          <rect x="446" y="186" width="168" height="116" rx="12" fill="#fff" stroke="var(--bt-line)"/>
-          <text x="460" y="204" font-size="11.5" font-weight="700" fill="var(--bt-navy)">Five-Education</text>
-          <text x="600" y="204" text-anchor="end" font-size="9" fill="var(--bt-muted)">Class 7B</text>
-          <g transform="translate(530 256)">
-            <polygon points="0,-34 32.3,-10.5 20,27.5 -20,27.5 -32.3,-10.5" fill="none" stroke="var(--bt-line)" stroke-width="1.2"/>
-            <polygon points="0,-17 16.2,-5.3 10,13.8 -10,13.8 -16.2,-5.3" fill="none" stroke="var(--bt-line)" stroke-width="1"/>
-            <path d="M0 0L0-34M0 0L32.3-10.5M0 0L20 27.5M0 0L-20 27.5M0 0L-32.3-10.5" stroke="var(--bt-line)" stroke-width="1"/>
-            <polygon class="d-radar" points="0,-30.6 27.5,-8.9 14,19.3 -16,22 -24.2,-7.9" fill="var(--bt-teal)" fill-opacity=".22" stroke="var(--bt-teal)" stroke-width="2" stroke-linejoin="round"/>
-            <g fill="var(--bt-teal)">
-              <circle class="d-rdot fb" cx="0" cy="-30.6" r="2.8"/><circle class="d-rdot fb" cx="27.5" cy="-8.9" r="2.8"/>
-              <circle class="d-rdot fb" cx="14" cy="19.3" r="2.8"/><circle class="d-rdot fb" cx="-16" cy="22" r="2.8"/>
-              <circle class="d-rdot fb" cx="-24.2" cy="-7.9" r="2.8"/>
-            </g>
-            <g font-size="8.5" font-weight="600" fill="var(--bt-text)">
-              <text x="0" y="-38" text-anchor="middle">Moral</text>
-              <text x="36" y="-9">Intellect</text>
-              <text x="24" y="40" text-anchor="middle">Physical</text>
-              <text x="-24" y="40" text-anchor="middle">Arts</text>
-              <text x="-36" y="-9" text-anchor="end">Labour</text>
-            </g>
-          </g>
-
-          <rect x="446" y="314" width="168" height="100" rx="12" fill="var(--bt-soft)"/>
-          <text x="530" y="360" text-anchor="middle" font-size="9.5" fill="var(--bt-muted)">Analysing…</text>
-          <g class="d-insight">
-            <rect x="446" y="314" width="168" height="100" rx="12" fill="var(--bt-navy)"/>
-            <path d="M464 328l1.4 3.8 3.8 1.4-3.8 1.4-1.4 3.8-1.4-3.8-3.8-1.4 3.8-1.4z" fill="#3fd0c9"/>
-            <text x="474" y="337" font-size="10" font-weight="700" fill="#3fd0c9">Error review · AI</text>
-            <text font-size="10.5" fill="#fff"><tspan x="460" y="356">Maya missed 3 fraction Qs.</tspan><tspan x="460" y="370" fill="#b8c6dc">5 new practice questions</tspan><tspan x="460" y="383" fill="#b8c6dc">sent to her parents.</tspan></text>
-            <rect x="460" y="391" width="84" height="16" rx="8" fill="var(--bt-teal)"/>
-            <text x="502" y="402" text-anchor="middle" font-size="9" font-weight="700" fill="#fff">Open error book</text>
-          </g>
-
-          <g class="d-toast">
-            <rect x="186" y="-6" width="268" height="42" rx="12" fill="#fff" stroke="var(--bt-line)" filter="url(#dsh2)"/>
-            <circle cx="208" cy="15" r="11" fill="var(--bt-blue)"/>
-            <path d="M203 15l3.5 3.5 6.5-7" fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
-            <text x="228" y="12" font-size="11.5" font-weight="700" fill="var(--bt-navy)">Substitute teacher matched</text>
-            <text x="228" y="25" font-size="9.5" fill="var(--bt-muted)">Leave approved · Ms. Ho covers Period 3</text>
-          </g>
-          <g class="d-toastB">
-            <rect x="186" y="-6" width="268" height="42" rx="12" fill="#fff" stroke="var(--bt-line)" filter="url(#dsh2)"/>
-            <circle cx="208" cy="15" r="11" fill="var(--bt-teal)"/>
-            <path d="M203 15l3.5 3.5 6.5-7" fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
-            <text x="228" y="12" font-size="11.5" font-weight="700" fill="var(--bt-navy)">Notice read by 31 of 32 parents</text>
-            <text x="228" y="25" font-size="9.5" fill="var(--bt-muted)">1 reminder sent automatically</text>
-          </g>
+      <figure class="arch-stack" aria-label="Isometric diagram of the platform's four layers: access and portals, six campus applications, shared data and services, and core infrastructure">
+        <svg viewBox="0 0 1440 960" role="img">
+          <foreignObject x="0" y="0" width="1440" height="960">
+            <div style="position: relative; width: 1440px; height: 960px; font-family: 'Plus Jakarta Sans', system-ui, sans-serif; color: #0F1B3D">
+              <div style="position: absolute; left: 730px; top: 64px; font-size: 13px; font-weight: 700; color: #2D4FD6; letter-spacing: 0.08em">PLATFORM ARCHITECTURE</div>
+              <h1 style="position: absolute; left: 730px; top: 86px; margin: 0; font-size: 38px; line-height: 1.1; font-weight: 800; letter-spacing: -0.02em">Four layers. One connected campus.</h1>
+              <div class="arch-l4" style="position: absolute; left: 150px; top: 615px; width: 340px; height: 340px; box-sizing: border-box; padding: 30px; border-radius: 26px; background: #0F1B3D; transform: rotateX(58deg) rotateZ(-45deg); box-shadow: -1px 1px 0 #060C1F, -2px 2px 0 #060C1F, -3px 3px 0 #060C1F, -4px 4px 0 #060C1F, -5px 5px 0 #060C1F, -6px 6px 0 #060C1F, -7px 7px 0 #060C1F, -8px 8px 0 #060C1F, -9px 9px 0 #060C1F, -10px 10px 0 #060C1F, -11px 11px 0 #060C1F, -12px 12px 0 #060C1F, -13px 13px 0 #060C1F, -14px 14px 0 #060C1F, -22px 22px 40px rgba(15,27,61,0.22); display: grid; place-items: center"><div style="display: flex; flex-wrap: wrap; gap: 16px 10px; justify-content: center"><div style="display: flex; flex-direction: column; align-items: center; gap: 6px; width: 84px"><span style="width: 56px; height: 56px; border-radius: 16px; background: rgba(255,255,255,0.1); display: grid; place-items: center"><svg width="30" height="30" viewBox="0 -960 960 960" aria-hidden="true" style="fill: #FFFFFF; flex: none"><path d="M286.88-717q-20.88 0-35.38 14.62-14.5 14.62-14.5 35.5 0 20.88 14.62 35.38 14.62 14.5 35.5 14.5 20.88 0 35.38-14.62 14.5-14.62 14.5-35.5 0-20.88-14.62-35.38-14.62-14.5-35.5-14.5Zm0 414q-20.88 0-35.38 14.62-14.5 14.62-14.5 35.5 0 20.88 14.62 35.38 14.62 14.5 35.5 14.5 20.88 0 35.38-14.62 14.5-14.62 14.5-35.5 0-20.88-14.62-35.38-14.62-14.5-35.5-14.5ZM154-839h651q16 0 25.5 9.5t9.5 25.81V-535q0 17.42-9.5 29.21T805-494H154q-15 0-24.5-11.79T120-535v-268.69q0-16.31 9.5-25.81T154-839Zm26 60v225h600v-225H180Zm-26 353h647q15 0 27 12.5t12 28.53V-121q0 20-12 30.5T801-80H159q-16 0-27.5-10.5T120-121v-263.97q0-16.03 9.5-28.53T154-426Zm26 60v226h600v-226H180Zm0-413v225-225Zm0 413v226-226Z"></path></svg></span><span style="font-size: 12px; font-weight: 700; color: #FFFFFF; text-align: center">Servers</span></div><div style="display: flex; flex-direction: column; align-items: center; gap: 6px; width: 84px"><span style="width: 56px; height: 56px; border-radius: 16px; background: rgba(255,255,255,0.1); display: grid; place-items: center"><svg width="30" height="30" viewBox="0 -960 960 960" aria-hidden="true" style="fill: #FFFFFF; flex: none"><path d="M480-120q-151 0-255.5-46.5T120-280v-400q0-66 105.5-113T480-840q149 0 254.5 47T840-680v400q0 67-104.5 113.5T480-120Zm0-488q86 0 176.5-26.5T773-694q-27-32-117.5-59T480-780q-88 0-177 26t-117 60q28 35 116 60.5T480-608Zm-1 214q42 0 84-4.5t80.5-13.5q38.5-9 73.5-22t63-29v-155q-29 16-64 29t-74 22q-39 9-80 14t-83 5q-42 0-84-5t-80.5-14q-38.5-9-73-22T180-618v155q27 16 61 29t72.5 22q38.5 9 80.5 13.5t85 4.5Zm1 214q48 0 99-8.5t93.5-22.5q42.5-14 72-31t35.5-35v-125q-28 16-63 28.5T643.5-352q-38.5 9-80 13.5T479-334q-43 0-85-4.5T313.5-352q-38.5-9-72.5-21.5T180-402v126q5 17 34 34.5t72 31q43 13.5 94 22t100 8.5Z"></path></svg></span><span style="font-size: 12px; font-weight: 700; color: #FFFFFF; text-align: center">Storage</span></div><div style="display: flex; flex-direction: column; align-items: center; gap: 6px; width: 84px"><span style="width: 56px; height: 56px; border-radius: 16px; background: rgba(255,255,255,0.1); display: grid; place-items: center"><svg width="30" height="30" viewBox="0 -960 960 960" aria-hidden="true" style="fill: #FFFFFF; flex: none"><path d="M120-140v-150q0-24.75 17.63-42.38Q155.25-350 180-350h60v-100q0-24.75 17.63-42.38Q275.25-510 300-510h150v-100h-60q-24.75 0-42.37-17.63Q330-645.25 330-670v-150q0-24.75 17.63-42.38Q365.25-880 390-880h180q24.75 0 42.38 17.62Q630-844.75 630-820v150q0 24.75-17.62 42.37Q594.75-610 570-610h-60v100h150q24.75 0 42.38 17.62Q720-474.75 720-450v100h60q24.75 0 42.38 17.62Q840-314.75 840-290v150q0 24.75-17.62 42.37Q804.75-80 780-80H600q-24.75 0-42.37-17.63Q540-115.25 540-140v-150q0-24.75 17.63-42.38Q575.25-350 600-350h60v-100H300v100h60q24.75 0 42.38 17.62Q420-314.75 420-290v150q0 24.75-17.62 42.37Q384.75-80 360-80H180q-24.75 0-42.37-17.63Q120-115.25 120-140Zm270-530h180v-150H390v150ZM180-140h180v-150H180v150Zm420 0h180v-150H600v150ZM480-670ZM360-290Zm240 0Z"></path></svg></span><span style="font-size: 12px; font-weight: 700; color: #FFFFFF; text-align: center">Network</span></div><div style="display: flex; flex-direction: column; align-items: center; gap: 6px; width: 84px"><span style="width: 56px; height: 56px; border-radius: 16px; background: rgba(255,255,255,0.1); display: grid; place-items: center"><svg width="30" height="30" viewBox="0 -960 960 960" aria-hidden="true" style="fill: #FFFFFF; flex: none"><path d="M377-407v-145q0-12.75 8.63-21.38Q394.25-582 407-582h145q12.75 0 21.38 8.62Q582-564.75 582-552v145q0 12.75-8.62 21.37Q564.75-377 552-377H407q-12.75 0-21.37-8.63Q377-394.25 377-407Zm60-30h85v-85h-85v85Zm-77 287v-50H260q-24 0-42-18t-18-42v-100h-50q-12.75 0-21.37-8.68-8.63-8.67-8.63-21.5 0-12.82 8.63-21.32 8.62-8.5 21.37-8.5h50v-124h-50q-12.75 0-21.37-8.68-8.63-8.67-8.63-21.5 0-12.82 8.63-21.32 8.62-8.5 21.37-8.5h50v-100q0-24 18-42t42-18h100v-46q0-12.75 8.68-21.38 8.67-8.62 21.5-8.62 12.82 0 21.32 8.62 8.5 8.63 8.5 21.38v46h124v-46q0-12.75 8.68-21.38 8.67-8.62 21.5-8.62 12.82 0 21.32 8.62 8.5 8.63 8.5 21.38v46h100q24 0 42 18t18 42v100h46q12.75 0 21.38 8.68 8.62 8.67 8.62 21.5 0 12.82-8.62 21.32-8.63 8.5-21.38 8.5h-46v124h46q12.75 0 21.38 8.68 8.62 8.67 8.62 21.5 0 12.82-8.62 21.32-8.63 8.5-21.38 8.5h-46v100q0 24-18 42t-42 18H604v50q0 12.75-8.68 21.37-8.67 8.63-21.5 8.63-12.82 0-21.32-8.63-8.5-8.62-8.5-21.37v-50H420v50q0 12.75-8.68 21.37-8.67 8.63-21.5 8.63-12.82 0-21.32-8.63-8.5-8.62-8.5-21.37Zm344-110v-444H260v444h444ZM480-480Z"></path></svg></span><span style="font-size: 12px; font-weight: 700; color: #FFFFFF; text-align: center">OS</span></div><div style="display: flex; flex-direction: column; align-items: center; gap: 6px; width: 84px"><span style="width: 56px; height: 56px; border-radius: 16px; background: rgba(255,255,255,0.1); display: grid; place-items: center"><svg width="30" height="30" viewBox="0 -960 960 960" aria-hidden="true" style="fill: #FFFFFF; flex: none"><path d="M153-73q-33-33-33-81t33.25-81q33.25-33 80.75-33 14 0 24.5 2.5T280-258l85-106q-19-23-29-52.5t-5-61.5l-121-41q-15 25-39.5 39T114-466q-47.5 0-80.75-33.25T0-580q0-47.5 33.25-80.75T114-694q47.5 0 80.75 33.25T228-580v4l122 42q18-32 43.5-49t56.5-24v-129q-39-11-61.5-43T366-846q0-47.5 33-80.75T480-960q48 0 81 33.25T594-846q0 35-23 67t-61 43v129q31 7 57 24t44 49l121-42v-4q0-47.5 33.25-80.75T846-694q47.5 0 80.75 33T960-580q0 48-33.25 81T846-466q-32 0-57-14t-39-39l-121 41q5 32-4.5 61.5T595-364l85 106q11-5 21.5-7.5t24.06-2.5Q774-268 807-235t33 81q0 48-33 81t-81 33q-48 0-81-33.25T612-154q0-20 5.5-36t15.5-31l-85-106q-32.13 17-68.56 17Q443-310 411-327l-84 107q10 15 15.5 30.5T348-154q0 47.5-33 80.75T234-40q-48 0-81-33Zm-38.96-453q22.96 0 38.46-15.54 15.5-15.53 15.5-38.5 0-22.96-15.54-38.46-15.53-15.5-38.5-15.5Q91-634 75.5-618.46 60-602.93 60-579.96 60-557 75.54-541.5q15.53 15.5 38.5 15.5ZM272.5-115.54q15.5-15.53 15.5-38.5 0-22.96-15.54-38.46-15.53-15.5-38.5-15.5-22.96 0-38.46 15.54-15.5 15.53-15.5 38.5 0 22.96 15.54 38.46 15.53 15.5 38.5 15.5 22.96 0 38.46-15.54Zm246-692q15.5-15.53 15.5-38.5 0-22.96-15.54-38.46-15.53-15.5-38.5-15.5-22.96 0-38.46 15.54-15.5 15.53-15.5 38.5 0 22.96 15.54 38.46 15.53 15.5 38.5 15.5 22.96 0 38.46-15.54ZM480.5-370q37.5 0 63.5-26.5t26-64q0-37.5-26.1-63.5T480-550q-37 0-63.5 26.1T390-460q0 37 26.5 63.5t64 26.5Zm284 254.46q15.5-15.53 15.5-38.5 0-22.96-15.54-38.46-15.53-15.5-38.5-15.5-22.96 0-38.46 15.54-15.5 15.53-15.5 38.5 0 22.96 15.54 38.46 15.53 15.5 38.5 15.5 22.96 0 38.46-15.54Zm120-426q15.5-15.53 15.5-38.5 0-22.96-15.54-38.46-15.53-15.5-38.5-15.5-22.96 0-38.46 15.54-15.5 15.53-15.5 38.5 0 22.96 15.54 38.46 15.53 15.5 38.5 15.5 22.96 0 38.46-15.54ZM480-846ZM114-580Zm366 120Zm366-120ZM234-154Zm492 0Z"></path></svg></span><span style="font-size: 12px; font-weight: 700; color: #FFFFFF; text-align: center">Big data</span></div></div></div>
+              <div class="arch-l3" style="position: absolute; left: 150px; top: 430px; width: 340px; height: 340px; box-sizing: border-box; padding: 30px; border-radius: 26px; background: #4F7CF7; transform: rotateX(58deg) rotateZ(-45deg); box-shadow: -1px 1px 0 #2E56D8, -2px 2px 0 #2E56D8, -3px 3px 0 #2E56D8, -4px 4px 0 #2E56D8, -5px 5px 0 #2E56D8, -6px 6px 0 #2E56D8, -7px 7px 0 #2E56D8, -8px 8px 0 #2E56D8, -9px 9px 0 #2E56D8, -10px 10px 0 #2E56D8, -11px 11px 0 #2E56D8, -12px 12px 0 #2E56D8, -13px 13px 0 #2E56D8, -14px 14px 0 #2E56D8, -22px 22px 40px rgba(15,27,61,0.22); display: grid; place-items: center"><div style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 18px; justify-items: center"><div style="display: flex; flex-direction: column; align-items: center; gap: 6px; width: 84px"><span style="width: 56px; height: 56px; border-radius: 16px; background: rgba(255,255,255,0.18); display: grid; place-items: center"><svg width="30" height="30" viewBox="0 -960 960 960" aria-hidden="true" style="fill: #FFFFFF; flex: none"><path d="m194-281 98 98q9 9 9 21t-9 21q-9 9-21 9t-21-9L101-290q-5-5-7-10t-2-11q0-6 2-11t7-10l150-150q9-9 21-9t21 9q9 9 9 21t-9 21l-99 99h616q13 0 21.5 8.5T840-311q0 13-8.5 21.5T810-281H194Zm572-337H150q-13 0-21.5-8.5T120-648q0-13 8.5-21.5T150-678h616l-99-99q-9-9-9-21t9-21q9-9 21-9t21 9l150 150q5 5 7 10t2 11q0 6-2 11t-7 10L710-478q-9 9-21 9t-21-9q-9-9-9-21t9-21l98-98Z"></path></svg></span><span style="font-size: 12px; font-weight: 700; color: #FFFFFF; text-align: center">Exchange</span></div><div style="display: flex; flex-direction: column; align-items: center; gap: 6px; width: 84px"><span style="width: 56px; height: 56px; border-radius: 16px; background: rgba(255,255,255,0.18); display: grid; place-items: center"><svg width="30" height="30" viewBox="0 -960 960 960" aria-hidden="true" style="fill: #FFFFFF; flex: none"><path d="M510-600v-210q0-12.75 8.63-21.38Q527.25-840 540-840h270q12.75 0 21.38 8.62Q840-822.75 840-810v210q0 12.75-8.62 21.37Q822.75-570 810-570H540q-12.75 0-21.37-8.63Q510-587.25 510-600ZM120-480v-330q0-12.75 8.63-21.38Q137.25-840 150-840h270q12.75 0 21.38 8.62Q450-822.75 450-810v330q0 12.75-8.62 21.37Q432.75-450 420-450H150q-12.75 0-21.37-8.63Q120-467.25 120-480Zm390 330v-330q0-12.75 8.63-21.38Q527.25-510 540-510h270q12.75 0 21.38 8.62Q840-492.75 840-480v330q0 12.75-8.62 21.37Q822.75-120 810-120H540q-12.75 0-21.37-8.63Q510-137.25 510-150Zm-390 0v-210q0-12.75 8.63-21.38Q137.25-390 150-390h270q12.75 0 21.38 8.62Q450-372.75 450-360v210q0 12.75-8.62 21.37Q432.75-120 420-120H150q-12.75 0-21.37-8.63Q120-137.25 120-150Zm60-360h210v-270H180v270Zm390 330h210v-270H570v270Zm0-450h210v-150H570v150ZM180-180h210v-150H180v150Zm210-330Zm180-120Zm0 180ZM390-330Z"></path></svg></span><span style="font-size: 12px; font-weight: 700; color: #FFFFFF; text-align: center">Dashboards</span></div><div style="display: flex; flex-direction: column; align-items: center; gap: 6px; width: 84px"><span style="width: 56px; height: 56px; border-radius: 16px; background: rgba(255,255,255,0.18); display: grid; place-items: center"><svg width="30" height="30" viewBox="0 -960 960 960" aria-hidden="true" style="fill: #FFFFFF; flex: none"><path d="M220-80q-24.75 0-42.37-17.63Q160-115.25 160-140v-434q0-24.75 17.63-42.38Q195.25-634 220-634h70v-96q0-78.85 55.61-134.42Q401.21-920 480.11-920q78.89 0 134.39 55.58Q670-808.85 670-730v96h70q24.75 0 42.38 17.62Q800-598.75 800-574v434q0 24.75-17.62 42.37Q764.75-80 740-80H220Zm0-60h520v-434H220v434Zm314.5-162.03Q557-324.06 557-355q0-30-22.67-54.5t-54.5-24.5q-31.83 0-54.33 24.5t-22.5 55q0 30.5 22.67 52.5t54.5 22q31.83 0 54.33-22.03ZM350-634h260v-96q0-54.17-37.88-92.08-37.88-37.92-92-37.92T388-822.08q-38 37.91-38 92.08v96ZM220-140v-434 434Z"></path></svg></span><span style="font-size: 12px; font-weight: 700; color: #FFFFFF; text-align: center">Permissions</span></div><div style="display: flex; flex-direction: column; align-items: center; gap: 6px; width: 84px"><span style="width: 56px; height: 56px; border-radius: 16px; background: rgba(255,255,255,0.18); display: grid; place-items: center"><svg width="30" height="30" viewBox="0 -960 960 960" aria-hidden="true" style="fill: #FFFFFF; flex: none"><path d="M232-432q-20-20-20-48t20-48q20-20 48-20t48 20q20 20 20 48t-20 48q-20 20-48 20t-48-20Zm48 192q-100 0-170-70T40-480q0-100 70-170t170-70q72 0 126 34t85 103h344q6 0 11 2t10 7l82 82q5 5 7 10.5t2 11.5q0 6-2.5 11t-7.5 10L812-334q-4 4-9 6t-10 2q-5 0-9.5-1t-9.5-4l-69-50-70 51q-4 3-8.5 4t-9.5 1q-5 0-9.5-1.5T599-331l-57-46h-51q-25 60-78.5 98.5T280-240Zm0-60q58 0 107-38.5t63-98.5h114l54 45q-1 0 0 0h.5-.5l88-63 82 62h-.5.5l85-79 .5.5-.5-.5h.5-.5l-51-51H450q-12-56-60-96.5T280-660q-75 0-127.5 52.5T100-480q0 75 52.5 127.5T280-300Z"></path></svg></span><span style="font-size: 12px; font-weight: 700; color: #FFFFFF; text-align: center">Unified login</span></div></div></div>
+              <div class="arch-l2" style="position: absolute; left: 150px; top: 245px; width: 340px; height: 340px; box-sizing: border-box; padding: 30px; border-radius: 26px; background: #DCE6FF; transform: rotateX(58deg) rotateZ(-45deg); box-shadow: -1px 1px 0 #A9BEF7, -2px 2px 0 #A9BEF7, -3px 3px 0 #A9BEF7, -4px 4px 0 #A9BEF7, -5px 5px 0 #A9BEF7, -6px 6px 0 #A9BEF7, -7px 7px 0 #A9BEF7, -8px 8px 0 #A9BEF7, -9px 9px 0 #A9BEF7, -10px 10px 0 #A9BEF7, -11px 11px 0 #A9BEF7, -12px 12px 0 #A9BEF7, -13px 13px 0 #A9BEF7, -14px 14px 0 #A9BEF7, -22px 22px 40px rgba(15,27,61,0.22); display: grid; place-items: center"><div style="display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px 8px; justify-items: center"><div style="display: flex; flex-direction: column; align-items: center; gap: 6px; width: 84px"><span style="width: 56px; height: 56px; border-radius: 16px; background: #FFFFFF; display: grid; place-items: center"><svg width="30" height="30" viewBox="0 -960 960 960" aria-hidden="true" style="fill: #2D4FD6; flex: none"><path d="M140-120q-24 0-42-18t-18-42v-480q0-24 18-42t42-18h180v-100q0-24 18-42t42-18h200q24 0 42 18t18 42v100h180q24 0 42 18t18 42v480q0 24-18 42t-42 18H140Zm0-60h680v-480H140v480Zm240-540h200v-100H380v100ZM140-180v-480 480Z"></path></svg></span><span style="font-size: 12px; font-weight: 700; color: #2D4FD6; text-align: center">Daily Office</span></div><div style="display: flex; flex-direction: column; align-items: center; gap: 6px; width: 84px"><span style="width: 56px; height: 56px; border-radius: 16px; background: #FFFFFF; display: grid; place-items: center"><svg width="30" height="30" viewBox="0 -960 960 960" aria-hidden="true" style="fill: #2D4FD6; flex: none"><path d="M248-300q53.57 0 104.28 12.5Q403-275 452-250v-427q-45-30-97.62-46.5Q301.76-740 248-740q-38 0-74.5 9.5T100-707v434q31-14 70.5-20.5T248-300Zm264 50q50-25 98-37.5T712-300q38 0 78.5 6t69.5 16v-429q-34-17-71.82-25-37.82-8-76.18-8-54 0-104.5 16.5T512-677v427Zm-44.5 77.5Q461-174 456-178q-47-29-99.85-45-52.84-16-108.15-16-36.54 0-71.77 9T106-208q-23.1 11-44.55-3Q40-225 40-251v-463q0-15 7-27.5T68-761q42-20 87.39-29.5 45.4-9.5 92.61-9.5 63 0 122.5 17T482-731q51-35 109.5-52T712-800q46.87 0 91.93 9.5Q849-781 891-761q14 7 21.5 19.5T920-714v463q0 27.89-22.5 42.45Q875-194 853-208q-34-14-69.23-22.5Q748.54-239 712-239q-54.27 0-106.14 16Q554-207 508-178q-5 4-11.5 5.5T482-171q-8 0-14.5-1.5ZM276-489Zm284-119q0-5.52 4.02-11.34 4.03-5.82 8.98-7.66 30-11 61.34-17 31.33-6 65.91-6 21.61 0 42.68 2.5T784-640q6 2 11 7.4 5 5.39 5 12.13 0 11.47-7.5 17.47-7.5 6-18.5 3-16.8-5-35.4-7.5Q720-610 700-610q-29 0-56 5.5T591-588q-14 5-22.5-.5T560-608Zm0 220q0-5.81 4.02-11.94 4.03-6.12 8.98-8.06 30-11 61.34-16.5 31.33-5.5 65.91-5.5 21.61 0 42.68 2.5T784-420q6 2 11 7.4 5 5.39 5 12.13 0 11.47-7.5 17.47-7.5 6-18.5 3-16.8-5-35.4-7.5Q720-390 700-390q-29 0-56 5t-53 16q-14 5-22.5 0t-8.5-19Zm0-110q0-5.52 4.02-11.34 4.03-5.82 8.98-7.66 30-11 61.34-17 31.33-6 65.91-6 21.61 0 42.68 2.5T784-530q6 2 11 7.4 5 5.39 5 12.13 0 11.47-7.5 17.47-7.5 6-18.5 3-16.8-5-35.4-7.5Q720-500 700-500q-29 0-56 5.5T591-478q-14 5-22.5-.5T560-498Z"></path></svg></span><span style="font-size: 12px; font-weight: 700; color: #2D4FD6; text-align: center">Teaching</span></div><div style="display: flex; flex-direction: column; align-items: center; gap: 6px; width: 84px"><span style="width: 56px; height: 56px; border-radius: 16px; background: #FFFFFF; display: grid; place-items: center"><svg width="30" height="30" viewBox="0 -960 960 960" aria-hidden="true" style="fill: #2D4FD6; flex: none"><path d="m480-483-76 57q-5 3-9.5 0t-2.5-8l29-93-78-61q-5-3-2.5-8t7.5-5h94l31-96q2-5 7-5t7 5l30 96h95q5 0 7.5 5t-2.5 8l-78 61 28 93q2 5-2 8t-9 0l-76-57Zm0 364L284-53q-14 5-27-4.5T244-82v-262q-45-47-64.5-103T160-560q0-136 92-228t228-92q136 0 228 92t92 228q0 57-19.5 113T716-344v262q0 15-13 24.5T676-53l-196-66Zm184.5-256.5Q740-451 740-560t-75.5-184.5Q589-820 480-820t-184.5 75.5Q220-669 220-560t75.5 184.5Q371-300 480-300t184.5-75.5ZM304-124l176-55 176 55v-171q-40 29-86 42t-90 13q-44 0-90-13t-86-42v171Zm176-86Z"></path></svg></span><span style="font-size: 12px; font-weight: 700; color: #2D4FD6; text-align: center">Five-Pillar</span></div><div style="display: flex; flex-direction: column; align-items: center; gap: 6px; width: 84px"><span style="width: 56px; height: 56px; border-radius: 16px; background: #FFFFFF; display: grid; place-items: center"><svg width="30" height="30" viewBox="0 -960 960 960" aria-hidden="true" style="fill: #2D4FD6; flex: none"><path d="M470.12-85q-4.56-1-9.12-3-139-47-220-168.5t-81-266.61V-719q0-19.26 10.88-34.66Q181.75-769.07 199-776l260-97q11-4 21-4t21 4l260 97q17.25 6.93 28.13 22.34Q800-738.26 800-719v195.89Q800-378 719-256.5T499-88q-4.56 2-9.12 3T480-84q-5.32 0-9.88-1Zm9.88-58q115-38 187.5-143.5T740-523v-196l-260-98-260 98v196q0 131 72.5 236.5T480-143Zm0-337Z"></path></svg></span><span style="font-size: 12px; font-weight: 700; color: #2D4FD6; text-align: center">Safety</span></div><div style="display: flex; flex-direction: column; align-items: center; gap: 6px; width: 84px"><span style="width: 56px; height: 56px; border-radius: 16px; background: #FFFFFF; display: grid; place-items: center"><svg width="30" height="30" viewBox="0 -960 960 960" aria-hidden="true" style="fill: #2D4FD6; flex: none"><path d="M220-180h150v-220q0-12.75 8.63-21.38Q387.25-430 400-430h160q12.75 0 21.38 8.62Q590-412.75 590-400v220h150v-390L480-765 220-570v390Zm-60 0v-390q0-14.25 6.38-27 6.37-12.75 17.62-21l260-195q15.68-12 35.84-12Q500-825 516-813l260 195q11.25 8.25 17.63 21 6.37 12.75 6.37 27v390q0 24.75-17.62 42.37Q764.75-120 740-120H560q-12.75 0-21.37-8.63Q530-137.25 530-150v-220H430v220q0 12.75-8.62 21.37Q412.75-120 400-120H220q-24.75 0-42.37-17.63Q160-155.25 160-180Zm320-293Z"></path></svg></span><span style="font-size: 12px; font-weight: 700; color: #2D4FD6; text-align: center">Home–School</span></div><div style="display: flex; flex-direction: column; align-items: center; gap: 6px; width: 84px"><span style="width: 56px; height: 56px; border-radius: 16px; background: #FFFFFF; display: grid; place-items: center"><svg width="30" height="30" viewBox="0 -960 960 960" aria-hidden="true" style="fill: #2D4FD6; flex: none"><path d="M285-600v-250q0-12.75 8.68-21.38 8.67-8.62 21.5-8.62 12.82 0 21.32 8.62 8.5 8.63 8.5 21.38v250h65v-250q0-12.75 8.68-21.38 8.67-8.62 21.5-8.62 12.82 0 21.32 8.62 8.5 8.63 8.5 21.38v249.73q0 58.27-36.5 99.77Q397-459 345-448v338q0 12.75-8.68 21.37-8.67 8.63-21.5 8.63-12.82 0-21.32-8.63Q285-97.25 285-110v-338q-52-11-88.5-52.5T160-600.27V-850q0-12.75 8.68-21.38 8.67-8.62 21.5-8.62 12.82 0 21.32 8.62 8.5 8.63 8.5 21.38v250h65Zm415 200h-85q-12.75 0-21.37-8.63Q585-417.25 585-430v-275q0-69 42.5-122t98.5-53q14 0 24 10.13T760-846v736q0 12.75-8.68 21.37-8.67 8.63-21.5 8.63-12.82 0-21.32-8.63Q700-97.25 700-110v-290Z"></path></svg></span><span style="font-size: 12px; font-weight: 700; color: #2D4FD6; text-align: center">Canteen</span></div></div></div>
+              <div class="arch-l1" style="position: absolute; left: 150px; top: 60px; width: 340px; height: 340px; box-sizing: border-box; padding: 30px; border: 1.5px solid #C9D6FF; border-radius: 26px; background: #FFFFFF; transform: rotateX(58deg) rotateZ(-45deg); box-shadow: -1px 1px 0 #C9D6FF, -2px 2px 0 #C9D6FF, -3px 3px 0 #C9D6FF, -4px 4px 0 #C9D6FF, -5px 5px 0 #C9D6FF, -6px 6px 0 #C9D6FF, -7px 7px 0 #C9D6FF, -8px 8px 0 #C9D6FF, -9px 9px 0 #C9D6FF, -10px 10px 0 #C9D6FF, -11px 11px 0 #C9D6FF, -12px 12px 0 #C9D6FF, -13px 13px 0 #C9D6FF, -14px 14px 0 #C9D6FF, -22px 22px 40px rgba(15,27,61,0.22); display: grid; place-items: center"><div style="display: flex; flex-wrap: wrap; gap: 14px 10px; justify-content: center"><div style="display: flex; flex-direction: column; align-items: center; gap: 6px; width: 84px"><span style="width: 56px; height: 56px; border-radius: 16px; background: #EEF3FF; display: grid; place-items: center"><svg width="30" height="30" viewBox="0 -960 960 960" aria-hidden="true" style="fill: #2D4FD6; flex: none"><path d="M480-877q5 0 10.5 1t10.5 3l260 97q17.25 6.93 28.13 22.34Q800-738.26 800-719v187q0 12.33-9 20.66-9 8.34-21 8.34t-21-9q-9-9-9-21v-186l-260-96-260 96v197q0 70 21 129.5T295-286q33 47 74.5 80.5T451-154q11 5 16 16.5t.38 22.63Q462-103 449.5-98 437-93 425-98q-125-51-195-170.74Q160-388.48 160-522v-197q0-19.26 10.88-34.66Q181.75-769.07 199-776l260-97q5.25-2.4 10.5-3.2 5.25-.8 10.5-.8ZM692.5-80Q615-80 560-135.5T505-267q0-78.43 54.99-133.72Q614.98-456 693-456q77 0 132.5 55.28Q881-345.43 881-267q0 76-55.5 131.5T692.5-80ZM480-479Zm254.88 190Q753-308 753-333.88q0-25.88-18.12-44t-44-18.12Q665-396 646-377.88q-19 18.12-19 44T646-289q19 19 44.88 19 25.88 0 44-19Zm-44.69 144q28.19 0 53-11T786-187q4-5 2.5-11t-6.5-8q-22-10-45.22-15.5-23.21-5.5-47-5.5-23.78 0-46.78 5t-45 16q-5 2-7 8t2 11q18 21 43.5 31.5t53.69 10.5Z"></path></svg></span><span style="font-size: 12px; font-weight: 700; color: #2D4FD6; text-align: center">Admins</span></div><div style="display: flex; flex-direction: column; align-items: center; gap: 6px; width: 84px"><span style="width: 56px; height: 56px; border-radius: 16px; background: #EEF3FF; display: grid; place-items: center"><svg width="30" height="30" viewBox="0 -960 960 960" aria-hidden="true" style="fill: #2D4FD6; flex: none"><path d="M220-262q-14-8-22.5-21.88Q189-297.75 189-315v-204L89-574q-8-5-12-11.53-4-6.52-4-14.5 0-7.97 4-14.47 4-6.5 12-11.5l361-198q7-4 14-5.5t15-1.5q8 0 15 1.5t14 5.5l396 215q8 5 12 11.97 4 6.96 4 15.03v269q0 12.75-8.68 21.37-8.67 8.63-21.5 8.63-12.82 0-21.32-8.63-8.5-8.62-8.5-21.37v-252l-91 46v204q0 17.25-8.5 31.12Q752-270 738-262L508-136q-7 4-14 5.5t-15 1.5q-8 0-15-1.5t-14-5.5L220-262Zm259-166 315-172-315-169-313 169 313 172Zm0 240 230-127v-168L508-375q-7 4-14 5.5t-15 1.5q-8 0-14.5-1.5T451-375L249-485v170l230 127Zm1-240Zm-1 90Zm0 0Z"></path></svg></span><span style="font-size: 12px; font-weight: 700; color: #2D4FD6; text-align: center">Staff</span></div><div style="display: flex; flex-direction: column; align-items: center; gap: 6px; width: 84px"><span style="width: 56px; height: 56px; border-radius: 16px; background: #EEF3FF; display: grid; place-items: center"><svg width="30" height="30" viewBox="0 -960 960 960" aria-hidden="true" style="fill: #2D4FD6; flex: none"><path d="M720.08-727q-30.08 0-51.58-21.42t-21.5-51.5q0-30.08 21.42-51.58t51.5-21.5q30.08 0 51.58 21.42t21.5 51.5q0 30.08-21.42 51.58t-51.5 21.5ZM660-110v-306q0-30-15-54t-44-35l41-120q8-25 29.5-40t48.5-15q27 0 48.5 15t29.5 40l88 255q5 14-3.5 27T858-330h-68v220q0 12.75-8.62 21.37Q772.75-80 760-80h-70q-12.75 0-21.37-8.63Q660-97.25 660-110ZM452.5-517.5Q435-535 435-560t17.5-42.5Q470-620 495-620t42.5 17.5Q555-585 555-560t-17.5 42.5Q520-500 495-500t-42.5-17.5ZM220.08-727q-30.08 0-51.58-21.42t-21.5-51.5q0-30.08 21.42-51.58t51.5-21.5q30.08 0 51.58 21.42t21.5 51.5q0 30.08-21.42 51.58t-51.5 21.5ZM150-110v-260h-40q-12.75 0-21.37-8.63Q80-387.25 80-400v-220q0-24.75 17.63-42.38Q115.25-680 140-680h160q24.75 0 42.38 17.62Q360-644.75 360-620v220q0 12.75-8.62 21.37Q342.75-370 330-370h-40v260q0 12.75-8.62 21.37Q272.75-80 260-80h-80q-12.75 0-21.37-8.63Q150-97.25 150-110Zm290 0v-140h-20q-12.75 0-21.37-8.63Q390-267.25 390-280v-136q0-18.33 12.83-31.17Q415.67-460 434-460h122q18.33 0 31.17 12.83Q600-434.33 600-416v136q0 12.75-8.62 21.37Q582.75-250 570-250h-20v140q0 12.75-8.62 21.37Q532.75-80 520-80h-50q-12.75 0-21.37-8.63Q440-97.25 440-110Zm-20 0v-440q0-14.25 6.38-27 6.37-12.75 17.62-21l260-195q15.68-12 35.84-12Q500-825 516-813l260 195q11.25 8.25 17.63 21 6.37 12.75 6.37 27v440h-320Z"></path></svg></span><span style="font-size: 12px; font-weight: 700; color: #2D4FD6; text-align: center">Parents</span></div><div style="display: flex; flex-direction: column; align-items: center; gap: 6px; width: 84px"><span style="width: 56px; height: 56px; border-radius: 16px; background: #EEF3FF; display: grid; place-items: center"><svg width="30" height="30" viewBox="0 -960 960 960" aria-hidden="true" style="fill: #2D4FD6; flex: none"><path d="M220-80q-24.75 0-42.37-17.63Q160-115.25 160-140v-510q0-55 34-95.5t86-50.5v-54q0-12.75 8.63-21.38Q297.25-880 310-880h40q12.75 0 21.38 8.62Q380-862.75 380-850v50h200v-50q0-12.75 8.63-21.38Q597.25-880 610-880h40q12.75 0 21.38 8.62Q680-862.75 680-850v54q52 10 86 50.5t34 95.5v510q0 24.75-17.62 42.37Q764.75-80 740-80H220Zm0-60h520v-510q0-38-26-64t-64-26H310q-37.12 0-63.56 26Q220-688 220-650v510Zm400-270v50q0 12.75 8.68 21.37 8.67 8.63 21.5 8.63 12.82 0 21.32-8.63 8.5-8.62 8.5-21.37v-80q0-12.75-8.62-21.38Q662.75-470 650-470H310q-12.75 0-21.37 8.68-8.63 8.67-8.63 21.5 0 12.82 8.63 21.32 8.62 8.5 21.37 8.5h310Zm-140-30Z"></path></svg></span><span style="font-size: 12px; font-weight: 700; color: #2D4FD6; text-align: center">Students</span></div><div style="display: flex; flex-direction: column; align-items: center; gap: 6px; width: 84px"><span style="width: 56px; height: 56px; border-radius: 16px; background: #F3F5FA; display: grid; place-items: center"><svg width="30" height="30" viewBox="0 -960 960 960" aria-hidden="true" style="fill: #0F1B3D; flex: none"><path d="M70-120q-12.75 0-21.37-8.68-8.63-8.67-8.63-21.5 0-12.82 8.63-21.32Q57.25-180 70-180h820q12.75 0 21.38 8.68 8.62 8.67 8.62 21.5 0 12.82-8.62 21.32-8.63 8.5-21.38 8.5H70Zm70-120q-24 0-42-18t-18-42v-480q0-24 18-42t42-18h680q24 0 42 18t18 42v480q0 24-18 42t-42 18H140Zm0-60h680v-480H140v480Zm0 0v-480 480Z"></path></svg></span><span style="font-size: 12px; font-weight: 700; color: #0F1B3D; text-align: center">PC web</span></div><div style="display: flex; flex-direction: column; align-items: center; gap: 6px; width: 84px"><span style="width: 56px; height: 56px; border-radius: 16px; background: #F3F5FA; display: grid; place-items: center"><svg width="30" height="30" viewBox="0 -960 960 960" aria-hidden="true" style="fill: #0F1B3D; flex: none"><path d="M260-40q-24.75 0-42.37-17.63Q200-75.25 200-100v-760q0-24 18-42t42-18h438q24.75 0 42.38 17.62Q758-884.75 758-860v150q18 3 30 16.95 12 13.96 12 31.63V-587q0 19-12 33t-30 17v437q0 24.75-17.62 42.37Q722.75-40 698-40H260Zm0-60h438v-760H260v760Zm0 0v-760 760Zm240-629q9-9 9-21t-9-21q-9-9-21-9t-21 9q-9 9-9 21t9 21q9 9 21 9t21-9Z"></path></svg></span><span style="font-size: 12px; font-weight: 700; color: #0F1B3D; text-align: center">Mobile</span></div><div style="display: flex; flex-direction: column; align-items: center; gap: 6px; width: 84px"><span style="width: 56px; height: 56px; border-radius: 16px; background: #F3F5FA; display: grid; place-items: center"><svg width="30" height="30" viewBox="0 -960 960 960" aria-hidden="true" style="fill: #0F1B3D; flex: none"><path d="M240-240 131-131q-14 14-32.5 6.34Q80-132.31 80-152v-668q0-24 18-42t42-18h680q24 0 42 18t18 42v520q0 24-18 42t-42 18H240Zm-26-60h606v-520H140v600l74-80Zm-74 0v-520 520Zm130-99h253q12.75 0 21.38-8.68 8.62-8.67 8.62-21.5 0-12.82-8.62-21.32-8.63-8.5-21.38-8.5H270q-12.75 0-21.37 8.68-8.63 8.67-8.63 21.5 0 12.82 8.63 21.32 8.62 8.5 21.37 8.5Zm0-130h420q12.75 0 21.38-8.68 8.62-8.67 8.62-21.5 0-12.82-8.62-21.32-8.63-8.5-21.38-8.5H270q-12.75 0-21.37 8.68-8.63 8.67-8.63 21.5 0 12.82 8.63 21.32 8.62 8.5 21.37 8.5Zm0-130h420q12.75 0 21.38-8.68 8.62-8.67 8.62-21.5 0-12.82-8.62-21.32-8.63-8.5-21.38-8.5H270q-12.75 0-21.37 8.68-8.63 8.67-8.63 21.5 0 12.82 8.63 21.32 8.62 8.5 21.37 8.5Z"></path></svg></span><span style="font-size: 12px; font-weight: 700; color: #0F1B3D; text-align: center">WeChat</span></div></div></div>
+              <div class="arch-cap1" style="position: absolute; left: 566px; top: 230px; width: 134px; border-top: 1.5px dashed #B8C6EC"></div><div class="arch-cap1" style="position: absolute; left: 695px; top: 225px; width: 10px; height: 10px; border-radius: 50%; background: #4F7CF7"></div><div class="arch-cap1" style="position: absolute; left: 730px; top: 184px; width: 640px"><div style="display: flex; align-items: center; gap: 10px; font-size: 13px; font-weight: 700; color: #2D4FD6; letter-spacing: 0.04em"><span style="padding: 3px 9px; border-radius: 999px; background: #EEF3FF">01</span>Display &amp; access</div><div style="font-size: 23px; font-weight: 800; color: #0F1B3D; margin-top: 8px; letter-spacing: -0.01em">One entry point for every school community</div><div style="font-size: 14.5px; line-height: 1.5; color: #5B6683; margin-top: 6px; max-width: 600px">Role-based portals for administrators, faculty and staff, parents, and students, available through PC web, mobile and WeChat Official Account access.</div></div>
+              <div class="arch-cap2" style="position: absolute; left: 566px; top: 415px; width: 134px; border-top: 1.5px dashed #B8C6EC"></div><div class="arch-cap2" style="position: absolute; left: 695px; top: 410px; width: 10px; height: 10px; border-radius: 50%; background: #4F7CF7"></div><div class="arch-cap2" style="position: absolute; left: 730px; top: 369px; width: 640px"><div style="display: flex; align-items: center; gap: 10px; font-size: 13px; font-weight: 700; color: #2D4FD6; letter-spacing: 0.04em"><span style="padding: 3px 9px; border-radius: 999px; background: #EEF3FF">02</span>Applications</div><div style="font-size: 23px; font-weight: 800; color: #0F1B3D; margin-top: 8px; letter-spacing: -0.01em">Six connected campus services</div><div style="font-size: 14.5px; line-height: 1.5; color: #5B6683; margin-top: 6px; max-width: 600px">Daily workflows and student support in one coordinated platform.</div></div>
+              <div class="arch-cap3" style="position: absolute; left: 566px; top: 600px; width: 134px; border-top: 1.5px dashed #B8C6EC"></div><div class="arch-cap3" style="position: absolute; left: 695px; top: 595px; width: 10px; height: 10px; border-radius: 50%; background: #4F7CF7"></div><div class="arch-cap3" style="position: absolute; left: 730px; top: 554px; width: 640px"><div style="display: flex; align-items: center; gap: 10px; font-size: 13px; font-weight: 700; color: #2D4FD6; letter-spacing: 0.04em"><span style="padding: 3px 9px; border-radius: 999px; background: #EEF3FF">03</span>Services &amp; data</div><div style="font-size: 23px; font-weight: 800; color: #0F1B3D; margin-top: 8px; letter-spacing: -0.01em">Shared data, dashboards and integration</div><div style="font-size: 14.5px; line-height: 1.5; color: #5B6683; margin-top: 6px; max-width: 600px">Data exchange, processing and services power campus, user-activity, energy, dormitory, student-quality and IoT dashboards. Role, resource-menu and data permissions help manage access; unified authentication supports third-party school apps.</div></div>
+              <div class="arch-cap4" style="position: absolute; left: 566px; top: 785px; width: 134px; border-top: 1.5px dashed #B8C6EC"></div><div class="arch-cap4" style="position: absolute; left: 695px; top: 780px; width: 10px; height: 10px; border-radius: 50%; background: #4F7CF7"></div><div class="arch-cap4" style="position: absolute; left: 730px; top: 739px; width: 640px"><div style="display: flex; align-items: center; gap: 10px; font-size: 13px; font-weight: 700; color: #2D4FD6; letter-spacing: 0.04em"><span style="padding: 3px 9px; border-radius: 999px; background: #EEF3FF">04</span>Foundation</div><div style="font-size: 23px; font-weight: 800; color: #0F1B3D; margin-top: 8px; letter-spacing: -0.01em">Infrastructure for school-wide services</div><div style="font-size: 14.5px; line-height: 1.5; color: #5B6683; margin-top: 6px; max-width: 600px">Servers, storage management, network resources, operating systems and big-data infrastructure underpin the platform.</div></div>
+            </div>
+          </foreignObject>
         </svg>
       </figure>
     </div>
@@ -936,66 +734,35 @@
 </section>
 
 <!-- TECHNOLOGY CAPABILITIES -->
-<section class="sec custom">
-  <div style="display:flex;align-items:center;flex-wrap:wrap;gap:40px 0">
-    <div class="rv" style="flex:0 1 420px;padding-left:max(32px,calc((100vw - 1200px)/2 + 32px));padding-right:24px;box-sizing:border-box">
+<section class="sec soft tech-cap">
+  <div class="wrap tc-grid">
+    <div class="tc-side rv">
+      <div class="tc-deco" aria-hidden="true"><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span></div>
       <span class="kicker">How it works</span>
-      <h2>Technology capabilities</h2>
+      <h2>Technology capabilities.</h2>
       <p>What we bring to your business.</p>
-      <div style="margin-top:34px"><a href="contact.html" class="btn">Talk to our expert <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div>
+      <a href="contact.html" class="tc-link">Talk to our expert <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
     </div>
-    <div class="tt rv" style="flex:1 1 480px;min-width:0;margin-left:24px;margin-right:24px;padding:0;background:transparent">
-      <div class="tt-wrap" style="max-width:none;padding:0;margin:0">
-        <div class="tt-stage" style="border-radius:28px 0 0 28px">
-          <div class="tt-win" role="region" aria-label="Bay Technologies capabilities">
-            <div class="tt-bar">
-              <div class="tt-dots"><i></i><i></i><i></i></div>
-              <span class="tt-title">gbat.ai</span>
-            </div>
-            <div class="tt-body">
-              <div class="tt-line tt-cmd" data-step>
-                <span class="g">$</span><span>gbat <b>search</b> "what can Bay Technologies bring to my business?"<span class="tt-caret"></span></span>
-              </div>
-              <div class="tt-line tt-search" data-step>
-                <span class="g"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg></span>
-                <span>Scanning products, platforms and partnerships…</span>
-              </div>
-              <div class="tt-item" data-step>
-                <div class="tt-line"><span class="g tick"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7"/></svg></span><span class="name">Multimodal AI</span></div>
-                <div class="tt-sub"><span class="l">└</span><span>Turning images, text, behavioural signals and sensor readings into contextual information.</span></div>
-                <div class="tt-sub tt-apps"><span class="l">└</span><span>applications: <em>food recognition · wellness observations · learning assessment</em></span></div>
-              </div>
-              <div class="tt-item" data-step>
-                <div class="tt-line"><span class="g tick"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7"/></svg></span><span class="name">Personalization &amp; Decision Intelligence</span></div>
-                <div class="tt-sub"><span class="l">└</span><span>Delivering individualized insights and recommendations based on user context.</span></div>
-                <div class="tt-sub tt-apps"><span class="l">└</span><span>applications: <em>personalized wellness guidance · adaptive learning</em></span></div>
-              </div>
-              <div class="tt-item" data-step>
-                <div class="tt-line"><span class="g tick"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7"/></svg></span><span class="name">IoT &amp; Connected Devices</span></div>
-                <div class="tt-sub"><span class="l">└</span><span>Connecting physical products to intelligent digital experiences.</span></div>
-                <div class="tt-sub tt-apps"><span class="l">└</span><span>applications: <em>smart rings · connected sensing · intelligent consumer products</em></span></div>
-              </div>
-              <div class="tt-item" data-step>
-                <div class="tt-line"><span class="g tick"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7"/></svg></span><span class="name">Enterprise Integration</span></div>
-                <div class="tt-sub"><span class="l">└</span><span>Integrating intelligent applications into existing systems, products and business workflows.</span></div>
-                <div class="tt-sub tt-apps"><span class="l">└</span><span>applications: <em>enterprise SaaS · APIs · data platforms · co-branded solutions</em></span></div>
-              </div>
-              <div class="tt-item" data-step>
-                <div class="tt-line"><span class="g tick"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7"/></svg></span><span class="name">Human-centered Product Design</span></div>
-                <div class="tt-sub"><span class="l">└</span><span>Making sophisticated technology intuitive, engaging and accessible.</span></div>
-                <div class="tt-sub tt-apps"><span class="l">└</span><span>applications: <em>award-winning consumer experiences · behavioural design · gamification</em></span></div>
-              </div>
-              <div class="tt-line tt-done" data-step>
-                <span class="g"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7"/></svg></span>
-                <span>5 capabilities found <span class="t">· ready for your business</span></span>
-              </div>
-              <div class="tt-q" data-step>What can Bay Technologies bring to my business?</div>
-              <div class="tt-a" data-step>
-                AI that <strong>understands context</strong>, devices that <strong>connect</strong>, and products people <strong>love to use</strong>, built to plug straight into your systems and workflows.
-              </div>
-            </div>
-          </div>
-        </div>
+    <div class="tc-list">
+      <div class="tc-row rv">
+        <h3>Multimodal AI</h3>
+        <div class="tc-row-body"><span class="arr">→</span><p>Turning images, text, behavioural signals and sensor readings into contextual information — food recognition, wellness observations, learning assessment.</p></div>
+      </div>
+      <div class="tc-row rv">
+        <h3>Personalization &amp; Decision Intelligence</h3>
+        <div class="tc-row-body"><span class="arr">→</span><p>Individualized insights and recommendations based on user context — personalized wellness guidance, adaptive learning.</p></div>
+      </div>
+      <div class="tc-row rv">
+        <h3>IoT &amp; Connected Devices</h3>
+        <div class="tc-row-body"><span class="arr">→</span><p>Connecting physical products to intelligent digital experiences — smart rings, connected sensing, intelligent consumer products.</p></div>
+      </div>
+      <div class="tc-row rv">
+        <h3>Enterprise Integration</h3>
+        <div class="tc-row-body"><span class="arr">→</span><p>Integrating intelligent applications into existing systems and workflows — enterprise SaaS, APIs, data platforms, co-branded solutions.</p></div>
+      </div>
+      <div class="tc-row rv">
+        <h3>Human-centered Product Design</h3>
+        <div class="tc-row-body"><span class="arr">→</span><p>Making sophisticated technology intuitive, engaging and accessible — award-winning experiences, behavioural design, gamification.</p></div>
       </div>
     </div>
   </div>
@@ -1025,10 +792,10 @@
     <div class="fgrid">
       <div>
         <span class="flogo"><img src="https://images.squarespace-cdn.com/content/v1/660d44d648e27710d1f2132a/7dcf297a-5ffa-45eb-859d-a3f3f63d08e5/website-logo-large.png?format=500w" alt="Bay Technologies"></span>
-        <p style="color:#A5B0C8;font-size:14px;margin-top:18px;max-width:260px">Empower Wellness &amp; Education with AI, Big Data &amp; IoT.</p>
+        <p style="color:#A5B0C8;font-size:14px;margin-top:18px;max-width:260px">Technology for Human Potential</p>
       </div>
       <div><h4>About</h4><ul><li><a href="about-the-company.html">Company</a></li><li><a href="partners.html">Partners</a></li><li><a href="sustainability.html">Sustainability</a></li></ul></div>
-      <div><h4>Products and Solutions</h4><ul><li><a href="foodtrack.html">FoodTrack - Eat Healthy</a></li><li><a href="intelligent-education.html">Intelligent Education</a></li></ul></div>
+      <div><h4>Products and Solutions</h4><ul><li><a href="foodtrack.html">Xinera (FoodTrack)</a></li><li><a href="intelligent-education.html">Intelligent Education</a></li></ul></div>
       <div><h4>Case Studies</h4><ul><li><a href="digital-campus.html">Digital Campus for Public University</a></li><li><a href="community-engagement-with-foodtrack.html">Community Engagement with Foodtrack</a></li><li><a href="learning-evaluation-management-system.html">Learning &amp; Evaluation Management System</a></li></ul></div>
       <div><h4>Language</h4><div class="footer-lang-dd"><button type="button" class="footer-lang-top"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M3 12h18"/><path d="M12 3c2.6 2.6 4 6 4 9s-1.4 6.4-4 9c-2.6-2.6-4-6-4-9s1.4-6.4 4-9z"/></svg><span>English</span><svg class="chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M6 9l6 6 6-6"/></svg></button><div class="footer-lang-menu"><a href="index.html" class="on">English</a><a href="home-tc.html" class="">繁體中文</a><a href="home-tc-1.html" class="">简体中文</a><a href="home-es.html" class="">Español</a><a href="home-fr.html" class="">Français</a><a href="home-ja.html" class="">日本語</a><a href="home-ko.html" class="">한국어</a><a href="home-pl.html" class="">Polski</a></div></div></div>
     </div>
@@ -1078,36 +845,6 @@
     if ('ResizeObserver' in window) new ResizeObserver(fit).observe(el); else window.addEventListener('resize', fit);
   });
 
-  /* Intelligent school dashboard count-up, synced to the 9s CSS loop */
-  (function(){
-    if (matchMedia('(prefers-reduced-motion: reduce)').matches) return;
-    const els=[...document.querySelectorAll('.bt-dash .d-count')];
-    if (!els.length) return;
-    const LOOP=9000, start=performance.now();
-    const ease=t=>1-Math.pow(1-t,3);
-    function tick(now){
-      const p=((now-start)%LOOP)/LOOP;
-      let f = p<.08?0 : p<.34?ease((p-.08)/.26) : p<.88?1 : p<.96?1-(p-.88)/.08 : 0;
-      els.forEach(el=>el.textContent=Math.round(el.dataset.to*f));
-      requestAnimationFrame(tick);
-    }
-    requestAnimationFrame(tick);
-  })();
-
-  /* Technology capabilities terminal: sequential line reveal */
-  (function(){
-    var root=document.querySelector('.tt'); if(!root) return;
-    var steps=root.querySelectorAll('[data-step]');
-    var reduce=window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches;
-    function play(){
-      if(reduce){steps.forEach(function(s){s.classList.add('on')});return;}
-      var gaps=[0,700,900,550,550,550,550,600,700,500], t=0;
-      steps.forEach(function(s,i){t+=gaps[i]||450;setTimeout(function(){s.classList.add('on')},t)});
-    }
-    if(!('IntersectionObserver' in window)){play();return;}
-    var io=new IntersectionObserver(function(es){if(es[0].isIntersecting){play();io.disconnect();}},{threshold:.3});
-    io.observe(root.querySelector('.tt-win'));
-  })();
 </script>
 </body>
 </html>

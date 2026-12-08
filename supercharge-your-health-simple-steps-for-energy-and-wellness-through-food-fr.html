@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Boostez Votre Santé : Des Gestes Simples pour l'Énergie et le Bien-être par l'Alimentation — Blog Bay Technologies</title>
+<meta name="description" content="Bien manger ne se résume pas aux calories — il s'agit de fournir à votre corps les nutriments dont il a besoin pour l'énergie, la vitalité et le bien-être global.">
+<link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="assets/favicon-16.png">
+<link rel="apple-touch-icon" sizes="180x180" href="assets/favicon-180.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700&family=Sora:wght@600;700;800&display=swap" rel="stylesheet">
+<style>
+  :root{--blue:#5B84F5;--blue-deep:#3E68E0;--navy:#0E1A3A;--ink:#111827;--body:#4B5563;--muted:#6B7280;--line:#E5E9F2;--soft:#F6F8FD;--font-display:'Sora','Plus Jakarta Sans',sans-serif;--r:20px;--ease:cubic-bezier(.22,.9,.32,1)}
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  body{font-family:'Plus Jakarta Sans',system-ui,sans-serif;color:var(--ink);font-weight:400;line-height:1.75;-webkit-font-smoothing:antialiased;background:#fff}
+  img{display:block;max-width:100%}
+  a{color:inherit;text-decoration:none}
+  .wrap{max-width:1200px;margin:0 auto;padding:0 32px}
+  h1,h2,h3{font-family:var(--font-display);font-weight:700;letter-spacing:-.025em;line-height:1.15}
+  p{color:var(--body);font-weight:300;font-size:17px}
+  .kicker{font-family:var(--font-display);font-size:12.5px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:var(--blue-deep);margin-bottom:14px;display:block}
+  .btn{display:inline-flex;align-items:center;gap:10px;padding:14px 26px;border-radius:999px;background:var(--blue);color:#fff;font-weight:500;font-size:15px;transition:.3s var(--ease);box-shadow:0 8px 20px -8px rgba(91,132,245,.7)}
+  .btn:hover{background:var(--blue-deep);transform:translateY(-2px) scale(1.03)}
+  .btn-outline{background:transparent;border:1px solid var(--line);color:var(--ink);box-shadow:none}
+  .btn-outline:hover{background:var(--soft);color:var(--ink)}
+  .btn svg{width:16px;height:16px}
+  header{position:fixed;top:0;left:0;right:0;width:100%;z-index:50;background:rgba(255,255,255,.9);backdrop-filter:blur(14px) saturate(180%);border-bottom:1px solid transparent;transition:padding .45s var(--ease),background .3s,border-color .3s}
+  main{display:block;margin-top:84px}
+  header.scrolled{background:transparent;backdrop-filter:none;-webkit-backdrop-filter:none;padding-top:14px}
+  header .wrap{height:84px;display:flex;align-items:center;justify-content:space-between;border-radius:999px;transition:all .45s var(--ease)}
+  header.scrolled .wrap{max-width:860px;height:60px;padding:0 14px 0 26px;background:rgba(255,255,255,.75);backdrop-filter:blur(22px) saturate(180%);-webkit-backdrop-filter:blur(22px) saturate(180%);border:1px solid rgba(255,255,255,.6);box-shadow:0 20px 50px -22px rgba(14,26,58,.35)}
+  header.scrolled .logo img{height:36px}
+  header.scrolled nav{gap:20px}
+  header.scrolled nav a,header.scrolled nav .top{font-size:14px}
+  .logo img{height:46px;width:auto;max-width:200px}
+  nav{display:flex;gap:28px;font-size:15px;white-space:nowrap}
+  @media(max-width:1180px){nav{gap:22px;font-size:14px}}
+  nav .dd{position:relative}
+  nav .top{display:flex;align-items:center;gap:6px;color:#1f2937;position:relative;padding:6px 0;cursor:pointer}
+  nav .top svg{width:12px;height:12px;opacity:.55;transition:.2s}
+  nav .top::after{content:"";position:absolute;left:0;right:0;bottom:0;height:2px;background:var(--blue);transform:scaleX(0);transition:.2s;transform-origin:left}
+  nav .dd:hover .top::after,nav .top.active::after,nav a.active::after{transform:scaleX(1)}
+  nav a::after{content:"";position:absolute;left:0;right:0;bottom:0;height:2px;background:var(--blue);transform:scaleX(0);transition:.2s;transform-origin:left}
+  nav a:hover::after{transform:scaleX(1)}
+  nav .dd:hover .top svg{transform:rotate(180deg)}
+  .dd-menu{position:absolute;top:calc(100% + 10px);left:-18px;min-width:290px;background:#fff;border:1px solid var(--line);border-radius:16px;padding:10px;box-shadow:0 24px 50px -24px rgba(14,26,58,.35);opacity:0;visibility:hidden;transform:translateY(6px);transition:.18s}
+  .dd:hover .dd-menu{opacity:1;visibility:visible;transform:none}
+  .dd-menu a{display:block;padding:10px 14px;border-radius:10px;font-size:14px;color:#1f2937}
+  .dd-menu a:hover{background:var(--soft);color:var(--blue-deep)}
+  @media(max-width:1000px){nav{display:none}}
+  html,body{overflow-x:hidden}
+  .page-hero.plain{position:relative;color:#fff;overflow:hidden;background:linear-gradient(135deg,#3E68E0 0%,#5B84F5 55%,#7C9CFA 100%);min-height:260px;display:flex;align-items:flex-end;padding:140px 0 56px}
+  .page-hero.plain::after{content:"";position:absolute;inset:0;background:radial-gradient(700px 300px at 85% 0%,rgba(255,255,255,.18),transparent 70%)}
+  .page-hero .wrap{position:relative;z-index:2;width:100%}
+  .page-hero .kicker{color:rgba(255,255,255,.8)}
+  .page-hero h1{font-size:clamp(28px,3.6vw,42px);max-width:780px}
+  .page-hero .byline{color:rgba(255,255,255,.8);font-size:14px;margin-top:14px}
+  .sec{padding:70px 0 110px}
+  .article{max-width:720px;margin:0 auto}
+  .article .lead-para{font-size:19px;color:var(--ink);font-weight:300;line-height:1.7;margin-bottom:8px}
+  .article h3{font-size:21px;margin:40px 0 12px;color:var(--ink)}
+  .article p{margin-bottom:16px;font-size:16.5px}
+  .article .conclusion{margin-top:44px;padding-top:28px;border-top:1px solid var(--line)}
+  .article .conclusion h3{margin-top:0}
+  .back-link{display:inline-flex;align-items:center;gap:8px;color:var(--blue-deep);font-weight:500;font-size:14.5px;margin-bottom:28px}
+  .back-link svg{width:16px;height:16px}
+  .back-link:hover{text-decoration:underline}
+  footer{background:var(--navy);color:#A5B0C8;padding:80px 0 34px;font-size:14px}
+  .fgrid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1.3fr .8fr;gap:36px}
+  footer h4{color:#fff;font-size:14px;font-weight:600;margin-bottom:18px}
+  footer ul{list-style:none;display:grid;gap:11px}
+  footer a:hover{color:#fff}
+  .flogo{background:#fff;border-radius:12px;padding:10px 14px;display:inline-block}
+  .flogo img{height:36px;width:auto}
+  .fcontact li{display:flex;gap:10px;align-items:center}
+  .fcontact svg{width:16px;height:16px;flex:none;color:#7f9cf5}
+  .legal{margin-top:60px;padding-top:26px;border-top:1px solid rgba(255,255,255,.1);font-size:13px;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+  @media(max-width:1000px){.fgrid{grid-template-columns:1fr 1fr}}
+  .rv{opacity:0;transform:translateY(24px);transition:opacity .8s var(--ease),transform .8s var(--ease)}
+  .rv.in{opacity:1;transform:none}
+  @media(max-width:640px){.wrap{padding:0 22px}header .wrap{height:70px}
+    main{margin-top:70px}.logo img{height:36px}.sec{padding:50px 0 76px}.fgrid{grid-template-columns:1fr}}
+  .nav-toggle{display:none}
+  .nav-burger{display:none;flex-direction:column;justify-content:center;gap:5px;width:30px;height:30px;cursor:pointer;flex-shrink:0}
+  .nav-burger span{display:block;width:100%;height:2px;background:var(--ink);border-radius:2px;transition:.25s}
+  @media(max-width:1000px){
+    .nav-burger{display:flex}
+    header .wrap{position:relative}
+    nav{display:none;position:absolute;top:100%;left:0;right:0;flex-direction:column;gap:0;background:#fff;padding:8px 32px 26px;border-top:1px solid var(--line);box-shadow:0 20px 40px -24px rgba(14,26,58,.3);max-height:calc(100vh - 70px);overflow-y:auto}
+    #navToggle:checked ~ .nav-group nav{display:flex}
+    nav .dd{width:100%;border-bottom:1px solid var(--line)}
+    nav .dd:last-child{border-bottom:none}
+    nav a.top,nav .dd .top{width:100%;padding:16px 0;font-weight:500}
+    nav .top svg{transform:rotate(-90deg)}
+    .dd-menu{position:static;opacity:1;visibility:visible;transform:none;box-shadow:none;border:none;min-width:0;padding:0 0 14px 6px}
+    .dd-menu a{padding:8px 6px;font-size:14.5px}
+    #navToggle:checked ~ .nav-group .nav-burger span:nth-child(1){transform:translateY(7px) rotate(45deg)}
+    #navToggle:checked ~ .nav-group .nav-burger span:nth-child(2){opacity:0}
+    #navToggle:checked ~ .nav-group .nav-burger span:nth-child(3){transform:translateY(-7px) rotate(-45deg)}
+  }
+  .nav-group{display:flex;align-items:center;gap:18px}
+  .lang-dd{position:relative;display:flex;align-items:center}
+  .lang-top{display:flex;align-items:center;justify-content:center;width:38px;height:38px;border-radius:999px;border:none;background:none;color:#1f2937;cursor:pointer}
+  .lang-top:hover{background:var(--soft)}
+  .lang-top svg{width:19px;height:19px}
+  .lang-menu{position:absolute;top:calc(100% + 10px);right:-6px;min-width:190px;background:#fff;border:1px solid var(--line);border-radius:14px;padding:8px;box-shadow:0 24px 50px -24px rgba(14,26,58,.35);opacity:0;visibility:hidden;transform:translateY(6px);transition:.18s}
+  .lang-dd:hover .lang-menu,.lang-dd:focus-within .lang-menu{opacity:1;visibility:visible;transform:none}
+  .lang-menu a{display:block;padding:9px 12px;border-radius:9px;font-size:14px;color:#1f2937}
+  .lang-menu a:hover{background:var(--soft);color:var(--blue-deep)}
+  @media(max-width:1000px){.nav-group{gap:10px}.lang-top{width:34px;height:34px}.lang-top svg{width:17px;height:17px}}
+  .footer-lang-dd{position:relative;display:inline-flex}
+  .footer-lang-top{display:inline-flex;align-items:center;gap:8px;padding:10px 16px;border-radius:999px;border:1px solid rgba(255,255,255,.18);background:rgba(255,255,255,.06);color:#fff;font-size:14px;font:inherit;cursor:pointer}
+  .footer-lang-top:hover{background:rgba(255,255,255,.12)}
+  .footer-lang-top svg{width:17px;height:17px;flex:none}
+  .footer-lang-top .chev{width:10px;height:10px;opacity:.6;transition:.2s}
+  .footer-lang-dd:hover .footer-lang-top .chev,.footer-lang-dd:focus-within .footer-lang-top .chev{transform:rotate(180deg)}
+  .footer-lang-menu{position:absolute;bottom:calc(100% + 10px);left:0;min-width:190px;background:#fff;border:1px solid var(--line);border-radius:14px;padding:8px;box-shadow:0 24px 50px -24px rgba(0,0,0,.5);opacity:0;visibility:hidden;transform:translateY(6px);transition:.18s}
+  .footer-lang-dd:hover .footer-lang-menu,.footer-lang-dd:focus-within .footer-lang-menu{opacity:1;visibility:visible;transform:none}
+  .footer-lang-menu a{display:block;padding:9px 12px;border-radius:9px;font-size:14px;color:#1f2937}
+  .footer-lang-menu a:hover{background:var(--soft);color:var(--blue-deep)}
+</style>
+</head>
+<body>
+<header id="hdr">
+  <div class="wrap">
+    <input type="checkbox" id="navToggle" class="nav-toggle">
+    <a href="home-fr.html" class="logo"><img src="https://images.squarespace-cdn.com/content/v1/660d44d648e27710d1f2132a/bec3cc64-1075-447d-bcb8-21aac0853b69/website-logo-large.png?format=500w" alt="Bay Technologies 灣區部落科技有限公司"></a>
+    <div class="nav-group">
+    <nav>
+      <div class="dd"><a href="home-fr.html" class="top">Accueil</a></div>
+      <div class="dd"><span class="top">À propos <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M6 9l6 6 6-6"/></svg></span><div class="dd-menu"><a href="about-the-company-fr.html">Entreprise</a><a href="partners-fr.html">Partenaires</a><a href="sustainability-fr.html">Durabilité</a></div></div>
+      <div class="dd"><span class="top">Produits et Solutions <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M6 9l6 6 6-6"/></svg></span><div class="dd-menu"><a href="foodtrack-fr.html">Xinera (FoodTrack)</a><a href="intelligent-education-fr.html">Éducation Intelligente</a></div></div>
+      <div class="dd"><span class="top">Études de Cas <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M6 9l6 6 6-6"/></svg></span><div class="dd-menu"><a href="digital-campus-fr.html">Campus Numérique pour Université Publique</a><a href="community-engagement-with-foodtrack-fr.html">Engagement Communautaire avec Foodtrack</a><a href="learning-evaluation-management-system-fr.html">Système de Gestion de l'Apprentissage et de l'Évaluation</a></div></div>
+      <div class="dd"><a href="blog-fr.html" class="top active">Blog</a></div>
+          <div class="dd"><a href="contact-fr.html" class="top">Contact</a></div>
+    </nav>
+    <div class="lang-dd">
+      <button type="button" class="lang-top" aria-label="Langue"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M3 12h18"/><path d="M12 3c2.6 2.6 4 6 4 9s-1.4 6.4-4 9c-2.6-2.6-4-6-4-9s1.4-6.4 4-9z"/></svg></button>
+      <div class="lang-menu"><a href="supercharge-your-health-simple-steps-for-energy-and-wellness-through-food.html" class="">English</a><a href="supercharge-your-health-simple-steps-for-energy-and-wellness-through-food-tc.html" class="">繁體中文</a><a href="supercharge-your-health-simple-steps-for-energy-and-wellness-through-food-tc-1.html" class="">简体中文</a><a href="supercharge-your-health-simple-steps-for-energy-and-wellness-through-food-es.html" class="">Español</a><a href="supercharge-your-health-simple-steps-for-energy-and-wellness-through-food-fr.html" class="on">Français</a><a href="supercharge-your-health-simple-steps-for-energy-and-wellness-through-food-ja.html" class="">日本語</a><a href="supercharge-your-health-simple-steps-for-energy-and-wellness-through-food-ko.html" class="">한국어</a><a href="supercharge-your-health-simple-steps-for-energy-and-wellness-through-food-pl.html" class="">Polski</a></div></div>
+    </div>
+    <label for="navToggle" class="nav-burger" aria-label="Menu"><span></span><span></span><span></span></label>
+  </div>
+  </div>
+</header>
+<main>
+<section class="page-hero plain">
+  <div class="wrap">
+    <span class="kicker">Blog Bien-être</span>
+    <h1>Boostez Votre Santé : Des Gestes Simples pour l'Énergie et le Bien-être par l'Alimentation</h1>
+    <p class="byline">25 nov. · Écrit par Bay Tech</p>
+  </div>
+</section>
+
+<section class="sec">
+  <div class="wrap">
+    <div class="article rv">
+      <a href="blog-fr.html" class="back-link"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M19 12H5M12 19l-7-7 7-7"/></svg>Retour au blog</a>
+
+      <p style="font-weight:600;color:var(--ink);margin-bottom:10px;font-size:17px">Libérer l'énergie et la vitalité grâce à des choix alimentaires intelligents</p>
+      <p class="lead-para">Bien manger ne se résume pas aux calories — il s'agit de fournir à votre corps les nutriments dont il a besoin pour l'énergie, la vitalité et le bien-être global. Choisir les bons aliments et les bonnes habitudes peut avoir un impact considérable sur vos objectifs de santé. Cet article explore des stratégies pratiques pour mieux manger, augmenter votre niveau d'énergie et vous sentir au meilleur de votre forme.</p>
+
+      <h3>1. Booster l'Énergie Naturellement avec des Aliments Bruts</h3>
+      <p>Les aliments bruts comme les fruits, les légumes, les céréales complètes et les protéines maigres sont de véritables centrales nutritionnelles qui fournissent une énergie durable. Contrairement aux aliments transformés, qui peuvent provoquer des baisses d'énergie, les aliments bruts libèrent leur énergie progressivement, vous maintenant en forme tout au long de la journée. Intégrer davantage d'ingrédients non transformés dans vos repas peut améliorer la concentration, la productivité et le niveau d'énergie global.</p>
+
+      <h3>2. Créer un Plan de Repas Équilibré qui Vous Convient</h3>
+      <p>Une alimentation équilibrée est l'un des moyens les plus simples de répondre aux besoins de votre corps. Commencez par inclure une variété d'aliments issus de tous les grands groupes :</p>
+      <ul style="margin:0 0 16px 22px;padding:0;color:var(--body);font-weight:300;font-size:16.5px;line-height:1.75">
+        <li style="margin-bottom:6px"><strong>Protéines :</strong> viandes maigres, tofu, légumineuses et œufs pour la réparation musculaire.</li>
+        <li style="margin-bottom:6px"><strong>Glucides :</strong> riz brun, quinoa et flocons d'avoine pour une énergie durable.</li>
+        <li style="margin-bottom:6px"><strong>Lipides :</strong> avocats, noix et huile d'olive pour le bon fonctionnement du cerveau.</li>
+      </ul>
+      <p>Planifier vos repas à l'avance vous garantit de répondre à vos besoins nutritionnels quotidiens sans dépendre des plats à emporter ou de la restauration rapide.</p>
+
+      <h3>3. Le Rôle des Micronutriments dans la Vitalité</h3>
+      <p>Les micronutriments comme les vitamines et les minéraux sont essentiels pour préserver la santé et prévenir la fatigue. Par exemple :</p>
+      <ul style="margin:0 0 16px 22px;padding:0;color:var(--body);font-weight:300;font-size:16.5px;line-height:1.75">
+        <li style="margin-bottom:6px">Le fer aide à oxygéner le sang et à prévenir la fatigue.</li>
+        <li style="margin-bottom:6px">Le magnésium soutient la fonction musculaire et nerveuse.</li>
+        <li style="margin-bottom:6px">La vitamine C renforce le système immunitaire.</li>
+      </ul>
+      <p>Une alimentation variée incluant des légumes verts à feuilles, des agrumes, des noix et des graines peut vous garantir un apport suffisant en micronutriments.</p>
+
+      <h3>4. Manger en Pleine Conscience pour une Meilleure Digestion et une Meilleure Santé</h3>
+      <p>Manger en pleine conscience consiste à être attentif à la façon dont vous mangez autant qu'à ce que vous mangez. Ralentir pendant les repas et savourer chaque bouchée peut améliorer la digestion, prévenir la surconsommation et vous aider à reconnaître le moment où vous êtes véritablement rassasié. C'est un moyen efficace de créer une relation positive avec la nourriture.</p>
+
+      <h3>5. L'Hydratation : La Clé Souvent Négligée de la Santé</h3>
+      <p>Rester hydraté est fondamental pour l'énergie et la concentration. Même une légère déshydratation peut provoquer de la fatigue et ralentir les fonctions corporelles. Commencez votre journée avec un verre d'eau et visez au moins huit verres par jour. Ajouter des aliments hydratants comme le concombre et la pastèque à vos repas peut également aider.</p>
+
+      <div class="conclusion">
+        <h3>Conclusion</h3>
+        <p>En misant sur des aliments bruts, des repas équilibrés, des nutriments essentiels et une bonne hydratation, vous pouvez naturellement renforcer votre niveau d'énergie et votre bien-être. Ces petits changements durables peuvent avoir un impact considérable sur votre santé globale, vous aidant à vous sentir plus dynamique et prêt à affronter la journée. Commencez par une habitude simple, et laissez les bienfaits vous inspirer à continuer !</p>
+      </div>
+
+      <div style="margin-top:40px"><a href="blog-fr.html" class="btn btn-outline">&larr; Retour au blog</a></div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="fgrid">
+      <div>
+        <span class="flogo"><img src="https://images.squarespace-cdn.com/content/v1/660d44d648e27710d1f2132a/7dcf297a-5ffa-45eb-859d-a3f3f63d08e5/website-logo-large.png?format=500w" alt="Bay Technologies"></span>
+        <p style="color:#A5B0C8;font-size:14px;margin-top:18px;max-width:260px">Nous renforcons le bien-être et l'éducation grâce à l'IA, au Big Data et à l'IoT.</p>
+      </div>
+      <div><h4>À propos</h4><ul><li><a href="about-the-company-fr.html">Entreprise</a></li><li><a href="partners-fr.html">Partenaires</a></li><li><a href="sustainability-fr.html">Durabilité</a></li></ul></div>
+      <div><h4>Produits et Solutions</h4><ul><li><a href="foodtrack-fr.html">Xinera (FoodTrack)</a></li><li><a href="intelligent-education-fr.html">Éducation Intelligente</a></li></ul></div>
+      <div><h4>Études de Cas</h4><ul><li><a href="digital-campus-fr.html">Campus Numérique pour Université Publique</a></li><li><a href="community-engagement-with-foodtrack-fr.html">Engagement Communautaire avec Foodtrack</a></li><li><a href="learning-evaluation-management-system-fr.html">Système de Gestion de l'Apprentissage et de l'Évaluation</a></li></ul></div>
+      <div><h4>Langue</h4><div class="footer-lang-dd"><button type="button" class="footer-lang-top"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M3 12h18"/><path d="M12 3c2.6 2.6 4 6 4 9s-1.4 6.4-4 9c-2.6-2.6-4-6-4-9s1.4-6.4 4-9z"/></svg><span>Français</span><svg class="chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M6 9l6 6 6-6"/></svg></button><div class="footer-lang-menu"><a href="supercharge-your-health-simple-steps-for-energy-and-wellness-through-food.html" class="">English</a><a href="supercharge-your-health-simple-steps-for-energy-and-wellness-through-food-tc.html" class="">繁體中文</a><a href="supercharge-your-health-simple-steps-for-energy-and-wellness-through-food-tc-1.html" class="">简体中文</a><a href="supercharge-your-health-simple-steps-for-energy-and-wellness-through-food-es.html" class="">Español</a><a href="supercharge-your-health-simple-steps-for-energy-and-wellness-through-food-fr.html" class="on">Français</a><a href="supercharge-your-health-simple-steps-for-energy-and-wellness-through-food-ja.html" class="">日本語</a><a href="supercharge-your-health-simple-steps-for-energy-and-wellness-through-food-ko.html" class="">한국어</a><a href="supercharge-your-health-simple-steps-for-energy-and-wellness-through-food-pl.html" class="">Polski</a></div></div></div>
+    </div>
+    <div style="margin-top:44px">
+      <h4 style="color:#fff;font-size:14px;margin-bottom:14px">Contact</h4>
+      <ul class="fcontact" style="display:flex;gap:32px;flex-wrap:wrap;list-style:none">
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="M2 6l10 7 10-7"/></svg><a href="mailto:info@gbat.ai">info@gbat.ai</a></li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.9v3a2 2 0 01-2.2 2 19.8 19.8 0 01-8.6-3.1 19.5 19.5 0 01-6-6A19.8 19.8 0 012.1 4.2 2 2 0 014.1 2h3a2 2 0 012 1.7c.1.9.4 1.8.7 2.7a2 2 0 01-.5 2.1L8 9.8a16 16 0 006 6l1.3-1.3a2 2 0 012.1-.4c.9.3 1.8.6 2.7.7a2 2 0 011.7 2z"/></svg><a href="tel:+85246812720">+852 6840 8183</a></li>
+      </ul>
+    </div>
+    <div class="legal">
+      <span>&copy;Bay Technologies Limited. Tous droits réservés.</span>
+    </div>
+  </div>
+</footer>
+<script>
+  const h=document.getElementById('hdr');
+  addEventListener('scroll',()=>h.classList.toggle('scrolled',scrollY>80),{passive:true});
+  const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.12});
+  document.querySelectorAll('.rv').forEach(el=>io.observe(el));
+  setTimeout(()=>document.querySelectorAll('.rv').forEach(el=>el.classList.add('in')),2500);
+</script>
+</body>
+</html>

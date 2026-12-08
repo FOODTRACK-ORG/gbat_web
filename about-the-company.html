@@ -9,7 +9,7 @@
 <link rel="icon" type="image/png" sizes="16x16" href="assets/favicon-16.png">
 <link rel="apple-touch-icon" sizes="180x180" href="assets/favicon-180.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700&family=Sora:wght@600;700;800&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700&family=Sora:wght@600;700;800&family=Playfair+Display:ital,wght@1,700&display=swap" rel="stylesheet">
 <style>
   /* Asset base — all images are Bay Technologies' own, from the current site */
   :root{
@@ -326,7 +326,7 @@
     .nav-burger{display:flex}
     header .wrap{position:relative}
     nav{display:none;position:absolute;top:100%;left:0;right:0;flex-direction:column;gap:0;background:#fff;padding:8px 32px 26px;border-top:1px solid var(--line);box-shadow:0 20px 40px -24px rgba(14,26,58,.3);max-height:calc(100vh - 70px);overflow-y:auto}
-    #navToggle:checked ~ nav{display:flex}
+    #navToggle:checked ~ .nav-group nav{display:flex}
     nav .dd{width:100%;border-bottom:1px solid var(--line)}
     nav .dd:last-child{border-bottom:none}
     nav a.top,nav .dd .top{width:100%;padding:16px 0;font-weight:500}
@@ -391,6 +391,17 @@
   .page-hero .kicker{animation-delay:.05s}
   .page-hero h1{animation-delay:.15s}
   .page-hero .lead{animation-delay:.3s}
+
+  /* Team origin logos */
+  .to-kicker{display:flex;align-items:center;justify-content:center;gap:10px;color:var(--blue-deep);font-family:var(--font-display);font-size:12.5px;font-weight:700;letter-spacing:.16em;text-transform:uppercase}
+  .to-kicker::before{content:"";width:22px;height:1px;background:var(--blue-deep)}
+  .to-headline{text-align:center;font-family:'Playfair Display',Georgia,serif;font-style:italic;font-weight:700;font-size:clamp(32px,4.4vw,56px);color:var(--navy);margin-top:14px}
+  .origin-logos{display:flex;align-items:center;justify-content:center;flex-wrap:wrap;gap:48px 64px;margin-top:64px}
+  .origin-logo{display:block;width:auto;object-fit:contain;filter:grayscale(100%);opacity:.6;transition:transform .3s var(--ease),opacity .3s,filter .3s}
+  .origin-logo:hover{transform:translateY(-4px);opacity:1;filter:grayscale(0%)}
+  .origin-logo.crest{height:52px}
+  .origin-logo.word{height:34px}
+  @media(max-width:640px){.origin-logos{gap:28px 32px;margin-top:40px}.origin-logo.crest{height:40px}.origin-logo.word{height:26px}}
 </style>
 </head>
 <body>
@@ -402,14 +413,14 @@
     <nav>
       <div class="dd"><a href="index.html" class="top">Home</a></div>
       <div class="dd"><span class="top active">About <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M6 9l6 6 6-6"/></svg></span><div class="dd-menu"><a href="about-the-company.html" class=cur>Company</a><a href="partners.html">Partners</a><a href="sustainability.html">Sustainability</a></div></div>
-      <div class="dd"><span class="top">Products and Solutions <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M6 9l6 6 6-6"/></svg></span><div class="dd-menu"><a href="foodtrack.html">FoodTrack - Eat Healthy</a><a href="intelligent-education.html">Intelligent Education</a></div></div>
+      <div class="dd"><span class="top">Products and Solutions <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M6 9l6 6 6-6"/></svg></span><div class="dd-menu"><a href="foodtrack.html">Xinera (FoodTrack)</a><a href="intelligent-education.html">Intelligent Education</a></div></div>
       <div class="dd"><span class="top">Case Studies <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M6 9l6 6 6-6"/></svg></span><div class="dd-menu"><a href="digital-campus.html">Digital Campus for Public University</a><a href="community-engagement-with-foodtrack.html">Community Engagement with Foodtrack</a><a href="learning-evaluation-management-system.html">Learning & Evaluation Management System</a></div></div>
       <div class="dd"><a href="blog.html" class="top">Blog</a></div>
           <div class="dd"><a href="contact.html" class="top">Contact</a></div>
     </nav>
     <div class="lang-dd">
       <button type="button" class="lang-top" aria-label="Language"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M3 12h18"/><path d="M12 3c2.6 2.6 4 6 4 9s-1.4 6.4-4 9c-2.6-2.6-4-6-4-9s1.4-6.4 4-9z"/></svg></button>
-      <div class="lang-menu"><a href="index.html" class="">English</a><a href="home-tc.html" class="">繁體中文</a><a href="home-tc-1.html" class="">简体中文</a><a href="home-es.html" class="">Español</a><a href="home-fr.html" class="">Français</a><a href="home-ja.html" class="">日本語</a><a href="home-ko.html" class="">한국어</a><a href="home-pl.html" class="">Polski</a></div></div>
+      <div class="lang-menu"><a href="about-the-company.html" class="on">English</a><a href="about-the-company-tc.html" class="">繁體中文</a><a href="about-the-company-tc-1.html" class="">简体中文</a><a href="about-the-company-es.html" class="">Español</a><a href="about-the-company-fr.html" class="">Français</a><a href="about-the-company-ja.html" class="">日本語</a><a href="about-the-company-ko.html" class="">한국어</a><a href="about-the-company-pl.html" class="">Polski</a></div></div>
     </div>
     <label for="navToggle" class="nav-burger" aria-label="Menu"><span></span><span></span><span></span></label>
   </div>
@@ -458,18 +469,35 @@
   </div>
 </section>
 
+<section class="sec soft team-origin">
+  <div class="wrap">
+    <div class="rv">
+      <span class="to-kicker">Where our team is from</span>
+      <h2 class="to-headline">Built by the best.</h2>
+    </div>
+    <div class="origin-logos rv" aria-label="Universities and companies our team has worked with">
+      <img class="origin-logo crest" src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c3/Coat_of_Arms_of_the_University_of_Cambridge.svg/250px-Coat_of_Arms_of_the_University_of_Cambridge.svg.png" alt="University of Cambridge">
+      <img class="origin-logo word" src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/58/Uber_logo_2018.svg/250px-Uber_logo_2018.svg.png" alt="Uber">
+      <img class="origin-logo word" src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/73/Citi_logo_March_2023.svg/250px-Citi_logo_March_2023.svg.png" alt="Citi">
+      <img class="origin-logo word" src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/6a/Tencent_logo_2017.svg/250px-Tencent_logo_2017.svg.png" alt="Tencent">
+      <img class="origin-logo crest" src="https://upload.wikimedia.org/wikipedia/en/thumb/8/85/Hong_Kong_University_of_Science_and_Technology_symbol.svg/250px-Hong_Kong_University_of_Science_and_Technology_symbol.svg.png" alt="The Hong Kong University of Science and Technology">
+      <img class="origin-logo word" src="https://upload.wikimedia.org/wikipedia/en/thumb/9/9e/PolyU_Logo_with_wordmark.svg/250px-PolyU_Logo_with_wordmark.svg.png" alt="The Hong Kong Polytechnic University">
+    </div>
+  </div>
+</section>
+
 </main>
 <footer>
   <div class="wrap">
     <div class="fgrid">
       <div>
         <span class="flogo"><img src="https://images.squarespace-cdn.com/content/v1/660d44d648e27710d1f2132a/7dcf297a-5ffa-45eb-859d-a3f3f63d08e5/website-logo-large.png?format=500w" alt="Bay Technologies"></span>
-        <p style="color:#A5B0C8;font-size:14px;margin-top:18px;max-width:260px">Empower Wellness &amp; Education with AI, Big Data &amp; IoT.</p>
+        <p style="color:#A5B0C8;font-size:14px;margin-top:18px;max-width:260px">Technology for Human Potential</p>
       </div>
       <div><h4>About</h4><ul><li><a href="about-the-company.html">Company</a></li><li><a href="partners.html">Partners</a></li><li><a href="sustainability.html">Sustainability</a></li></ul></div>
-      <div><h4>Products and Solutions</h4><ul><li><a href="foodtrack.html">FoodTrack - Eat Healthy</a></li><li><a href="intelligent-education.html">Intelligent Education</a></li></ul></div>
+      <div><h4>Products and Solutions</h4><ul><li><a href="foodtrack.html">Xinera (FoodTrack)</a></li><li><a href="intelligent-education.html">Intelligent Education</a></li></ul></div>
       <div><h4>Case Studies</h4><ul><li><a href="digital-campus.html">Digital Campus for Public University</a></li><li><a href="community-engagement-with-foodtrack.html">Community Engagement with Foodtrack</a></li><li><a href="learning-evaluation-management-system.html">Learning &amp; Evaluation Management System</a></li></ul></div>
-      <div><h4>Language</h4><div class="footer-lang-dd"><button type="button" class="footer-lang-top"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M3 12h18"/><path d="M12 3c2.6 2.6 4 6 4 9s-1.4 6.4-4 9c-2.6-2.6-4-6-4-9s1.4-6.4 4-9z"/></svg><span>English</span><svg class="chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M6 9l6 6 6-6"/></svg></button><div class="footer-lang-menu"><a href="index.html" class="">English</a><a href="home-tc.html" class="">繁體中文</a><a href="home-tc-1.html" class="">简体中文</a><a href="home-es.html" class="">Español</a><a href="home-fr.html" class="">Français</a><a href="home-ja.html" class="">日本語</a><a href="home-ko.html" class="">한국어</a><a href="home-pl.html" class="">Polski</a></div></div></div>
+      <div><h4>Language</h4><div class="footer-lang-dd"><button type="button" class="footer-lang-top"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M3 12h18"/><path d="M12 3c2.6 2.6 4 6 4 9s-1.4 6.4-4 9c-2.6-2.6-4-6-4-9s1.4-6.4 4-9z"/></svg><span>English</span><svg class="chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M6 9l6 6 6-6"/></svg></button><div class="footer-lang-menu"><a href="about-the-company.html" class="on">English</a><a href="about-the-company-tc.html" class="">繁體中文</a><a href="about-the-company-tc-1.html" class="">简体中文</a><a href="about-the-company-es.html" class="">Español</a><a href="about-the-company-fr.html" class="">Français</a><a href="about-the-company-ja.html" class="">日本語</a><a href="about-the-company-ko.html" class="">한국어</a><a href="about-the-company-pl.html" class="">Polski</a></div></div></div>
     </div>
     <div style="margin-top:44px">
       <h4 style="color:#fff;font-size:14px;margin-bottom:14px">Contact</h4>

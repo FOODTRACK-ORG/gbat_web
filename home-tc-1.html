@@ -80,7 +80,7 @@
   .welcome{padding:130px 0 120px}
   .welcome-title{font-size:clamp(34px,4.4vw,58px);font-weight:700;letter-spacing:-.02em;line-height:1.1;max-width:980px;margin-bottom:56px}
   .welcome-title span{color:var(--blue)}
-  .welcome-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:72px;align-items:center}
+  .welcome-grid{display:grid;grid-template-columns:1fr 1.2fr;gap:72px;align-items:center}
   .welcome-grid p{font-size:18px}
   .partners{margin-top:44px;padding-top:32px;border-top:1px solid var(--line)}
   .partners small{display:block;font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);font-weight:500;margin-bottom:20px}
@@ -409,7 +409,7 @@
     .nav-burger{display:flex}
     header .wrap{position:relative}
     nav{display:none;position:absolute;top:100%;left:0;right:0;flex-direction:column;gap:0;background:#fff;padding:8px 32px 26px;border-top:1px solid var(--line);box-shadow:0 20px 40px -24px rgba(14,26,58,.3);max-height:calc(100vh - 70px);overflow-y:auto}
-    #navToggle:checked ~ nav{display:flex}
+    #navToggle:checked ~ .nav-group nav{display:flex}
     nav .dd{width:100%;border-bottom:1px solid var(--line)}
     nav .dd:last-child{border-bottom:none}
     nav a.top,nav .dd .top{width:100%;padding:16px 0;font-weight:500}
@@ -569,15 +569,15 @@
 <header id="hdr">
   <div class="wrap">
     <input type="checkbox" id="navToggle" class="nav-toggle">
-    <a href="index.html" class="logo"><img src="https://images.squarespace-cdn.com/content/v1/660d44d648e27710d1f2132a/bec3cc64-1075-447d-bcb8-21aac0853b69/website-logo-large.png?format=500w" alt="Bay Technologies 湾区部落科技有限公司"></a>
+    <a href="home-tc-1.html" class="logo"><img src="https://images.squarespace-cdn.com/content/v1/660d44d648e27710d1f2132a/bec3cc64-1075-447d-bcb8-21aac0853b69/website-logo-large.png?format=500w" alt="Bay Technologies 湾区部落科技有限公司"></a>
     <div class="nav-group">
     <nav>
-      <div class="dd"><a href="index.html" class="top active">首页</a></div>
-      <div class="dd"><span class="top">关于我们 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M6 9l6 6 6-6"/></svg></span><div class="dd-menu"><a href="about-the-company.html">公司</a><a href="partners.html">合作伙伴</a><a href="sustainability.html">可持续发展</a></div></div>
-      <div class="dd"><span class="top">产品与解决方案 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M6 9l6 6 6-6"/></svg></span><div class="dd-menu"><a href="foodtrack.html">FoodTrack - 健康饮食</a><a href="intelligent-education.html">智慧教育</a></div></div>
-      <div class="dd"><span class="top">案例研究 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M6 9l6 6 6-6"/></svg></span><div class="dd-menu"><a href="digital-campus.html">公立大学数字校园</a><a href="community-engagement-with-foodtrack.html">FoodTrack社区参与</a><a href="learning-evaluation-management-system.html">学习与评估管理系统</a></div></div>
-      <div class="dd"><a href="blog.html" class="top">博客</a></div>
-          <div class="dd"><a href="contact.html" class="top">联系我们</a></div>
+      <div class="dd"><a href="home-tc-1.html" class="top active">首页</a></div>
+      <div class="dd"><span class="top">关于我们 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M6 9l6 6 6-6"/></svg></span><div class="dd-menu"><a href="about-the-company-tc-1.html">公司</a><a href="partners-tc-1.html">合作伙伴</a><a href="sustainability-tc-1.html">可持续发展</a></div></div>
+      <div class="dd"><span class="top">产品与解决方案 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M6 9l6 6 6-6"/></svg></span><div class="dd-menu"><a href="foodtrack-tc-1.html">Xinera (FoodTrack)</a><a href="intelligent-education-tc-1.html">智慧教育</a></div></div>
+      <div class="dd"><span class="top">案例研究 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M6 9l6 6 6-6"/></svg></span><div class="dd-menu"><a href="digital-campus-tc-1.html">公立大学数字校园</a><a href="community-engagement-with-foodtrack-tc-1.html">FoodTrack社区参与</a><a href="learning-evaluation-management-system-tc-1.html">学习与评估管理系统</a></div></div>
+      <div class="dd"><a href="blog-tc-1.html" class="top">博客</a></div>
+          <div class="dd"><a href="contact-tc-1.html" class="top">联系我们</a></div>
     </nav>
     <div class="lang-dd">
       <button type="button" class="lang-top" aria-label="语言"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M3 12h18"/><path d="M12 3c2.6 2.6 4 6 4 9s-1.4 6.4-4 9c-2.6-2.6-4-6-4-9s1.4-6.4 4-9z"/></svg></button>
@@ -599,7 +599,7 @@
       <p class="hero-sub">通过两大旗舰产品线，我们正在重塑健康管理与教育。</p>
       <div class="hero-ctas">
         <a href="#solutions" class="btn">探索我们的解决方案 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
-        <a href="contact.html" class="btn btn-outline">联系我们的专家</a>
+        <a href="contact-tc-1.html" class="btn btn-outline">联系我们的专家</a>
       </div>
     </div>
     <div class="award">
@@ -622,7 +622,7 @@
           <small>战略支持</small>
           <div class="partner-row">
             <img src="https://images.squarespace-cdn.com/content/v1/660d44d648e27710d1f2132a/a203c829-dbda-48a0-9589-d04b898ed167/HKSTP_PartnerLogo_EN_DeepBlue_RGB.png?format=500w" alt="HKSTP 合作伙伴">
-            <img src="https://images.squarespace-cdn.com/content/v1/660d44d648e27710d1f2132a/ee4f0a90-3741-494d-b956-86ad246e9f5a/PEP_PolyUTech+logo+810x580.jpg?format=500w" alt="PolyVentures——香港理工大学创业计划" style="height:64px">
+            <img src="assets/partners/polyventures.png" alt="PolyVentures——香港理工大学创业计划" style="height:64px">
             <img src="https://images.squarespace-cdn.com/content/v1/660d44d648e27710d1f2132a/a5f1bed1-9568-42cb-8059-436ecd540980/aws-activate.webp?format=500w" alt="AWS Activate" style="height:40px">
           </div>
         </div>
@@ -636,7 +636,7 @@
           </div>
         </div>
       </div>
-      <div class="photo media rv">
+      <div class="photo media rv" style="aspect-ratio:1000/661">
         <img src="https://images.squarespace-cdn.com/content/v1/660d44d648e27710d1f2132a/7832ce78-68a2-4742-832b-7a70d44c9d25/Awards+from+Hong+Kong+PolyU+-+a+top+research+institute?format=1000w" alt="来自香港理工大学的奖项">
       </div>
     </div>
@@ -757,7 +757,7 @@
           <div><h4>个性化学习路径</h4><p>诊断每位学生的知识薄弱点，量身定制后续学习内容。</p></div>
         </div>
       </div>
-      <div style="margin-top:34px"><a href="contact.html" class="btn">联系我们预约演示 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div>
+      <div style="margin-top:34px"><a href="contact-tc-1.html" class="btn">联系我们预约演示 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div>
     </div>
     <div class="media rv">
       <figure class="bt-dash" aria-label="动态校园仪表盘：人工智能追踪知识点掌握情况，标记薄弱环节，从错题本生成练习，匹配代课教师，并追踪家长通知的阅读情况">
@@ -792,7 +792,7 @@
           <path d="M140 44v386" stroke="var(--bt-line)"/>
           <rect x="24" y="60" width="24" height="24" rx="7" fill="var(--bt-blue)"/>
           <path d="M36 65l1.7 5 5 1.7-5 1.7-1.7 5-1.7-5-5-1.7 5-1.7z" fill="#fff"/>
-          <text x="56" y="77" font-size="13" font-weight="700" fill="var(--bt-navy)">家掌通 <tspan font-size="10" fill="var(--bt-muted)" font-weight="600">K12</tspan></text>
+          <text x="56" y="77" font-size="8" font-weight="700" fill="var(--bt-navy)" textLength="84" lengthAdjust="spacingAndGlyphs">Intelligent Campus Platform</text>
           <g font-size="10.5" font-weight="500" fill="var(--bt-text)">
             <rect x="28" y="112" width="10" height="10" rx="3" fill="none" stroke="var(--bt-muted)" stroke-width="1.5"/><text x="45" y="121">校园</text>
             <rect x="28" y="142" width="10" height="10" rx="3" fill="none" stroke="var(--bt-muted)" stroke-width="1.5"/><text x="45" y="151">教学</text>
@@ -942,7 +942,7 @@
       <span class="kicker">工作原理</span>
       <h2>技术能力</h2>
       <p>我们能为您的业务带来什么。</p>
-      <div style="margin-top:34px"><a href="contact.html" class="btn">联系我们的专家 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div>
+      <div style="margin-top:34px"><a href="contact-tc-1.html" class="btn">联系我们的专家 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div>
     </div>
     <div class="tt rv" style="flex:1 1 480px;min-width:0;margin-left:24px;margin-right:24px;padding:0;background:transparent">
       <div class="tt-wrap" style="max-width:none;padding:0;margin:0">
@@ -1024,11 +1024,11 @@
     <div class="fgrid">
       <div>
         <span class="flogo"><img src="https://images.squarespace-cdn.com/content/v1/660d44d648e27710d1f2132a/7dcf297a-5ffa-45eb-859d-a3f3f63d08e5/website-logo-large.png?format=500w" alt="Bay Technologies"></span>
-        <p style="color:#A5B0C8;font-size:14px;margin-top:18px;max-width:260px">Empower Wellness &amp; Education with AI, Big Data &amp; IoT.</p>
+        <p style="color:#A5B0C8;font-size:14px;margin-top:18px;max-width:260px">Technology for Human Potential</p>
       </div>
-      <div><h4>关于我们</h4><ul><li><a href="about-the-company.html">公司</a></li><li><a href="partners.html">合作伙伴</a></li><li><a href="sustainability.html">可持续发展</a></li></ul></div>
-      <div><h4>产品与解决方案</h4><ul><li><a href="foodtrack.html">FoodTrack - 健康饮食</a></li><li><a href="intelligent-education.html">智慧教育</a></li></ul></div>
-      <div><h4>案例研究</h4><ul><li><a href="digital-campus.html">公立大学数字校园</a></li><li><a href="community-engagement-with-foodtrack.html">FoodTrack社区参与</a></li><li><a href="learning-evaluation-management-system.html">学习与评估管理系统</a></li></ul></div>
+      <div><h4>关于我们</h4><ul><li><a href="about-the-company-tc-1.html">公司</a></li><li><a href="partners-tc-1.html">合作伙伴</a></li><li><a href="sustainability-tc-1.html">可持续发展</a></li></ul></div>
+      <div><h4>产品与解决方案</h4><ul><li><a href="foodtrack-tc-1.html">Xinera (FoodTrack)</a></li><li><a href="intelligent-education-tc-1.html">智慧教育</a></li></ul></div>
+      <div><h4>案例研究</h4><ul><li><a href="digital-campus-tc-1.html">公立大学数字校园</a></li><li><a href="community-engagement-with-foodtrack-tc-1.html">FoodTrack社区参与</a></li><li><a href="learning-evaluation-management-system-tc-1.html">学习与评估管理系统</a></li></ul></div>
       <div><h4>语言</h4><div class="footer-lang-dd"><button type="button" class="footer-lang-top"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M3 12h18"/><path d="M12 3c2.6 2.6 4 6 4 9s-1.4 6.4-4 9c-2.6-2.6-4-6-4-9s1.4-6.4 4-9z"/></svg><span>简体中文</span><svg class="chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M6 9l6 6 6-6"/></svg></button><div class="footer-lang-menu"><a href="index.html" class="">English</a><a href="home-tc.html" class="">繁體中文</a><a href="home-tc-1.html" class="on">简体中文</a><a href="home-es.html" class="">Español</a><a href="home-fr.html" class="">Français</a><a href="home-ja.html" class="">日本語</a><a href="home-ko.html" class="">한국어</a><a href="home-pl.html" class="">Polski</a></div></div></div>
     </div>
     <div style="margin-top:44px">
