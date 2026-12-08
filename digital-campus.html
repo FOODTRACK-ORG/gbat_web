@@ -196,17 +196,20 @@
     .logo img{height:36px}
     .sec,.welcome{padding:76px 0}
     .snapshot{padding:110px 0 130px}
-    .page-hero{padding:110px 0 40px}
+    .page-hero{min-height:320px;padding:100px 0 60px}
+    .page-hero.plain{min-height:280px}
     .asia-points{grid-template-columns:1fr}
     .fgrid{grid-template-columns:1fr}
   }
 
   /* ===== Sub-page components ===== */
-  .page-hero{position:relative;min-height:0;display:block;color:var(--navy);overflow:hidden;background:var(--cream);padding:168px 0 64px}
+  .page-hero{position:relative;min-height:440px;display:flex;align-items:flex-end;color:#fff;overflow:hidden;background:#1b2b52;padding:140px 0 120px}
+  .page-hero .hero-bg{position:absolute;inset:0;background-size:cover;background-position:center}
+  .page-hero::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(10,20,48,.35) 0%,rgba(10,20,48,.82) 100%)}
   .page-hero .wrap{position:relative;z-index:2;width:100%}
-  .page-hero .kicker{font-family:var(--font-display);font-size:12px;font-weight:700;letter-spacing:.18em;text-transform:uppercase;color:var(--navy);opacity:.55}
-  .page-hero h1{font-family:'Archivo Black','Sora',sans-serif;font-weight:400;font-size:clamp(34px,5.2vw,64px);max-width:920px;line-height:1.05;letter-spacing:-.01em;color:var(--navy)}
-  .page-hero .lead{color:var(--body);font-size:18px;max-width:680px;margin-top:20px;font-weight:300}
+  .page-hero .kicker{color:#A9C1FF}
+  .page-hero h1{font-size:clamp(34px,4.4vw,56px);max-width:900px;line-height:1.1;letter-spacing:-.02em}
+  .page-hero .lead{color:rgba(255,255,255,.85);font-size:19px;max-width:720px;margin-top:20px}
   .page-hero.plain{background:linear-gradient(135deg,#3E68E0 0%,#5B84F5 55%,#7C9CFA 100%);min-height:360px}
   .page-hero.plain::after{background:radial-gradient(700px 300px at 85% 0%,rgba(255,255,255,.18),transparent 70%)}
 
@@ -499,6 +502,7 @@
 </header>
 <main>
 <section class="page-hero">
+  <div class="hero-bg" style="background-image:url('https://images.squarespace-cdn.com/content/v1/660d44d648e27710d1f2132a/e9586b15-5a30-4009-a630-681655774f29/university+campus.png?format=2500w')"></div>
   <div class="wrap">
     <span class="kicker">Case Study</span>
     <h1>Helping a public university bring campus life into one app</h1>
