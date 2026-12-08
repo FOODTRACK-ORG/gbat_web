@@ -81,6 +81,16 @@
   .on-blue .prose li strong{color:#fff}
   .feature-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:20px 48px;margin-top:8px}
   @media(max-width:800px){.feature-grid{grid-template-columns:1fr}}
+  .exp-list{margin-top:16px;border-top:1px solid var(--line)}
+  .exp-row{position:relative;padding:32px 6px;border-bottom:1px solid var(--line);cursor:pointer;outline:none}
+  .exp-row:hover,.exp-row:focus{background:rgba(14,26,58,.025)}
+  .exp-stack{display:grid}
+  .exp-stack h3,.exp-stack p{grid-area:1/1;transition:opacity .35s var(--ease),transform .35s var(--ease)}
+  .exp-stack h3{font-size:clamp(21px,2.4vw,28px);font-weight:600;color:var(--navy);opacity:1;transform:translateY(0)}
+  .exp-stack p{opacity:0;transform:translateY(10px);font-size:16px;align-self:center;max-width:620px}
+  .exp-row:hover .exp-stack h3,.exp-row:focus .exp-stack h3{opacity:0;transform:translateY(-10px)}
+  .exp-row:hover .exp-stack p,.exp-row:focus .exp-stack p{opacity:1;transform:translateY(0)}
+  @media(max-width:640px){.exp-row{padding:24px 4px}}
   .feature-grid > div{padding:26px;border-radius:var(--r);background:var(--soft);border:1px solid var(--line)}
   .feature-grid h3{margin-top:0}
   .on-blue{background:var(--blue);color:#fff}
@@ -197,6 +207,22 @@
   .page-hero .kicker{animation-delay:.05s}
   .page-hero h1{animation-delay:.15s}
   .page-hero .lead{animation-delay:.3s}
+
+  /* Floating contact */
+  .fc-toggle{position:absolute;opacity:0;pointer-events:none}
+  .float-contact{position:fixed;right:28px;bottom:28px;z-index:90;display:flex;flex-direction:column;align-items:flex-end;gap:12px}
+  .fc-main{width:58px;height:58px;border-radius:50%;background:var(--navy);color:#fff;border:0;display:grid;place-items:center;box-shadow:0 14px 30px -10px rgba(11,31,63,.55);cursor:pointer;position:relative;transition:transform .25s}
+  .fc-main:hover{transform:translateY(-2px)}
+  .fc-main svg{width:23px;height:23px;position:absolute;transition:opacity .25s,transform .25s}
+  .fc-main .ic-close{opacity:0;transform:rotate(-45deg) scale(.6)}
+  .fc-toggle:checked ~ .float-contact .fc-main .ic-phone{opacity:0;transform:rotate(45deg) scale(.6)}
+  .fc-toggle:checked ~ .float-contact .fc-main .ic-close{opacity:1;transform:rotate(0) scale(1)}
+  .fc-options{display:flex;flex-direction:column;align-items:flex-end;gap:10px;opacity:0;pointer-events:none;transform:translateY(10px) scale(.95);transition:opacity .25s,transform .25s}
+  .fc-toggle:checked ~ .float-contact .fc-options{opacity:1;pointer-events:auto;transform:translateY(0) scale(1)}
+  .fc-opt{display:flex;align-items:center;gap:8px;background:#fff;color:var(--navy);padding:10px 18px;border-radius:999px;box-shadow:0 10px 24px -12px rgba(11,31,63,.4);font-size:13px;font-weight:600;white-space:nowrap}
+  .fc-opt svg{width:16px;height:16px;flex:none}
+  .fc-opt:hover{background:var(--blue);color:#fff}
+  @media(max-width:640px){.float-contact{right:18px;bottom:18px}.fc-main{width:50px;height:50px}.fc-main svg{width:20px;height:20px}}
 </style>
 </head>
 <body>
@@ -223,7 +249,7 @@
 </header>
 <main>
 <section class="page-hero">
-  <div class="hero-bg" style="background-image:url('https://images.pexels.com/photos/4144038/pexels-photo-4144038.jpeg?auto=compress&cs=tinysrgb&w=2500')"></div>
+  <div class="hero-bg" style="background-image:url('assets/intelligent-education/lems-banner.jpg')"></div>
   <div class="wrap">
     <span class="kicker">Case Study</span>
     <h1>Learning &amp; Evaluation Management System (LEMS)</h1>
@@ -231,9 +257,13 @@
 </section>
 
 <section class="sec">
+  <div class="wrap split" style="align-items:start">
+    <div class="photo media rv"><img src="assets/intelligent-education/lems-article-page.png" alt="Educational Information Technology journal coverage of Zhongshan's data-driven education governance program"></div>
+    <div class="prose rv">
+      <p class="intro-lead" style="margin-top:0">Bay Technologies partnered with a large public primary school in Southern China to build a cloud-native Learning &amp; Evaluation Management System that puts China's education evaluation reform policy, "Deepening Reform of Education Evaluation in the New Era," into daily teacher practice — serving about <strong>2,900 students</strong> and <strong>120+ teachers</strong>. The system replaces score-centric assessment with a "5 + 2" whole-child model (moral, intellectual, physical, aesthetic, labor) and records process evidence and outcomes in longitudinal learner profiles.</p>
+    </div>
+  </div>
   <div class="wrap">
-    <p class="intro-lead rv">Bay Technologies partnered with a large public primary school in Southern China to build a cloud-native Learning &amp; Evaluation Management System that puts China's education evaluation reform policy, "Deepening Reform of Education Evaluation in the New Era," into daily teacher practice — serving about <strong>2,900 students</strong> and <strong>120+ teachers</strong>. The system replaces score-centric assessment with a "5 + 2" whole-child model (moral, intellectual, physical, aesthetic, labor) and records process evidence and outcomes in longitudinal learner profiles.</p>
-    <p class="rv" style="max-width:880px;margin-top:16px">Running on Spring Cloud microservices with strict data governance, the platform unifies course, assessment, behavior, arts/sports/labor, counseling, and family-engagement data — changing classroom practice while delivering measurable operational efficiency.</p>
     <h2 class="rv" style="font-size:22px;margin-top:56px">At a Glance</h2>
     <div class="cs-glance rv">
       <div><small>Client</small><p>A large public primary school in Southern China</p></div>
@@ -272,13 +302,13 @@
   <div class="wrap">
     <span class="kicker rv">Solution</span>
     <h2 class="rv" style="margin-bottom:36px">What We Delivered</h2>
-    <div class="feature-grid prose">
-      <div class="rv"><h3>Holistic Evaluation &amp; e-Portfolios</h3><p>Rubrics, evidence uploads, annotations, and self/peer/parent inputs.</p></div>
-      <div class="rv"><h3>Course &amp; Assessment Management</h3><p>Participation tracking, formative checks, standards-aligned exams, multi-subject reports.</p></div>
-      <div class="rv"><h3>Character &amp; Well-being Modules</h3><p>Conduct logs, behavior recognition, role-based counseling notes, support plans.</p></div>
-      <div class="rv"><h3>Arts, Sports &amp; Labor Education</h3><p>Skill progression, scheduling, reflective journals, community-service capture.</p></div>
-      <div class="rv"><h3>"Talent Arena" (Challenge &amp; Defend)</h3><p>Campus-wide showcases and skill challenges that build culture and motivation.</p></div>
-      <div class="rv"><h3>Data Governance &amp; Reporting</h3><p>Unified data model, export services, cross-school exchange.</p></div>
+    <div class="exp-list">
+      <div class="exp-row rv" tabindex="0"><div class="exp-stack"><h3>Holistic Evaluation &amp; e-Portfolios</h3><p>Rubrics, evidence uploads, annotations, and self/peer/parent inputs.</p></div></div>
+      <div class="exp-row rv" tabindex="0"><div class="exp-stack"><h3>Course &amp; Assessment Management</h3><p>Participation tracking, formative checks, standards-aligned exams, multi-subject reports.</p></div></div>
+      <div class="exp-row rv" tabindex="0"><div class="exp-stack"><h3>Character &amp; Well-being Modules</h3><p>Conduct logs, behavior recognition, role-based counseling notes, support plans.</p></div></div>
+      <div class="exp-row rv" tabindex="0"><div class="exp-stack"><h3>Arts, Sports &amp; Labor Education</h3><p>Skill progression, scheduling, reflective journals, community-service capture.</p></div></div>
+      <div class="exp-row rv" tabindex="0"><div class="exp-stack"><h3>"Talent Arena" (Challenge &amp; Defend)</h3><p>Campus-wide showcases and skill challenges that build culture and motivation.</p></div></div>
+      <div class="exp-row rv" tabindex="0"><div class="exp-stack"><h3>Data Governance &amp; Reporting</h3><p>Unified data model, export services, cross-school exchange.</p></div></div>
     </div>
   </div>
 </section>
@@ -332,10 +362,6 @@
 </section>
 
 </main>
-<section class="cta-band"><div class="wrap"><div class="cta-box">
-  <div><h2>Talk to our expert</h2><p>Our team collaborates closely with clients in the education and health industries to design bespoke solutions.</p></div>
-  <a href="contact.html" class="btn">Contact us <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
-</div></div></section>
 <footer>
   <div class="wrap">
     <div class="fgrid">
@@ -387,5 +413,16 @@
     cio.observe(el);
   });
 </script>
+<input type="checkbox" id="fcToggle" class="fc-toggle">
+<div class="float-contact">
+  <label for="fcToggle" class="fc-main" aria-label="Contact us">
+    <svg class="ic-phone" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.9v3a2 2 0 01-2.2 2 19.8 19.8 0 01-8.6-3.1 19.5 19.5 0 01-6-6A19.8 19.8 0 012.1 4.2 2 2 0 014.1 2h3a2 2 0 012 1.7c.1.9.4 1.8.7 2.7a2 2 0 01-.5 2.1L8 9.8a16 16 0 006 6l1.3-1.3a2 2 0 012.1-.4c.9.3 1.8.6 2.7.7a2 2 0 011.7 2z"/></svg>
+    <svg class="ic-close" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 6L6 18M6 6l12 12"/></svg>
+  </label>
+  <div class="fc-options">
+    <a class="fc-opt" href="tel:+85246812720"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.9v3a2 2 0 01-2.2 2 19.8 19.8 0 01-8.6-3.1 19.5 19.5 0 01-6-6A19.8 19.8 0 012.1 4.2 2 2 0 014.1 2h3a2 2 0 012 1.7c.1.9.4 1.8.7 2.7a2 2 0 01-.5 2.1L8 9.8a16 16 0 006 6l1.3-1.3a2 2 0 012.1-.4c.9.3 1.8.6 2.7.7a2 2 0 011.7 2z"/></svg><span>Call us</span></a>
+    <a class="fc-opt" href="mailto:info@gbat.ai"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="M2 6l10 7 10-7"/></svg><span>Email us</span></a>
+  </div>
+</div>
 </body>
 </html>

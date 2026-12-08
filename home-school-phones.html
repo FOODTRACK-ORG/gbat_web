@@ -1,0 +1,133 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Home-School Co-Education — phone screens</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@500;600;700;800&family=Sora:wght@700;800&display=swap" rel="stylesheet">
+<style>
+html,body{margin:0;height:100%;overflow:hidden;background:transparent;font-family:'Plus Jakarta Sans',system-ui,sans-serif}
+.stage{position:absolute;inset:0}
+.phone-wrap{position:absolute;opacity:0;animation:phoneIn .85s cubic-bezier(.22,.9,.32,1) forwards}
+.phone{position:relative;width:33.79vw;height:68.97vw;border-radius:5.86vw;background:#0E1A3A;padding:1.38vw;box-sizing:border-box;box-shadow:0 3.45vw 6.9vw rgba(14,26,58,.22);animation:phoneFloat 6.5s ease-in-out infinite}
+.phone-wrap:hover .phone{animation:none;transform:translateY(-1.6vw) rotate(var(--r,0deg)) scale(1.03);transition:transform .4s cubic-bezier(.22,.9,.32,1)}
+.screen{height:100%;border-radius:4.66vw;background:#fff;overflow:hidden;display:flex;flex-direction:column}
+.notch{height:3.79vw;display:flex;justify-content:center;align-items:center;flex:none}
+.notch span{width:10vw;height:2.59vw;border-radius:1.38vw;background:#0E1A3A}
+.title{padding:1.03vw 1.72vw 0;font-size:2.41vw;font-weight:800;font-family:'Sora',sans-serif;color:#0E1A3A}
+.body-p{padding:1.38vw 1.72vw;display:flex;flex-direction:column;gap:1.03vw}
+.row{display:flex;align-items:center;gap:1.38vw;background:#F6F8FD;border-radius:2.07vw;padding:1.38vw}
+.row.flat{background:#F6F8FD}
+.ic{flex:none;width:4.48vw;height:4.48vw;border-radius:1.38vw;display:grid;place-items:center}
+.ic svg{width:2.41vw;height:2.41vw;display:block}
+.t1{font-size:1.72vw;font-weight:800;color:#0E1A3A;line-height:1.3}
+.t2{font-size:1.55vw;color:#6B7280;margin-top:.17vw;line-height:1.3}
+.card{background:#F6F8FD;border-radius:2.07vw;padding:1.38vw;display:flex;flex-direction:column;gap:.69vw}
+.card .label{display:flex;align-items:center;gap:.86vw;font-size:1.72vw;font-weight:800;color:#0E1A3A}
+.bar-row{display:flex;align-items:center;gap:1.03vw;font-size:1.55vw;color:#6B7280}
+.bar-row span.name{width:6.55vw}
+.bar{flex:1;height:.86vw;border-radius:.52vw;background:#E5E9F2}
+.bar b{display:block;height:.86vw;border-radius:.52vw;background:#5B84F5}
+.swatches{display:flex;gap:.69vw;margin-top:.17vw}
+.swatches span{flex:1;height:5.52vw;border-radius:1.21vw}
+.blue-card{background:linear-gradient(135deg,#5B84F5,#8FA8F2);color:#fff;border-radius:2.07vw;padding:1.72vw}
+.blue-card .label{color:#fff;font-size:1.72vw;font-weight:800;display:flex;align-items:center;gap:.86vw}
+.blue-card .big{font-size:3.45vw;font-weight:800;margin-top:.69vw}
+.blue-card .big span{font-size:1.72vw;font-weight:600;opacity:.85}
+.blue-card .sub{font-size:1.55vw;opacity:.85}
+.join{font-size:1.55vw;font-weight:800;color:#fff;background:#5B84F5;padding:.69vw 1.38vw;border-radius:999px;margin-left:auto}
+.circle-card{background:#F6F8FD;border-radius:2.07vw;padding:1.72vw;display:flex;flex-direction:column;align-items:center;gap:1.03vw;text-align:center}
+.circle{width:7.24vw;height:7.24vw;border-radius:50%;display:grid;place-items:center}
+.circle svg{width:3.79vw;height:3.79vw}
+@keyframes phoneIn{from{opacity:0;transform:translateY(3.5vw) scale(.94)}to{opacity:1;transform:translateY(0) scale(1)}}
+@keyframes phoneFloat{0%,100%{transform:translateY(0) rotate(var(--r,0deg))}50%{transform:translateY(-1.2vw) rotate(var(--r,0deg))}}
+@media(prefers-reduced-motion:reduce){
+  .phone-wrap{opacity:1;animation:none}
+  .phone{animation:none;transform:rotate(var(--r,0deg))}
+  .phone-wrap:hover .phone{transition:none}
+}
+</style>
+</head>
+<body>
+<div class="stage">
+
+<div class="phone-wrap" style="left:3.5vw;top:6.9vw;animation-delay:0s">
+  <div class="phone" style="--r:-5deg;transform:rotate(-5deg);animation-delay:.1s">
+    <div class="screen">
+      <div class="notch"><span></span></div>
+      <div class="title">Today</div>
+      <div class="body-p">
+        <div class="row">
+          <span class="ic" style="background:#E6EEFC"><svg viewBox="0 -960 960 960" aria-hidden="true" style="fill:#5B84F5"><path d="M850-450h-90q-12.75 0-21.37-8.68-8.63-8.67-8.63-21.5 0-12.82 8.63-21.32 8.62-8.5 21.37-8.5h90q12.75 0 21.38 8.68 8.62 8.67 8.62 21.5 0 12.82-8.62 21.32-8.63 8.5-21.38 8.5ZM210-360h-70q-24.75 0-42.37-17.63Q80-395.25 80-420v-120q0-24.75 17.63-42.38Q115.25-600 140-600h180l155-93q15-9 30-.06 15 8.93 15 26.06v374q0 17.13-15 26.06-15 8.94-30-.06l-155-93h-50v130q0 12.75-8.68 21.37-8.67 8.63-21.5 8.63-12.82 0-21.32-8.63-8.5-8.62-8.5-21.37v-130Z"></path></svg></span>
+          <div><div class="t1">Announcement</div><div class="t2">Sports day moves to Friday</div></div>
+        </div>
+        <div class="row">
+          <span class="ic" style="background:#E4F6EC"><svg viewBox="0 -960 960 960" aria-hidden="true" style="fill:#10B981"><path d="m480-318-78 79q-9 9-21 9t-21-9q-9-9-9-21.5t9-21.5l78-78-79-78q-9-9-9-21t9-21q9-9 21.5-9t21.5 9l78 78 78-79q9-9 21-9t21 9q9 9 9 21.5t-9 21.5l-78 78 79 78q9 9 9 21t-9 21q-9 9-21.5 9t-21.5-9l-78-78ZM180-80q-24 0-42-18t-18-42v-620q0-24 18-42t42-18h65v-28q0-14 9-23t23-9 23.5 9 9.5 23v28h340v-28q0-14 9-23t23-9 23.5 9 9.5 23v28h65q24 0 42 18t18 42v620q0 24-18 42t-42 18H180Zm0-60h600v-430H180v430Zm0-490h600v-130H180v130Z"></path></svg></span>
+          <div><div class="t1">Student leave</div><div class="t2">Monday leave approved</div></div>
+        </div>
+        <div class="card">
+          <div class="label"><svg viewBox="0 -960 960 960" aria-hidden="true" width="18" height="18" style="fill:#5B84F5"><path d="M260-200q-24 0-42-18t-18-42v-560q0-24 18-42t42-18h560q24 0 42 18t18 42v560q0 24-18 42t-42 18H260Z"></path></svg>Class album · 12 new</div>
+          <div class="swatches">
+            <span style="background:linear-gradient(135deg,#FFD8A8,#FFB37A)"></span>
+            <span style="background:linear-gradient(135deg,#BFE3C9,#7CC79A)"></span>
+            <span style="background:linear-gradient(135deg,#C9D6FF,#8FA8F2)"></span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="phone-wrap" style="left:28.28vw;top:0;z-index:2;animation-delay:.15s">
+  <div class="phone" style="--r:0deg;animation-delay:.3s;animation-duration:7.2s">
+    <div class="screen">
+      <div class="notch"><span></span></div>
+      <div class="title">Reports</div>
+      <div class="body-p">
+        <div class="card">
+          <div class="label" style="font-size:1.72vw">Learning report · Week 14</div>
+          <div class="bar-row"><span class="name">Maths</span><span class="bar"><b style="width:82%"></b></span></div>
+          <div class="bar-row"><span class="name">English</span><span class="bar"><b style="width:88%"></b></span></div>
+        </div>
+        <div class="row">
+          <span class="ic" style="background:#E4F6EC"><svg viewBox="0 -960 960 960" aria-hidden="true" style="fill:#10B981"><path d="M80-740q0-24 18-42t42-18h680q24 0 42 18t18 42v140q0 14-9 23t-23 9-23-9-9-23v-140H140v140q0 14-9 23t-23 9-23-9-9-23v-140Zm60 580q-24 0-42-18t-18-42v-140q0-14 9-23t23-9 23 9 9 23v140h680v-140q0-14 9-23t23-9 23 9 9 23v140q0 24-18 42t-42 18H140Z"></path></svg></span>
+          <div><div class="t1">Sports &amp; health</div><div class="t2">Fitness test: Good</div></div>
+        </div>
+        <div class="row">
+          <span class="ic" style="background:#FDF1DC"><svg viewBox="0 -960 960 960" aria-hidden="true" style="fill:#F59E0B"><path d="m323-245 157-94 157 95-42-178 138-120-182-16-71-168-71 167-182 16 138 120-42 178Z"></path></svg></span>
+          <div><div class="t1">Classroom performance</div><div class="t2">6 questions this week</div></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="phone-wrap" style="left:56.55vw;top:6.9vw;animation-delay:.3s">
+  <div class="phone" style="--r:5deg;transform:rotate(5deg);animation-delay:.6s;animation-duration:6.9s">
+    <div class="screen">
+      <div class="notch"><span></span></div>
+      <div class="title">Together</div>
+      <div class="body-p">
+        <div class="row">
+          <span class="ic" style="background:#E6EEFC"><svg viewBox="0 -960 960 960" aria-hidden="true" style="fill:#5B84F5"><path d="M150-110v-260h-40q-13 0-21-9t-8-23v-220q0-25 18-42t42-18h160q25 0 42 18t17 42v220q0 13-8 23t-21 9h-40v260q0 13-9 22t-21 9h-80q-13 0-21-9t-9-22Z"></path></svg></span>
+          <div style="flex:1"><div class="t1">Parent activity</div><div class="t2">Reading night · Thu 7 pm</div></div>
+          <span class="join">Join</span>
+        </div>
+        <div class="blue-card">
+          <div class="label">Bean Mall</div>
+          <div class="big">1,240 <span>beans</span></div>
+          <div class="sub">Earned for reading and chores</div>
+        </div>
+        <div class="circle-card">
+          <span class="circle" style="background:#E4F6EC"><svg viewBox="0 -960 960 960" aria-hidden="true" style="fill:#10B981"><path d="M480-80q-82 0-155-31.5t-127.5-86Q143-252 111.5-325T80-480q0-83 31.5-156t86-127Q252-817 325-848.5T480-880q83 0 156 31.5T763-763q54 54 85.5 127T880-480q0 82-31.5 155T763-197.5q-54 54.5-127 86T480-80Z"></path></svg></span>
+          <div class="t1">Smart-card calling</div>
+          <div class="t2">Call home from the campus card phone</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+</div>
+</body>
+</html>

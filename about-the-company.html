@@ -9,7 +9,7 @@
 <link rel="icon" type="image/png" sizes="16x16" href="assets/favicon-16.png">
 <link rel="apple-touch-icon" sizes="180x180" href="assets/favicon-180.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700&family=Sora:wght@600;700;800&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700&family=Sora:wght@600;700;800&family=Playfair+Display:ital,wght@1,700&display=swap" rel="stylesheet">
 <style>
   /* Asset base — all images are Bay Technologies' own, from the current site */
   :root{
@@ -391,6 +391,17 @@
   .page-hero .kicker{animation-delay:.05s}
   .page-hero h1{animation-delay:.15s}
   .page-hero .lead{animation-delay:.3s}
+
+  /* Team origin logos */
+  .to-kicker{display:flex;align-items:center;justify-content:center;gap:10px;color:var(--blue-deep);font-family:var(--font-display);font-size:12.5px;font-weight:700;letter-spacing:.16em;text-transform:uppercase}
+  .to-kicker::before{content:"";width:22px;height:1px;background:var(--blue-deep)}
+  .to-headline{text-align:center;font-family:'Playfair Display',Georgia,serif;font-style:italic;font-weight:700;font-size:clamp(32px,4.4vw,56px);color:var(--navy);margin-top:14px}
+  .origin-logos{display:flex;align-items:center;justify-content:center;flex-wrap:wrap;gap:48px 64px;margin-top:64px}
+  .origin-logo{display:block;width:auto;object-fit:contain;filter:grayscale(100%);opacity:.6;transition:transform .3s var(--ease),opacity .3s,filter .3s}
+  .origin-logo:hover{transform:translateY(-4px);opacity:1;filter:grayscale(0%)}
+  .origin-logo.crest{height:52px}
+  .origin-logo.word{height:34px}
+  @media(max-width:640px){.origin-logos{gap:28px 32px;margin-top:40px}.origin-logo.crest{height:40px}.origin-logo.word{height:26px}}
 </style>
 </head>
 <body>
@@ -454,6 +465,23 @@
       <span class="kicker">Headquartered in Hong Kong</span>
       <h2>Strategic Location and Global Expansion</h2>
       <p>Our headquarters and R&amp;D base sit in Hong Kong — a city with a deep pool of tech talent and a business environment built for scale. It's our launchpad into the Greater Bay Area (GBA), where we're positioned to take part in the region's biggest technology trends, from smart cities to sustainability.</p>
+    </div>
+  </div>
+</section>
+
+<section class="sec soft team-origin">
+  <div class="wrap">
+    <div class="rv">
+      <span class="to-kicker">Where our team is from</span>
+      <h2 class="to-headline">Built by the best.</h2>
+    </div>
+    <div class="origin-logos rv" aria-label="Universities and companies our team has worked with">
+      <img class="origin-logo crest" src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c3/Coat_of_Arms_of_the_University_of_Cambridge.svg/250px-Coat_of_Arms_of_the_University_of_Cambridge.svg.png" alt="University of Cambridge">
+      <img class="origin-logo word" src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/58/Uber_logo_2018.svg/250px-Uber_logo_2018.svg.png" alt="Uber">
+      <img class="origin-logo word" src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/73/Citi_logo_March_2023.svg/250px-Citi_logo_March_2023.svg.png" alt="Citi">
+      <img class="origin-logo word" src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/6a/Tencent_logo_2017.svg/250px-Tencent_logo_2017.svg.png" alt="Tencent">
+      <img class="origin-logo crest" src="https://upload.wikimedia.org/wikipedia/en/thumb/8/85/Hong_Kong_University_of_Science_and_Technology_symbol.svg/250px-Hong_Kong_University_of_Science_and_Technology_symbol.svg.png" alt="The Hong Kong University of Science and Technology">
+      <img class="origin-logo word" src="https://upload.wikimedia.org/wikipedia/en/thumb/9/9e/PolyU_Logo_with_wordmark.svg/250px-PolyU_Logo_with_wordmark.svg.png" alt="The Hong Kong Polytechnic University">
     </div>
   </div>
 </section>
