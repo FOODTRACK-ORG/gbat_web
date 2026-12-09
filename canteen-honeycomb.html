@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Sunshine Canteen — one record, seven dimensions</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;700;800&display=swap" rel="stylesheet">
+<style>
+html,body{margin:0;height:100%;overflow:hidden;background:#fff;font-family:'Plus Jakarta Sans',system-ui,sans-serif;color:#0E1A3A}
+.stage{position:absolute;inset:0;display:flex;align-items:center;justify-content:center}
+.rows{display:flex;flex-direction:column;align-items:center}
+.row{display:flex;gap:1.21vw}
+.row.r2{margin-top:-5.15vw}
+.hex-wrap{opacity:0;animation:hexIn .6s cubic-bezier(.22,.9,.32,1) forwards}
+.hex{width:22.73vw;height:25.45vw;clip-path:polygon(50% 0,100% 25%,100% 75%,50% 100%,0 75%,0 25%);display:grid;place-items:center;animation:hexFloat 6.5s ease-in-out infinite}
+.hex .inner{width:21.52vw;height:24.24vw;clip-path:polygon(50% 0,100% 25%,100% 75%,50% 100%,0 75%,0 25%);background:#fff;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:.91vw;padding:0 2.42vw;box-sizing:border-box;text-align:center;transition:transform .35s cubic-bezier(.22,.9,.32,1)}
+.hex-wrap:hover .inner{transform:scale(1.06)}
+.hex svg{width:3.94vw;height:3.94vw;display:block}
+.hex .t1{font-size:1.89vw;font-weight:800;line-height:1.2}
+.hex .t2{font-size:1.59vw;line-height:1.3;color:#6B7280}
+@keyframes hexIn{from{opacity:0;transform:translateY(18px) scale(.92)}to{opacity:1;transform:translateY(0) scale(1)}}
+@keyframes hexFloat{0%,100%{transform:translateY(0)}50%{transform:translateY(-6px)}}
+.row.r1 .hex-wrap:nth-child(1){animation-delay:0s}
+.row.r1 .hex-wrap:nth-child(2){animation-delay:.09s}
+.row.r1 .hex-wrap:nth-child(3){animation-delay:.18s}
+.row.r1 .hex-wrap:nth-child(4){animation-delay:.27s}
+.row.r2 .hex-wrap:nth-child(1){animation-delay:.36s}
+.row.r2 .hex-wrap:nth-child(2){animation-delay:.45s}
+.row.r2 .hex-wrap:nth-child(3){animation-delay:.54s}
+.row.r1 .hex-wrap:nth-child(1) .hex{animation-delay:0s}
+.row.r1 .hex-wrap:nth-child(2) .hex{animation-delay:.9s}
+.row.r1 .hex-wrap:nth-child(3) .hex{animation-delay:1.8s}
+.row.r1 .hex-wrap:nth-child(4) .hex{animation-delay:2.7s}
+.row.r2 .hex-wrap:nth-child(1) .hex{animation-delay:.45s}
+.row.r2 .hex-wrap:nth-child(2) .hex{animation-delay:1.35s}
+.row.r2 .hex-wrap:nth-child(3) .hex{animation-delay:2.25s}
+@media(prefers-reduced-motion:reduce){.hex-wrap{opacity:1;animation:none}.hex{animation:none}}
+</style>
+</head>
+<body>
+<div class="stage">
+<div class="rows">
+  <div class="row r1">
+    <div class="hex-wrap"><div class="hex" style="background:#0E1A3A"><div class="inner"><svg viewBox="0 -960 960 960" aria-hidden="true"><path fill="#0E1A3A" d="M180-120q-24.75 0-42.37-17.63Q120-155.25 120-180v-435q0-24.75 17.63-42.38Q155.25-675 180-675h105v-105q0-24.75 17.63-42.38Q320.25-840 345-840h270q24.75 0 42.38 17.62Q675-804.75 675-780v270h105q24.75 0 42.38 17.62Q840-474.75 840-450v270q0 24.75-17.62 42.37Q804.75-120 780-120H533v-165H427v165H180Zm0-60h105v-105H180v105Zm0-165h105v-105H180v105Zm0-165h105v-105H180v105Zm165 165h105v-105H345v105Zm0-165h105v-105H345v105Zm0-165h105v-105H345v105Zm165 330h105v-105H510v105Zm0-165h105v-105H510v105Zm0-165h105v-105H510v105Zm165 495h105v-105H675v105Zm0-165h105v-105H675v105Z"/></svg><span class="t1">1. Basic information</span><span class="t2">Education bureaus, schools, canteens, suppliers and staff</span></div></div></div>
+    <div class="hex-wrap"><div class="hex" style="background:#2E9E5B"><div class="inner"><svg viewBox="0 -960 960 960" aria-hidden="true"><path fill="#2E9E5B" d="M285-600v-250q0-12.75 8.68-21.38 8.67-8.62 21.5-8.62 12.82 0 21.32 8.62 8.5 8.63 8.5 21.38v250h65v-250q0-12.75 8.68-21.38 8.67-8.62 21.5-8.62 12.82 0 21.32 8.62 8.5 8.63 8.5 21.38v249.73q0 58.27-36.5 99.77Q397-459 345-448v338q0 12.75-8.68 21.37-8.67 8.63-21.5 8.63-12.82 0-21.32-8.63Q285-97.25 285-110v-338q-52-11-88.5-52.5T160-600.27V-850q0-12.75 8.68-21.38 8.67-8.62 21.5-8.62 12.82 0 21.32 8.62 8.5 8.63 8.5 21.38v250h65Zm415 200h-85q-12.75 0-21.37-8.63Q585-417.25 585-430v-275q0-69 42.5-122t98.5-53q14 0 24 10.13T760-846v736q0 12.75-8.68 21.37-8.67 8.63-21.5 8.63-12.82 0-21.32-8.63Q700-97.25 700-110v-290Z"/></svg><span class="t1">2. Meals &amp; spending</span><span class="t2">Dish library, menus, top-ups and spending records</span></div></div></div>
+    <div class="hex-wrap"><div class="hex" style="background:#94A3C0"><div class="inner"><svg viewBox="0 -960 960 960" aria-hidden="true"><path fill="#5B6B8C" d="M236-102.21q-21-21.21-21-51T236.21-204q21.21-21 51-21T338-203.79q21 21.21 21 51T337.79-102q-21.21 21-51 21T236-102.21Zm400 0q-21-21.21-21-51T636.21-204q21.21-21 51-21T738-203.79q21 21.21 21 51T737.79-102q-21.21 21-51 21T636-102.21ZM235-741l110 228h288l125-228H235Zm-30-60h589.07q22.97 0 34.95 21 11.98 21-.02 42L694-495q-11 19-28.56 30.5T627-453H324l-56 104h461q12.75 0 21.38 8.68 8.62 8.67 8.62 21.5 0 12.82-8.62 21.32-8.63 8.5-21.38 8.5H277q-42 0-60.5-28t.5-63l64-118-152-322H81q-12.75 0-21.37-8.68-8.63-8.67-8.63-21.5 0-12.82 8.63-21.32Q68.25-880 81-880h68q9 0 16.2 4.43 7.2 4.44 10.8 12.57l29 62Zm140 288h288-288Z"/></svg><span class="t1">3. Procurement &amp; receiving</span><span class="t2">Purchase orders and receiving details</span></div></div></div>
+    <div class="hex-wrap"><div class="hex" style="background:#2E9E5B"><div class="inner"><svg viewBox="0 -960 960 960" aria-hidden="true"><path fill="#2E9E5B" d="M440-460v77q0 9 7 16t16 7h35q9.35 0 15.67-7 6.33-7 6.33-16v-77h78q9.35 0 15.67-7 6.33-7 6.33-16v-35q0-9.35-6.33-15.67Q607.35-540 598-540h-78v-78q0-9.35-6.33-15.67Q507.35-640 498-640h-35q-9 0-16 6.33-7 6.32-7 15.67v78h-77q-9 0-16 6.33-7 6.32-7 15.67v35q0 9 7 16t16 7h77Zm30.12 375q-4.56-1-9.12-3-139-47-220-168.5t-81-266.61V-719q0-19.26 10.88-34.66Q181.75-769.07 199-776l260-97q11-4 21-4t21 4l260 97q17.25 6.93 28.13 22.34Q800-738.26 800-719v195.89Q800-378 719-256.5T499-88q-4.56 2-9.12 3T480-84q-5.32 0-9.88-1Z"/></svg><span class="t1">7. Food safety</span><span class="t2">Open-kitchen video, food samples, morning checks, disinfection</span></div></div></div>
+  </div>
+  <div class="row r2">
+    <div class="hex-wrap"><div class="hex" style="background:#94A3C0"><div class="inner"><svg viewBox="0 -960 960 960" aria-hidden="true"><path fill="#5B6B8C" d="M180-80q-24.75 0-42.37-17.63Q120-115.25 120-140v-483q-17-6-28.5-21.39T80-680v-140q0-24.75 17.63-42.38Q115.25-880 140-880h680q24.75 0 42.38 17.62Q880-844.75 880-820v140q0 20.22-11.5 35.61T840-623v483q0 24.75-17.62 42.37Q804.75-80 780-80H180Zm0-540v480h600v-480H180Zm-40-60h680v-140H140v140Zm250 260h180q12.75 0 21.38-8.68 8.62-8.67 8.62-21.5 0-12.82-8.62-21.32-8.63-8.5-21.38-8.5H390q-12.75 0-21.37 8.68-8.63 8.67-8.63 21.5 0 12.82 8.63 21.32 8.62 8.5 21.37 8.5Zm90 40Z"/></svg><span class="t1">4. Inventory</span><span class="t2">Stock in and out, stocktakes</span></div></div></div>
+    <div class="hex-wrap"><div class="hex" style="background:#0E1A3A"><div class="inner"><svg viewBox="0 -960 960 960" aria-hidden="true"><path fill="#0E1A3A" d="M540-420q-50 0-85-35t-35-85q0-50 35-85t85-35q50 0 85 35t35 85q0 50-35 85t-85 35ZM220-280q-24.75 0-42.37-17.63Q160-315.25 160-340v-400q0-24.75 17.63-42.38Q195.25-800 220-800h640q24.75 0 42.38 17.62Q920-764.75 920-740v400q0 24.75-17.62 42.37Q884.75-280 860-280H220Zm100-60h440q0-42 29-71t71-29v-200q-42 0-71-29t-29-71H320q0 42-29 71t-71 29v200q42 0 71 29t29 71Zm450 180H100q-24.75 0-42.37-17.63Q40-195.25 40-220v-430q0-12.75 8.68-21.38 8.67-8.62 21.5-8.62 12.82 0 21.32 8.62 8.5 8.63 8.5 21.38v430h670q12.75 0 21.38 8.68 8.62 8.67 8.62 21.5 0 12.82-8.62 21.32-8.63 8.5-21.38 8.5ZM220-340v-400 400Z"/></svg><span class="t1">5. Finance</span><span class="t2">Income, expenses and cash flow</span></div></div></div>
+    <div class="hex-wrap"><div class="hex" style="background:#94A3C0"><div class="inner"><svg viewBox="0 -960 960 960" aria-hidden="true"><path fill="#5B6B8C" d="M190-180h420q13 0 21.5 8.5T640-150q0 13-8.5 21.5T610-120H190q-13 0-21.5-8.5T160-150q0-13 8.5-21.5T190-180Zm150-194L202-512q-17-17-17.5-41.5T201-596l29-30 224 222-30 30q-17 17-42 17t-42-17Zm296-212L414-810l30-29q18-17 42.5-16.5T528-838l138 138q17 17 17 42t-17 42l-30 30Zm181 405L302-696l42-42 515 515q9 9 9 21t-9 21q-9 9-21 9t-21-9Z"/></svg><span class="t1">6. Tenders</span><span class="t2">Project information and awarded bids</span></div></div></div>
+  </div>
+</div>
+</div>
+</body>
+</html>
