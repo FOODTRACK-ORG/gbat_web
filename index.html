@@ -510,12 +510,17 @@
 
   .arch-stack{margin:0;width:100%;max-width:980px}
   .arch-stack svg{width:100%;height:auto;display:block;overflow:visible}
+  .arch-mobile{display:none}
   @media(max-width:900px){
-    .arch-stack{overflow-x:auto;-webkit-overflow-scrolling:touch;scrollbar-width:thin}
-    .arch-stack svg{width:auto;min-width:680px}
-    .arch-stack-hint{display:block;margin-top:10px;font-size:12px;color:var(--muted);text-align:center}
+    .arch-stack{display:none}
+    .arch-mobile{display:block;width:100%}
+    .am-row{display:flex;gap:16px;padding:20px 0;border-bottom:1px solid var(--line)}
+    .am-row:last-child{border-bottom:none}
+    .am-num{flex:none;font-family:var(--font-display);font-weight:800;font-size:13px;color:#fff;background:#2D4FD6;width:30px;height:30px;border-radius:8px;display:grid;place-items:center}
+    .am-tag{display:block;font-size:11px;font-weight:700;letter-spacing:.06em;color:#2D4FD6;text-transform:uppercase;margin-bottom:5px}
+    .am-title{font-size:17px;font-weight:800;color:#0F1B3D;margin:0 0 6px;letter-spacing:-.01em}
+    .am-desc{font-size:13.5px;line-height:1.55;color:#5B6683;margin:0}
   }
-  .arch-stack-hint{display:none}
   .edu .split{grid-template-columns:.55fr 1.45fr}
   @media(max-width:900px){.edu .split{grid-template-columns:1fr}}
   .arch-l1,.arch-l2,.arch-l3,.arch-l4{animation-duration:9s;animation-iteration-count:infinite;animation-timing-function:ease-out;animation-fill-mode:both}
@@ -596,7 +601,7 @@
           <small>Supported by</small>
           <div class="partner-row">
             <img src="https://images.squarespace-cdn.com/content/v1/660d44d648e27710d1f2132a/a203c829-dbda-48a0-9589-d04b898ed167/HKSTP_PartnerLogo_EN_DeepBlue_RGB.png?format=500w" alt="HKSTP Partner">
-            <img src="assets/partners/polyventures.png" alt="PolyVentures — from PolyU Entrepreneurship Programme">
+            <img src="assets/partners/polyventures.png" alt="PolyVentures — from PolyU Entrepreneurship Programme" style="height:32px">
             <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/fc/Amazon_Web_Services_2025.svg/250px-Amazon_Web_Services_2025.svg.png" alt="AWS" style="height:34px">
           </div>
         </div>
@@ -741,7 +746,12 @@
           </foreignObject>
         </svg>
       </figure>
-      <span class="arch-stack-hint">Swipe to see the full diagram →</span>
+      <div class="arch-mobile">
+        <div class="am-row"><span class="am-num">01</span><div><span class="am-tag">Display &amp; access</span><h4 class="am-title">One entry point for every school community</h4><p class="am-desc">Role-based portals for administrators, faculty and staff, parents, and students, available through PC web, mobile and WeChat Official Account access.</p></div></div>
+        <div class="am-row"><span class="am-num">02</span><div><span class="am-tag">Applications</span><h4 class="am-title">Six connected campus services</h4><p class="am-desc">Daily workflows and student support in one coordinated platform.</p></div></div>
+        <div class="am-row"><span class="am-num">03</span><div><span class="am-tag">Services &amp; data</span><h4 class="am-title">Shared data, dashboards and integration</h4><p class="am-desc">Data exchange, processing and services power campus, user-activity, energy, dormitory, student-quality and IoT dashboards. Role, resource-menu and data permissions help manage access; unified authentication supports third-party school apps.</p></div></div>
+        <div class="am-row"><span class="am-num">04</span><div><span class="am-tag">Foundation</span><h4 class="am-title">Infrastructure for school-wide services</h4><p class="am-desc">Servers, storage management, network resources, operating systems and big-data infrastructure underpin the platform.</p></div></div>
+      </div>
     </div>
   </div>
 </section>
