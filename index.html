@@ -510,6 +510,12 @@
 
   .arch-stack{margin:0;width:100%;max-width:980px}
   .arch-stack svg{width:100%;height:auto;display:block;overflow:visible}
+  @media(max-width:900px){
+    .arch-stack{overflow-x:auto;-webkit-overflow-scrolling:touch;scrollbar-width:thin}
+    .arch-stack svg{width:auto;min-width:680px}
+    .arch-stack-hint{display:block;margin-top:10px;font-size:12px;color:var(--muted);text-align:center}
+  }
+  .arch-stack-hint{display:none}
   .edu .split{grid-template-columns:.55fr 1.45fr}
   @media(max-width:900px){.edu .split{grid-template-columns:1fr}}
   .arch-l1,.arch-l2,.arch-l3,.arch-l4{animation-duration:9s;animation-iteration-count:infinite;animation-timing-function:ease-out;animation-fill-mode:both}
@@ -735,6 +741,7 @@
           </foreignObject>
         </svg>
       </figure>
+      <span class="arch-stack-hint">Swipe to see the full diagram →</span>
     </div>
   </div>
 </section>
